@@ -1,0 +1,76 @@
+{
+  "tabular_shape": [
+    2537,
+    7
+  ],
+  "missing_values": {
+    "product_price": 0,
+    "package_weight": 37,
+    "product_category": 0,
+    "packaging_material": 39,
+    "damage_severity": 0,
+    "transportation_distance": 38,
+    "financial_loss": 0
+  },
+  "duplicate_records": 37,
+  "damage_severity_counts": {
+    "No Damage": 901,
+    "Minor Damage": 904,
+    "Severe Damage": 732
+  },
+  "correlation_with_financial_loss": {
+    "product_price": 0.6344,
+    "package_weight": 0.1817,
+    "transportation_distance": 0.0309,
+    "damage_severity_code": 0.5115,
+    "financial_loss": 1.0
+  },
+  "numeric_describe": {
+    "product_price": {
+      "count": 2537.0,
+      "mean": 8495.15,
+      "std": 8867.9,
+      "min": 491.73,
+      "25%": 2430.36,
+      "50%": 5064.82,
+      "75%": 11946.05,
+      "max": 68853.94
+    },
+    "package_weight": {
+      "count": 2500.0,
+      "mean": 3.38,
+      "std": 3.88,
+      "min": 0.25,
+      "25%": 0.95,
+      "50%": 1.89,
+      "75%": 4.02,
+      "max": 23.98
+    },
+    "transportation_distance": {
+      "count": 2499.0,
+      "mean": 1267.14,
+      "std": 717.95,
+      "min": 16.4,
+      "25%": 642.3,
+      "50%": 1283.4,
+      "75%": 1869.3,
+      "max": 2497.7
+    },
+    "financial_loss": {
+      "count": 2537.0,
+      "mean": 3154.18,
+      "std": 5345.44,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1012.31,
+      "75%": 4011.37,
+      "max": 58711.56
+    }
+  },
+  "image_class_counts": {
+    "No Damage": 578,
+    "Minor Damage": 145,
+    "Severe Damage": 199
+  },
+  "total_images": 922
+}

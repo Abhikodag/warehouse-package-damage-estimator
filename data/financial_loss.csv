@@ -1,0 +1,2538 @@
+product_price,package_weight,product_category,packaging_material,damage_severity,transportation_distance,financial_loss
+3192.4,1.5,Fragile Glassware,Poly Mailer,No Damage,2030.8,0.0
+5962.51,2.03,Auto Parts,Double-Wall Cardboard,No Damage,1012.9,0.0
+30152.87,8.31,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,1779.7,24128.64
+3200.1,1.17,Apparel,Single-Wall Cardboard,Minor Damage,408.4,1067.51
+18743.71,2.53,Electronics,Single-Wall Cardboard,No Damage,1658.1,0.0
+2998.63,0.35,Books & Media,Single-Wall Cardboard,Minor Damage,515.3,951.43
+23917.13,11.54,Home Appliances,Double-Wall Cardboard,No Damage,530.3,0.0
+19373.6,4.52,Electronics,Poly Mailer,Minor Damage,405.8,9016.12
+2860.55,0.25,Apparel,Double-Wall Cardboard,No Damage,1420.1,0.0
+1164.71,0.88,Books & Media,Double-Wall Cardboard,No Damage,638.5,0.0
+4520.92,1.21,Apparel,Single-Wall Cardboard,Minor Damage,1360.5,1576.98
+7705.46,1.3,Electronics,Double-Wall Cardboard,No Damage,1328.6,0.0
+5128.51,0.47,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,1004.9,0.0
+3841.27,1.86,Apparel,,No Damage,528.0,0.0
+11409.31,6.64,Auto Parts,Poly Mailer,Severe Damage,1252.1,9628.03
+9709.82,2.61,Electronics,Double-Wall Cardboard,Severe Damage,1537.9,7871.4
+3569.46,2.06,Fragile Glassware,Poly Mailer,No Damage,,0.0
+3807.96,1.94,Apparel,Single-Wall Cardboard,No Damage,1951.7,0.0
+7114.5,7.73,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,2312.6,5905.52
+9745.24,1.52,Electronics,Poly Mailer,Minor Damage,295.9,4190.15
+6719.68,1.01,Cosmetics & Personal Care,Poly Mailer,Minor Damage,1628.9,2492.16
+3713.87,0.25,Apparel,Single-Wall Cardboard,Severe Damage,2363.2,2705.62
+7893.97,4.03,Fragile Glassware,Poly Mailer,No Damage,1327.2,0.0
+2629.76,2.93,Fragile Glassware,Single-Wall Cardboard,Severe Damage,1272.4,2484.46
+4721.48,4.02,Fragile Glassware,Poly Mailer,Severe Damage,1118.4,4410.45
+10007.13,4.43,Electronics,Bubble-Wrapped Cardboard,No Damage,206.1,0.0
+1031.96,1.79,Books & Media,Single-Wall Cardboard,Severe Damage,773.2,748.57
+2466.1,7.55,Auto Parts,Single-Wall Cardboard,Severe Damage,1489.1,1887.84
+3330.52,0.84,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,1383.7,0.0
+3109.31,0.25,Books & Media,Single-Wall Cardboard,Severe Damage,944.5,2213.25
+4230.25,0.99,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,2469.9,3619.91
+26615.31,5.61,Electronics,Single-Wall Cardboard,Severe Damage,2373.9,23904.9
+14000.83,2.15,Electronics,Wooden Crate,Severe Damage,2005.4,12735.86
+28727.67,3.99,Electronics,Double-Wall Cardboard,No Damage,874.5,0.0
+1005.06,0.84,Books & Media,Single-Wall Cardboard,Minor Damage,950.0,323.98
+4892.01,2.67,Fragile Glassware,Poly Mailer,Minor Damage,1768.2,2111.5
+15837.39,3.03,Electronics,Double-Wall Cardboard,Minor Damage,2465.3,7041.6
+3461.67,1.71,Apparel,Double-Wall Cardboard,No Damage,2417.2,0.0
+23444.82,1.34,Electronics,Double-Wall Cardboard,Minor Damage,60.4,8683.47
+3022.73,4.93,Fragile Glassware,Single-Wall Cardboard,Severe Damage,572.8,2590.61
+1247.26,0.62,Books & Media,Wooden Crate,Severe Damage,2167.0,930.37
+5725.43,2.58,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,867.6,0.0
+16267.06,3.64,Electronics,Single-Wall Cardboard,Minor Damage,2411.9,6906.11
+14116.9,5.37,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1109.7,4390.82
+18142.23,7.8,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,2479.9,14794.46
+8641.38,9.69,Home Appliances,Single-Wall Cardboard,Minor Damage,855.0,2697.35
+3422.14,1.97,Apparel,Poly Mailer,Minor Damage,1397.1,1101.72
+8250.9,0.25,Electronics,Single-Wall Cardboard,Minor Damage,1001.9,3300.64
+17543.96,12.64,Home Appliances,Poly Mailer,Minor Damage,2425.7,8297.11
+4962.85,0.33,Cosmetics & Personal Care,Poly Mailer,No Damage,2469.9,0.0
+13802.19,13.6,Auto Parts,Double-Wall Cardboard,Minor Damage,787.6,4415.12
+17260.24,2.23,Electronics,Double-Wall Cardboard,Minor Damage,672.6,5922.32
+9761.32,1.72,Fragile Glassware,Single-Wall Cardboard,Severe Damage,93.7,8599.86
+2213.04,1.81,Apparel,Poly Mailer,No Damage,1439.0,41.42
+5424.07,1.74,Fragile Glassware,Single-Wall Cardboard,Minor Damage,758.4,2086.29
+6983.63,2.28,Home Appliances,Double-Wall Cardboard,Minor Damage,2432.4,2528.87
+5590.54,1.99,Electronics,Single-Wall Cardboard,Severe Damage,1673.3,4913.06
+20820.34,1.87,Electronics,Double-Wall Cardboard,No Damage,2369.9,0.0
+3425.49,0.25,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,757.9,2583.45
+2599.16,1.06,Apparel,Bubble-Wrapped Cardboard,No Damage,773.3,0.0
+5149.52,1.17,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,499.8,1995.29
+18580.08,0.56,Electronics,Poly Mailer,Severe Damage,601.0,16031.7
+9759.71,10.82,Auto Parts,Double-Wall Cardboard,Minor Damage,1872.2,3414.19
+1471.73,0.84,Apparel,Bubble-Wrapped Cardboard,Severe Damage,625.7,856.72
+6570.46,2.27,Fragile Glassware,Double-Wall Cardboard,Minor Damage,2371.6,2752.2
+10941.9,5.06,Electronics,Double-Wall Cardboard,Severe Damage,1383.0,9639.66
+8318.96,15.83,Home Appliances,Single-Wall Cardboard,Minor Damage,1744.6,3720.02
+10150.68,0.25,Auto Parts,Double-Wall Cardboard,No Damage,626.5,0.0
+14177.27,9.63,Home Appliances,Double-Wall Cardboard,Minor Damage,1080.1,5352.6
+1295.0,1.55,Apparel,Bubble-Wrapped Cardboard,Minor Damage,1451.4,316.61
+5084.27,0.65,Apparel,Single-Wall Cardboard,Severe Damage,163.9,3209.85
+7421.08,10.88,Home Appliances,Single-Wall Cardboard,Minor Damage,2440.7,3559.53
+14715.73,4.51,Home Appliances,Wooden Crate,Minor Damage,749.1,5443.28
+2526.43,1.94,Apparel,,No Damage,1449.0,0.0
+33798.19,2.2,Electronics,Wooden Crate,No Damage,104.8,0.0
+3924.13,1.5,Apparel,Single-Wall Cardboard,Minor Damage,1889.7,1495.82
+1977.08,0.46,Cosmetics & Personal Care,Poly Mailer,Minor Damage,439.1,822.49
+10416.93,0.72,Electronics,Double-Wall Cardboard,Minor Damage,1790.4,3849.67
+3319.31,4.37,Fragile Glassware,,Severe Damage,306.8,2807.83
+3371.05,0.8,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,966.2,2239.22
+3228.46,0.25,Apparel,Double-Wall Cardboard,Severe Damage,304.1,1980.74
+6221.21,4.77,Fragile Glassware,Double-Wall Cardboard,Minor Damage,2432.8,2656.82
+7128.54,2.01,Fragile Glassware,Double-Wall Cardboard,Severe Damage,1956.0,6985.97
+10484.67,5.32,Home Appliances,Double-Wall Cardboard,No Damage,1520.4,0.0
+8830.53,2.35,Home Appliances,Double-Wall Cardboard,No Damage,1857.3,0.0
+7208.57,1.17,Apparel,,Minor Damage,1543.9,1929.24
+2715.48,0.25,Apparel,Single-Wall Cardboard,Minor Damage,711.1,568.05
+2763.43,0.76,Cosmetics & Personal Care,Poly Mailer,Severe Damage,1730.7,2247.24
+6423.55,14.66,Auto Parts,Poly Mailer,No Damage,2123.3,0.0
+2946.23,1.17,Apparel,Double-Wall Cardboard,Minor Damage,936.0,745.24
+1904.25,1.22,Apparel,Single-Wall Cardboard,Severe Damage,2102.6,1257.02
+3559.97,0.25,Auto Parts,Double-Wall Cardboard,No Damage,1317.0,7.63
+4897.84,2.08,Apparel,Bubble-Wrapped Cardboard,Severe Damage,2315.8,3349.35
+17340.69,2.33,Electronics,Double-Wall Cardboard,Minor Damage,1434.2,6495.11
+6297.96,11.07,Auto Parts,Wooden Crate,Minor Damage,341.8,1465.54
+8054.63,8.24,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,750.7,2676.03
+6783.08,13.87,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,,1818.51
+2788.37,1.72,Apparel,Double-Wall Cardboard,No Damage,1110.3,0.0
+6636.11,4.92,Fragile Glassware,Double-Wall Cardboard,No Damage,267.5,0.0
+3799.08,0.6,Apparel,Double-Wall Cardboard,No Damage,504.3,0.0
+4827.21,6.91,Auto Parts,Poly Mailer,Severe Damage,327.8,3577.71
+26954.58,1.94,Apparel,Single-Wall Cardboard,Minor Damage,2329.9,9766.04
+14340.07,0.42,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1017.7,5483.51
+2575.44,0.25,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,341.2,1842.93
+24646.58,3.42,Electronics,Bubble-Wrapped Cardboard,Minor Damage,2310.3,10395.71
+2593.26,0.96,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,1770.4,865.29
+12421.06,4.12,Electronics,Single-Wall Cardboard,Severe Damage,395.1,10892.54
+11466.48,1.49,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,670.1,0.0
+7870.11,15.3,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,1269.7,6576.19
+1807.79,1.15,Apparel,Bubble-Wrapped Cardboard,Minor Damage,66.0,550.95
+36546.28,0.25,Electronics,Bubble-Wrapped Cardboard,Minor Damage,2328.9,14822.45
+2255.07,1.47,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,1144.5,799.6
+996.36,1.01,Books & Media,Single-Wall Cardboard,No Damage,646.3,15.99
+4153.27,14.55,Home Appliances,Double-Wall Cardboard,Minor Damage,283.4,1640.78
+2716.58,,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,1257.9,0.0
+1420.33,1.38,Apparel,Double-Wall Cardboard,Minor Damage,2442.3,491.63
+14897.34,2.1,Electronics,Double-Wall Cardboard,No Damage,1494.4,0.0
+12397.83,2.85,Home Appliances,Single-Wall Cardboard,Minor Damage,1738.9,5192.13
+1604.43,1.25,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,79.9,518.31
+9550.6,1.71,Electronics,Double-Wall Cardboard,Minor Damage,881.6,3756.27
+6623.09,2.97,Fragile Glassware,Single-Wall Cardboard,Minor Damage,652.0,3592.12
+2884.82,2.0,Apparel,Bubble-Wrapped Cardboard,Severe Damage,664.2,1916.85
+3091.96,0.92,Apparel,Bubble-Wrapped Cardboard,No Damage,2237.2,0.0
+3977.39,5.01,Fragile Glassware,Single-Wall Cardboard,Minor Damage,2030.8,1859.25
+1213.42,1.32,Apparel,Bubble-Wrapped Cardboard,Minor Damage,1009.1,320.28
+4010.23,1.02,Apparel,Single-Wall Cardboard,Severe Damage,2292.1,3028.27
+1021.71,3.0,Books & Media,Double-Wall Cardboard,No Damage,1103.2,20.26
+16763.28,2.73,Electronics,Single-Wall Cardboard,No Damage,245.4,0.0
+8502.37,3.18,Electronics,Double-Wall Cardboard,Minor Damage,2369.3,3832.33
+31905.72,3.73,Electronics,Single-Wall Cardboard,Minor Damage,1347.8,11260.87
+16908.32,17.26,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,239.5,5905.38
+1960.15,1.29,Books & Media,Double-Wall Cardboard,Severe Damage,309.0,1270.15
+1813.79,1.18,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,2435.9,0.0
+3297.5,1.02,Apparel,Single-Wall Cardboard,Severe Damage,1419.1,2175.1
+11198.73,13.09,Home Appliances,Single-Wall Cardboard,Severe Damage,1768.4,10477.95
+4704.21,0.34,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,547.9,2921.31
+22063.63,2.79,Electronics,Bubble-Wrapped Cardboard,No Damage,300.9,0.0
+13045.26,12.98,Home Appliances,Single-Wall Cardboard,Severe Damage,548.6,10670.94
+3229.28,1.1,Apparel,Poly Mailer,Minor Damage,1963.7,940.68
+2906.41,1.88,Apparel,Poly Mailer,Minor Damage,1634.3,978.73
+1971.0,0.74,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,2280.0,771.35
+1678.36,1.81,Apparel,Double-Wall Cardboard,Severe Damage,1367.2,1130.14
+982.52,2.99,Books & Media,Bubble-Wrapped Cardboard,Severe Damage,472.9,620.04
+5724.11,18.82,Auto Parts,,No Damage,2032.7,0.0
+9119.03,6.59,Fragile Glassware,Single-Wall Cardboard,No Damage,358.2,0.0
+6229.17,0.84,Apparel,Single-Wall Cardboard,No Damage,1425.0,0.0
+818.12,0.39,Books & Media,Single-Wall Cardboard,No Damage,461.5,0.0
+25050.79,,Electronics,Double-Wall Cardboard,No Damage,1035.1,272.88
+12472.5,6.56,Auto Parts,Poly Mailer,Severe Damage,1875.6,10242.11
+13541.14,0.84,Home Appliances,Double-Wall Cardboard,No Damage,774.6,0.0
+5005.31,0.37,Apparel,Single-Wall Cardboard,Minor Damage,,1808.28
+24702.9,2.34,Electronics,Single-Wall Cardboard,Minor Damage,1482.1,11834.62
+4471.57,1.32,Cosmetics & Personal Care,Wooden Crate,No Damage,1422.8,0.0
+7529.92,7.82,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,1638.3,2152.37
+4635.78,0.25,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,2355.8,0.0
+4845.09,0.98,Apparel,Poly Mailer,No Damage,1945.0,0.0
+13401.89,1.56,Electronics,Double-Wall Cardboard,No Damage,87.0,0.0
+8380.82,10.94,Home Appliances,Double-Wall Cardboard,Severe Damage,1861.0,6951.49
+2658.21,1.01,Apparel,Wooden Crate,Minor Damage,804.7,738.12
+4738.01,0.25,Fragile Glassware,Double-Wall Cardboard,No Damage,1969.9,0.0
+4331.11,1.29,Apparel,Double-Wall Cardboard,Minor Damage,613.7,1171.23
+10917.96,1.41,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,608.7,8621.52
+5145.77,0.25,Auto Parts,Single-Wall Cardboard,No Damage,1926.2,0.0
+3000.54,1.49,Apparel,Wooden Crate,Minor Damage,1666.9,758.88
+7077.16,1.85,Electronics,Bubble-Wrapped Cardboard,Severe Damage,1770.3,5807.48
+2360.21,4.07,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,843.4,2003.74
+9136.3,6.26,Home Appliances,Bubble-Wrapped Cardboard,No Damage,1586.8,0.0
+2356.35,1.24,Books & Media,Bubble-Wrapped Cardboard,Severe Damage,2405.9,1413.21
+1418.57,2.04,Books & Media,Bubble-Wrapped Cardboard,No Damage,958.2,0.0
+2770.84,2.63,Auto Parts,Double-Wall Cardboard,Minor Damage,102.8,641.92
+26832.15,3.14,Electronics,Single-Wall Cardboard,Minor Damage,472.8,10206.37
+3537.55,7.54,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,1823.5,1271.85
+11546.08,12.82,Home Appliances,Wooden Crate,Minor Damage,1859.4,5147.0
+3796.12,0.74,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,201.9,2581.61
+4914.19,11.42,Auto Parts,Single-Wall Cardboard,No Damage,494.7,0.0
+1703.3,1.33,Apparel,Single-Wall Cardboard,No Damage,414.5,0.0
+2507.69,0.72,Apparel,Single-Wall Cardboard,No Damage,2177.8,0.0
+3443.39,13.46,Auto Parts,Double-Wall Cardboard,No Damage,130.3,0.0
+2295.0,2.59,Cosmetics & Personal Care,Poly Mailer,Severe Damage,2486.6,1886.39
+41850.43,2.7,Electronics,Bubble-Wrapped Cardboard,No Damage,1307.7,0.0
+6709.85,0.25,Electronics,Single-Wall Cardboard,Severe Damage,1073.6,5783.03
+5189.5,1.8,Fragile Glassware,Poly Mailer,Severe Damage,1631.6,4788.81
+1429.31,2.76,Books & Media,Wooden Crate,Minor Damage,377.4,352.77
+5107.28,4.83,Auto Parts,Bubble-Wrapped Cardboard,Severe Damage,619.4,3230.55
+2777.16,3.17,Books & Media,Double-Wall Cardboard,Minor Damage,2231.0,948.55
+27043.47,2.7,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1360.7,9693.73
+2963.17,1.11,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,2183.1,1101.44
+16989.41,2.25,Electronics,Bubble-Wrapped Cardboard,Minor Damage,498.6,6370.93
+1865.27,0.71,Apparel,Double-Wall Cardboard,No Damage,857.7,0.0
+3368.1,5.46,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1194.7,1622.98
+13279.13,10.27,Home Appliances,Poly Mailer,Severe Damage,1478.1,13013.55
+28982.02,4.15,Electronics,Single-Wall Cardboard,Severe Damage,2037.0,28402.38
+5992.41,1.0,Electronics,Poly Mailer,Severe Damage,629.6,5100.67
+13583.15,8.75,Home Appliances,Double-Wall Cardboard,Severe Damage,885.1,10785.74
+2234.2,2.18,Apparel,Double-Wall Cardboard,Severe Damage,1047.3,1377.72
+3044.45,0.25,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,1308.6,997.23
+7117.79,2.71,Fragile Glassware,Single-Wall Cardboard,Severe Damage,1338.2,6110.67
+1165.15,1.56,Cosmetics & Personal Care,,Severe Damage,1755.9,1004.27
+6230.6,2.55,Apparel,Wooden Crate,No Damage,1266.6,0.0
+7411.31,0.62,Electronics,Double-Wall Cardboard,Minor Damage,465.7,2548.12
+2353.49,3.8,Fragile Glassware,Single-Wall Cardboard,No Damage,1022.1,0.0
+11519.81,1.52,Electronics,Single-Wall Cardboard,No Damage,1715.1,0.0
+34138.07,4.42,Electronics,Double-Wall Cardboard,Severe Damage,2252.7,28827.85
+6387.88,7.73,Auto Parts,Single-Wall Cardboard,Minor Damage,452.9,2026.05
+1252.18,1.39,Books & Media,Wooden Crate,Severe Damage,71.5,742.82
+2065.17,0.98,Apparel,Single-Wall Cardboard,No Damage,442.4,21.85
+4298.87,5.76,Auto Parts,Single-Wall Cardboard,No Damage,2331.7,0.0
+13943.36,3.08,Electronics,Bubble-Wrapped Cardboard,Minor Damage,2009.6,5638.33
+2624.3,0.79,Apparel,Double-Wall Cardboard,Severe Damage,97.7,1649.44
+3982.23,4.03,Auto Parts,Poly Mailer,No Damage,1827.9,72.46
+3239.72,0.69,Apparel,Single-Wall Cardboard,Minor Damage,1916.1,1069.27
+24721.53,2.27,Electronics,Double-Wall Cardboard,Minor Damage,1389.4,9924.48
+16435.71,1.67,Electronics,Bubble-Wrapped Cardboard,Minor Damage,2029.6,5386.33
+3553.14,1.93,Apparel,Bubble-Wrapped Cardboard,No Damage,414.3,0.0
+23566.7,1.67,Electronics,Double-Wall Cardboard,Minor Damage,1683.1,10648.31
+3543.1,1.65,Apparel,Single-Wall Cardboard,Severe Damage,2482.2,2503.19
+17297.83,9.88,Home Appliances,Single-Wall Cardboard,Minor Damage,1283.4,6474.22
+4391.66,0.98,Apparel,Bubble-Wrapped Cardboard,Severe Damage,1329.1,2817.05
+29674.27,12.34,Home Appliances,Bubble-Wrapped Cardboard,No Damage,2437.9,0.0
+13829.42,1.21,Electronics,Double-Wall Cardboard,Minor Damage,864.6,3886.95
+12827.64,4.92,Home Appliances,Double-Wall Cardboard,Minor Damage,991.9,4374.69
+1012.13,0.25,Books & Media,Single-Wall Cardboard,Severe Damage,1072.7,771.64
+2040.11,0.85,Apparel,Wooden Crate,No Damage,1884.9,0.0
+1428.96,3.96,Fragile Glassware,Single-Wall Cardboard,Minor Damage,758.7,576.05
+3646.3,1.49,Apparel,Double-Wall Cardboard,No Damage,1837.8,0.0
+3924.23,0.83,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,1731.8,3458.49
+6620.28,0.25,Electronics,Double-Wall Cardboard,Minor Damage,609.0,2701.82
+7645.78,2.35,Electronics,Double-Wall Cardboard,No Damage,837.6,0.0
+5542.35,10.91,Home Appliances,Double-Wall Cardboard,No Damage,399.4,0.0
+1303.7,0.25,Books & Media,Wooden Crate,Minor Damage,1251.7,347.94
+4884.92,4.37,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,1014.2,1519.2
+3315.28,5.77,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1009.7,1471.69
+6152.63,2.59,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,77.5,117.68
+2360.75,3.33,Fragile Glassware,Double-Wall Cardboard,Severe Damage,181.5,2142.79
+29656.64,1.98,Electronics,Bubble-Wrapped Cardboard,Severe Damage,933.2,23269.05
+2951.9,0.74,Books & Media,Wooden Crate,No Damage,1484.0,0.0
+1937.39,,Apparel,Bubble-Wrapped Cardboard,No Damage,890.4,0.0
+7328.99,0.83,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,1503.9,2344.48
+3266.75,3.57,Fragile Glassware,Single-Wall Cardboard,Minor Damage,984.9,1211.22
+885.65,2.04,Books & Media,Single-Wall Cardboard,Severe Damage,207.5,556.79
+5038.13,1.85,Apparel,Double-Wall Cardboard,No Damage,750.4,0.0
+1586.61,1.88,Apparel,Single-Wall Cardboard,No Damage,1723.0,0.0
+1738.36,1.78,Apparel,Bubble-Wrapped Cardboard,No Damage,1988.5,0.0
+18354.5,8.32,Home Appliances,Poly Mailer,Severe Damage,1069.8,15373.46
+1939.05,1.61,Apparel,Wooden Crate,Minor Damage,579.3,442.6
+18533.27,3.43,Electronics,Poly Mailer,No Damage,659.7,0.0
+3985.64,0.25,Apparel,Single-Wall Cardboard,Minor Damage,1005.4,1092.0
+2952.17,1.76,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,679.0,0.0
+16767.52,17.89,Home Appliances,Poly Mailer,Minor Damage,2310.7,7502.36
+25559.21,1.0,Home Appliances,Wooden Crate,Minor Damage,513.2,7526.79
+14229.79,7.03,Home Appliances,Single-Wall Cardboard,No Damage,1053.0,0.0
+1568.26,1.06,Books & Media,Poly Mailer,Minor Damage,1095.5,532.69
+3869.94,2.99,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,327.1,0.0
+12397.83,2.85,Home Appliances,Single-Wall Cardboard,Minor Damage,1738.9,5192.13
+26622.89,2.06,Electronics,Poly Mailer,Severe Damage,1494.9,24161.88
+14703.35,5.44,Auto Parts,Single-Wall Cardboard,Minor Damage,2298.4,5651.8
+10193.64,5.57,Home Appliances,Double-Wall Cardboard,Severe Damage,2087.5,9310.29
+2712.32,2.1,Books & Media,Wooden Crate,Minor Damage,1408.3,634.67
+2004.54,1.38,Apparel,Poly Mailer,Severe Damage,2358.4,1514.74
+6831.95,1.73,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,1341.4,3200.62
+1454.43,0.25,Books & Media,Bubble-Wrapped Cardboard,No Damage,290.6,0.0
+1618.78,1.9,Apparel,Single-Wall Cardboard,No Damage,2360.1,0.0
+10133.49,3.98,Electronics,Bubble-Wrapped Cardboard,No Damage,1484.1,204.65
+4685.08,10.9,Auto Parts,Double-Wall Cardboard,Minor Damage,1426.5,1429.1
+3272.05,5.14,Auto Parts,Single-Wall Cardboard,Severe Damage,1668.8,2403.19
+36352.71,0.3,Electronics,Single-Wall Cardboard,No Damage,419.7,0.0
+1268.83,0.46,Apparel,Bubble-Wrapped Cardboard,Minor Damage,1036.7,293.29
+13243.29,1.37,Electronics,Single-Wall Cardboard,No Damage,2073.3,0.0
+3374.94,0.64,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,779.9,1122.09
+3155.35,0.6,Apparel,Bubble-Wrapped Cardboard,Minor Damage,352.1,690.73
+14149.94,0.69,Home Appliances,Double-Wall Cardboard,Minor Damage,324.6,6100.99
+22412.21,15.09,Home Appliances,Poly Mailer,No Damage,1047.5,0.0
+2581.36,1.68,Books & Media,Double-Wall Cardboard,Minor Damage,332.6,730.25
+2815.7,0.25,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,1109.3,0.0
+6527.26,0.25,Auto Parts,Double-Wall Cardboard,Severe Damage,2243.0,5036.17
+3922.96,1.91,Cosmetics & Personal Care,Poly Mailer,No Damage,1439.7,0.0
+8400.11,0.25,Auto Parts,Poly Mailer,Minor Damage,1515.9,2701.06
+1857.16,0.91,Books & Media,Double-Wall Cardboard,Minor Damage,468.0,483.91
+3681.15,2.47,Fragile Glassware,Wooden Crate,No Damage,2258.5,0.0
+1439.35,1.16,Cosmetics & Personal Care,Poly Mailer,Severe Damage,1020.2,1203.15
+5395.01,0.25,Auto Parts,Single-Wall Cardboard,Severe Damage,2299.2,4168.43
+4167.74,3.45,Auto Parts,Double-Wall Cardboard,No Damage,590.1,25.49
+2503.9,1.19,Fragile Glassware,Single-Wall Cardboard,Severe Damage,1125.7,2225.84
+2958.23,0.42,Cosmetics & Personal Care,,No Damage,94.3,0.0
+719.69,3.97,Books & Media,Poly Mailer,No Damage,133.7,0.0
+15895.74,12.32,Home Appliances,Poly Mailer,Severe Damage,1829.8,13911.45
+32403.53,2.3,Home Appliances,Bubble-Wrapped Cardboard,No Damage,188.7,75.42
+2402.49,0.99,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,1719.7,0.0
+7345.75,10.36,Auto Parts,Double-Wall Cardboard,Severe Damage,1182.3,5932.57
+3794.03,1.3,Apparel,Bubble-Wrapped Cardboard,No Damage,2437.3,0.0
+1238.78,1.45,Books & Media,Wooden Crate,No Damage,1811.2,0.0
+1347.68,1.79,Books & Media,Double-Wall Cardboard,Minor Damage,197.0,317.88
+2835.12,0.36,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,847.6,2309.2
+2656.97,1.24,Apparel,Double-Wall Cardboard,No Damage,1453.2,0.0
+7065.55,1.33,Fragile Glassware,Poly Mailer,No Damage,2421.7,0.0
+2040.93,0.58,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,1011.7,1416.05
+20282.35,4.35,Electronics,Bubble-Wrapped Cardboard,No Damage,2052.1,0.0
+2457.53,6.87,Fragile Glassware,Single-Wall Cardboard,No Damage,1424.8,0.0
+2306.36,2.66,Books & Media,Double-Wall Cardboard,No Damage,1598.2,15.16
+1064.85,0.85,Apparel,Single-Wall Cardboard,Minor Damage,1565.3,234.55
+46298.41,1.01,Electronics,Poly Mailer,Minor Damage,757.5,18103.55
+8020.47,2.83,Fragile Glassware,Double-Wall Cardboard,Severe Damage,427.9,7591.72
+7328.99,0.83,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,1503.9,2344.48
+4114.8,0.25,Auto Parts,Double-Wall Cardboard,Minor Damage,2495.4,1678.16
+8539.56,8.59,Home Appliances,Single-Wall Cardboard,Minor Damage,395.1,3249.37
+942.65,0.56,Cosmetics & Personal Care,Poly Mailer,Minor Damage,2356.0,389.73
+921.4,1.62,Books & Media,Double-Wall Cardboard,Severe Damage,2072.7,663.9
+24285.31,1.87,Electronics,Double-Wall Cardboard,No Damage,1476.8,0.0
+1453.73,4.49,Fragile Glassware,Single-Wall Cardboard,Minor Damage,356.7,631.36
+851.93,0.76,Books & Media,Double-Wall Cardboard,Minor Damage,2432.7,313.88
+17010.44,1.85,Home Appliances,Double-Wall Cardboard,Minor Damage,425.9,6051.59
+12604.57,0.68,Electronics,Single-Wall Cardboard,No Damage,104.6,0.0
+11145.71,5.17,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,2220.7,9381.58
+3758.12,4.33,Auto Parts,Double-Wall Cardboard,Severe Damage,1398.3,3015.86
+13456.43,8.82,Home Appliances,Poly Mailer,Severe Damage,2143.6,12939.59
+4218.62,0.25,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,1284.0,2799.88
+33871.02,3.0,Electronics,Single-Wall Cardboard,Minor Damage,1258.9,16613.6
+1685.68,0.3,Apparel,Bubble-Wrapped Cardboard,Minor Damage,2288.7,523.74
+4587.71,1.17,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,2041.1,1891.97
+2171.87,1.22,Apparel,Bubble-Wrapped Cardboard,Severe Damage,760.4,1307.37
+15423.55,1.41,Electronics,Wooden Crate,No Damage,1703.7,0.0
+28218.32,0.55,Electronics,Bubble-Wrapped Cardboard,No Damage,399.0,0.0
+1644.51,0.71,Books & Media,Bubble-Wrapped Cardboard,No Damage,948.3,0.0
+3372.97,3.0,Fragile Glassware,Double-Wall Cardboard,Minor Damage,988.9,1208.14
+6713.84,3.17,Electronics,Single-Wall Cardboard,Minor Damage,592.8,2787.57
+1730.84,0.35,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,1536.3,1422.21
+12895.88,3.75,Electronics,Bubble-Wrapped Cardboard,No Damage,963.2,0.0
+29714.66,11.97,Home Appliances,Bubble-Wrapped Cardboard,No Damage,1131.0,0.0
+1730.36,0.31,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,2416.0,1449.77
+4871.41,1.28,Fragile Glassware,Single-Wall Cardboard,No Damage,1616.9,0.0
+1869.5,0.55,Cosmetics & Personal Care,Wooden Crate,No Damage,2089.6,0.0
+5725.43,2.58,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,867.6,0.0
+4441.0,10.24,Auto Parts,Single-Wall Cardboard,No Damage,795.8,38.59
+1564.58,1.13,Apparel,Double-Wall Cardboard,No Damage,779.4,18.78
+6327.57,3.05,Books & Media,Bubble-Wrapped Cardboard,Severe Damage,1498.9,4322.22
+9407.48,15.49,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,69.6,7389.6
+1696.49,0.83,Books & Media,Bubble-Wrapped Cardboard,No Damage,443.3,0.0
+1570.6,2.0,Books & Media,Double-Wall Cardboard,Minor Damage,174.5,380.26
+13136.95,14.06,Auto Parts,Double-Wall Cardboard,Severe Damage,108.7,9687.73
+7064.64,0.25,Auto Parts,Poly Mailer,No Damage,560.1,0.0
+1512.8,3.57,Fragile Glassware,Wooden Crate,Minor Damage,572.5,569.44
+19889.04,2.06,Electronics,Poly Mailer,Minor Damage,1493.2,8658.63
+3908.63,1.44,Apparel,Poly Mailer,Minor Damage,2475.7,1307.64
+8268.89,5.91,Home Appliances,Single-Wall Cardboard,Minor Damage,518.0,3121.61
+1756.59,0.25,Books & Media,Single-Wall Cardboard,Severe Damage,124.8,1158.66
+1520.7,0.79,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,1565.4,0.0
+4231.96,0.89,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,312.3,3105.11
+1080.62,1.91,Books & Media,Poly Mailer,Minor Damage,1527.3,316.37
+4147.93,1.16,Cosmetics & Personal Care,Poly Mailer,Minor Damage,993.1,1547.07
+2246.28,2.71,Fragile Glassware,Double-Wall Cardboard,Minor Damage,671.0,1000.76
+1735.33,3.03,Books & Media,Double-Wall Cardboard,No Damage,,14.24
+4173.43,0.77,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,899.5,3207.28
+3005.91,1.87,Fragile Glassware,Single-Wall Cardboard,Minor Damage,992.5,1299.63
+4912.13,9.89,Home Appliances,Double-Wall Cardboard,Minor Damage,1312.4,1790.35
+2100.51,0.39,Apparel,Bubble-Wrapped Cardboard,No Damage,387.8,0.0
+3680.26,1.82,Apparel,Double-Wall Cardboard,Severe Damage,1972.5,2636.36
+1760.7,2.23,Books & Media,Double-Wall Cardboard,Minor Damage,2422.2,573.98
+1517.74,0.25,Apparel,Double-Wall Cardboard,Minor Damage,1216.4,430.03
+10939.15,7.61,Home Appliances,Wooden Crate,No Damage,1434.8,0.0
+7389.08,1.59,Electronics,Single-Wall Cardboard,No Damage,942.0,0.0
+14699.43,15.91,Auto Parts,Double-Wall Cardboard,No Damage,2117.8,353.74
+1417.07,0.81,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,1320.0,545.72
+1416.21,0.25,Apparel,Bubble-Wrapped Cardboard,Minor Damage,2259.2,494.94
+6153.36,1.36,Apparel,Bubble-Wrapped Cardboard,Minor Damage,1591.3,1514.89
+3256.39,1.05,Apparel,Bubble-Wrapped Cardboard,Minor Damage,848.8,762.97
+2488.3,5.31,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1418.1,1055.96
+4667.5,5.71,Fragile Glassware,Wooden Crate,Minor Damage,276.6,1418.34
+48566.54,1.78,Electronics,Single-Wall Cardboard,Minor Damage,1311.0,20542.96
+17320.48,3.07,Electronics,Bubble-Wrapped Cardboard,No Damage,1811.8,0.0
+8089.5,0.25,Home Appliances,Double-Wall Cardboard,No Damage,305.9,0.0
+12124.35,1.85,Electronics,Poly Mailer,No Damage,1887.8,0.0
+7107.81,3.2,Electronics,Poly Mailer,Minor Damage,2412.2,3334.5
+19544.13,11.01,Home Appliances,Poly Mailer,Minor Damage,1450.4,7861.68
+18165.02,2.05,Electronics,Poly Mailer,No Damage,392.8,0.0
+2407.29,5.1,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,2373.1,0.0
+3985.64,0.25,Apparel,Single-Wall Cardboard,Minor Damage,1005.4,1092.0
+5321.81,0.53,Apparel,Single-Wall Cardboard,Minor Damage,2038.6,1635.56
+2007.52,0.58,Cosmetics & Personal Care,Poly Mailer,No Damage,1701.4,0.0
+5005.05,11.18,Auto Parts,Poly Mailer,Minor Damage,2144.7,2128.72
+3262.93,1.52,Apparel,Poly Mailer,Minor Damage,851.7,715.97
+13151.4,3.32,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,806.2,3986.46
+10699.55,0.25,Electronics,Poly Mailer,Severe Damage,2344.3,9530.65
+10324.69,1.51,Electronics,Poly Mailer,Minor Damage,159.2,4422.54
+2203.03,0.47,Apparel,Poly Mailer,No Damage,711.6,0.0
+2376.1,0.89,Fragile Glassware,Poly Mailer,Minor Damage,2442.0,1261.3
+12984.67,0.25,Electronics,Single-Wall Cardboard,Minor Damage,1651.1,5389.33
+16849.57,9.9,Home Appliances,Double-Wall Cardboard,No Damage,69.8,0.0
+14666.05,3.81,Electronics,Double-Wall Cardboard,Minor Damage,21.4,5605.89
+10270.67,9.55,Home Appliances,Double-Wall Cardboard,Severe Damage,2288.6,8974.2
+10868.84,3.47,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1496.5,4416.37
+1256.09,0.98,Books & Media,Single-Wall Cardboard,Severe Damage,548.8,893.24
+1412.82,0.32,Apparel,Double-Wall Cardboard,No Damage,1644.1,0.0
+11115.02,11.07,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,1307.6,8310.88
+4712.57,2.37,Fragile Glassware,Single-Wall Cardboard,Severe Damage,1103.8,4245.73
+3432.32,,Fragile Glassware,Single-Wall Cardboard,Severe Damage,516.9,2753.25
+7446.48,5.46,Home Appliances,Poly Mailer,Severe Damage,2213.8,7005.25
+2175.63,0.39,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,2074.8,0.0
+9004.96,2.76,Auto Parts,Wooden Crate,Minor Damage,1854.8,2277.71
+1370.07,1.42,Books & Media,Bubble-Wrapped Cardboard,No Damage,2462.1,0.0
+2438.66,0.78,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,302.1,745.78
+17838.95,15.4,Home Appliances,Poly Mailer,No Damage,126.7,0.0
+1478.88,1.21,Books & Media,Double-Wall Cardboard,Minor Damage,543.6,421.28
+5913.68,,Apparel,Single-Wall Cardboard,No Damage,1768.1,0.0
+6754.84,1.31,Apparel,Bubble-Wrapped Cardboard,Severe Damage,944.2,4316.97
+31586.75,2.29,Electronics,Double-Wall Cardboard,No Damage,2130.3,0.0
+3206.88,0.55,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,1771.1,2639.28
+1190.08,0.64,Books & Media,Double-Wall Cardboard,Minor Damage,2461.3,398.47
+20623.91,0.25,Electronics,Single-Wall Cardboard,Severe Damage,,17736.2
+8552.79,13.6,Home Appliances,Single-Wall Cardboard,Severe Damage,1414.2,7676.29
+2168.19,0.89,Apparel,Single-Wall Cardboard,Minor Damage,2318.4,660.82
+3220.15,1.12,Apparel,Bubble-Wrapped Cardboard,No Damage,111.6,0.0
+5904.91,9.15,Home Appliances,Single-Wall Cardboard,Severe Damage,804.1,4703.96
+2581.7,1.37,Cosmetics & Personal Care,Poly Mailer,No Damage,431.7,0.0
+2684.37,0.25,Apparel,Poly Mailer,Minor Damage,1334.5,641.33
+3104.0,5.19,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,1922.1,0.0
+9006.24,12.64,Auto Parts,Double-Wall Cardboard,Minor Damage,1669.8,2881.94
+18950.69,5.09,Electronics,Double-Wall Cardboard,Minor Damage,421.8,7411.12
+5246.19,3.93,Fragile Glassware,Poly Mailer,No Damage,994.2,0.0
+19491.95,3.67,Electronics,Poly Mailer,No Damage,1279.9,0.0
+679.23,2.95,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,1018.1,188.45
+2801.41,2.3,Apparel,Single-Wall Cardboard,Severe Damage,1266.9,2024.99
+4396.58,1.42,Apparel,Poly Mailer,No Damage,2487.4,0.0
+8661.56,2.44,Fragile Glassware,Poly Mailer,Minor Damage,866.2,3565.85
+6021.84,0.25,Apparel,Poly Mailer,Minor Damage,1999.3,1802.78
+12606.94,4.44,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1625.6,4150.45
+12056.89,6.27,Home Appliances,Bubble-Wrapped Cardboard,No Damage,1466.4,0.0
+10192.87,0.7,Electronics,Bubble-Wrapped Cardboard,Minor Damage,2340.8,4482.99
+13316.47,5.4,Electronics,Single-Wall Cardboard,No Damage,1643.4,0.0
+15080.34,1.71,Electronics,Wooden Crate,No Damage,1755.1,0.0
+13826.62,18.3,Home Appliances,Single-Wall Cardboard,Minor Damage,1911.5,5878.92
+1936.8,2.15,Apparel,Double-Wall Cardboard,Minor Damage,2065.7,637.01
+1703.26,1.5,Books & Media,Poly Mailer,No Damage,2368.0,0.0
+8237.49,7.95,Home Appliances,Single-Wall Cardboard,Severe Damage,134.5,7426.03
+3268.2,2.97,Fragile Glassware,Poly Mailer,No Damage,592.1,47.1
+4253.18,,Apparel,Single-Wall Cardboard,No Damage,581.1,0.0
+1201.73,2.6,Books & Media,Poly Mailer,Minor Damage,76.5,389.71
+6287.53,1.58,Home Appliances,Single-Wall Cardboard,Minor Damage,1943.8,2398.92
+13144.39,10.89,Home Appliances,Single-Wall Cardboard,No Damage,1400.1,321.91
+20748.95,2.86,Electronics,Single-Wall Cardboard,Minor Damage,2339.0,8868.57
+1308.8,1.18,Cosmetics & Personal Care,,Minor Damage,2363.7,551.64
+14450.84,0.25,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1475.9,4637.82
+17210.98,0.25,Electronics,Poly Mailer,Severe Damage,647.8,15072.96
+2965.88,3.29,Fragile Glassware,Poly Mailer,No Damage,886.2,0.0
+14103.62,3.35,Auto Parts,Double-Wall Cardboard,Severe Damage,1500.5,11242.05
+3544.38,0.35,Apparel,Single-Wall Cardboard,Minor Damage,2482.2,1044.45
+8412.29,2.0,Apparel,Double-Wall Cardboard,No Damage,1305.1,58.15
+1602.09,2.6,Books & Media,Double-Wall Cardboard,No Damage,404.1,0.0
+4906.63,2.02,Apparel,Single-Wall Cardboard,Minor Damage,2042.4,1519.73
+43684.16,5.03,Electronics,Single-Wall Cardboard,Severe Damage,32.8,41349.65
+5323.55,8.68,Home Appliances,Single-Wall Cardboard,Minor Damage,1590.2,2084.29
+2402.88,1.35,Apparel,Double-Wall Cardboard,No Damage,1880.5,0.0
+2658.21,1.01,Apparel,Wooden Crate,Minor Damage,804.7,738.12
+5586.66,5.46,Auto Parts,Double-Wall Cardboard,Severe Damage,1590.5,4134.52
+659.72,1.86,Books & Media,Double-Wall Cardboard,No Damage,294.2,0.0
+1965.55,1.36,Apparel,Double-Wall Cardboard,No Damage,722.1,0.0
+5724.11,18.82,Auto Parts,,No Damage,2032.7,0.0
+33074.35,1.56,Electronics,Single-Wall Cardboard,Severe Damage,197.9,29329.24
+22412.21,15.09,Home Appliances,Poly Mailer,No Damage,1047.5,0.0
+68853.94,2.47,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1052.1,26506.08
+4670.49,0.42,Fragile Glassware,Single-Wall Cardboard,Severe Damage,1289.4,3940.99
+1934.61,0.79,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,1896.0,1590.14
+1693.29,1.89,Books & Media,Wooden Crate,Severe Damage,,996.6
+23785.0,2.64,Electronics,Double-Wall Cardboard,Severe Damage,1082.0,20017.57
+1211.3,1.1,Apparel,Double-Wall Cardboard,Minor Damage,635.7,274.65
+23418.51,4.17,Electronics,Single-Wall Cardboard,Minor Damage,587.1,9418.58
+5579.77,11.69,Auto Parts,Double-Wall Cardboard,Severe Damage,252.8,4205.24
+2896.64,0.25,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,896.8,1049.34
+2942.1,3.2,Fragile Glassware,Single-Wall Cardboard,No Damage,1741.7,0.0
+1982.35,0.25,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,282.2,1644.32
+2027.1,1.55,Apparel,Double-Wall Cardboard,Minor Damage,1832.4,524.29
+1747.6,1.63,Cosmetics & Personal Care,Poly Mailer,Minor Damage,,733.69
+23197.29,3.03,Electronics,Double-Wall Cardboard,Severe Damage,1605.5,21707.71
+2192.43,2.32,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,1691.6,690.65
+3108.64,1.07,Apparel,Double-Wall Cardboard,No Damage,782.1,12.65
+3879.05,2.39,Fragile Glassware,Double-Wall Cardboard,No Damage,831.1,0.0
+6058.37,1.41,Electronics,Double-Wall Cardboard,No Damage,111.7,0.0
+11555.03,14.7,Auto Parts,Double-Wall Cardboard,No Damage,1552.2,231.76
+5651.65,7.16,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,300.9,1838.88
+10922.59,7.0,Auto Parts,Double-Wall Cardboard,Severe Damage,1259.3,8151.46
+13210.4,16.19,Home Appliances,Bubble-Wrapped Cardboard,No Damage,2160.4,0.0
+22693.19,2.25,Electronics,Poly Mailer,Severe Damage,1317.2,20620.19
+12571.52,1.84,Electronics,Single-Wall Cardboard,Severe Damage,148.8,11198.11
+8112.69,0.25,Auto Parts,Poly Mailer,No Damage,652.5,0.0
+14191.41,2.37,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1581.2,5585.22
+5247.45,3.24,Electronics,Single-Wall Cardboard,Severe Damage,1355.7,4648.78
+3430.95,,Fragile Glassware,Double-Wall Cardboard,No Damage,2470.7,0.0
+2029.12,0.71,Apparel,Double-Wall Cardboard,Minor Damage,76.0,485.84
+1651.99,1.83,Books & Media,Double-Wall Cardboard,No Damage,2429.6,0.0
+1621.38,0.87,Cosmetics & Personal Care,Poly Mailer,Severe Damage,987.3,1334.84
+3827.57,0.67,Apparel,Bubble-Wrapped Cardboard,No Damage,59.3,0.0
+3592.86,0.75,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,1276.6,0.0
+6329.74,1.8,Apparel,Single-Wall Cardboard,No Damage,26.1,0.0
+1574.82,2.03,Apparel,Single-Wall Cardboard,No Damage,1326.4,0.0
+8706.73,9.5,Home Appliances,Single-Wall Cardboard,No Damage,1630.6,0.0
+4960.34,4.68,Fragile Glassware,Double-Wall Cardboard,Severe Damage,2398.0,4500.12
+3361.88,1.71,Apparel,Double-Wall Cardboard,Severe Damage,1864.8,2363.66
+2535.3,2.5,Books & Media,Single-Wall Cardboard,Minor Damage,1030.6,852.67
+5985.19,6.59,Home Appliances,Wooden Crate,Minor Damage,907.8,2134.94
+13502.09,1.14,Electronics,Poly Mailer,No Damage,2036.6,0.0
+2022.02,1.65,Apparel,Double-Wall Cardboard,Severe Damage,1374.3,1390.77
+20456.04,5.71,Auto Parts,Bubble-Wrapped Cardboard,Severe Damage,515.8,12134.74
+2069.32,0.3,Apparel,Single-Wall Cardboard,Severe Damage,206.3,1323.86
+21425.32,4.03,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1588.2,7500.3
+8129.41,5.36,Auto Parts,Double-Wall Cardboard,No Damage,1699.0,0.0
+1407.8,0.25,Books & Media,Double-Wall Cardboard,Minor Damage,21.0,374.31
+11990.34,8.96,Home Appliances,Single-Wall Cardboard,Minor Damage,2465.3,5421.42
+15338.74,14.45,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,2258.3,5273.3
+775.94,1.88,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,189.0,231.73
+1589.15,2.4,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,692.8,300.56
+6789.66,3.09,Fragile Glassware,Double-Wall Cardboard,No Damage,2417.8,0.0
+1366.14,1.57,Apparel,Bubble-Wrapped Cardboard,Minor Damage,1944.4,331.73
+1284.7,1.31,Cosmetics & Personal Care,Poly Mailer,No Damage,2182.3,0.0
+1558.28,0.66,Apparel,Double-Wall Cardboard,Minor Damage,1778.4,385.71
+10683.75,7.19,Home Appliances,Single-Wall Cardboard,Minor Damage,432.4,4168.87
+18226.43,2.2,Electronics,Bubble-Wrapped Cardboard,No Damage,1937.8,105.43
+3238.01,2.13,Fragile Glassware,Poly Mailer,No Damage,437.9,0.0
+5018.29,0.51,Apparel,Double-Wall Cardboard,No Damage,1013.1,13.54
+24480.97,1.22,Electronics,Single-Wall Cardboard,Minor Damage,600.5,8639.29
+4870.46,0.25,Auto Parts,Poly Mailer,Severe Damage,178.8,3549.29
+54744.87,0.25,Electronics,Single-Wall Cardboard,Severe Damage,282.5,46944.51
+12439.0,12.1,Home Appliances,Single-Wall Cardboard,Minor Damage,873.8,5594.53
+11523.54,0.6,Electronics,Double-Wall Cardboard,Minor Damage,138.9,4084.43
+2566.04,1.46,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,748.4,0.0
+16240.14,3.84,Electronics,Single-Wall Cardboard,Severe Damage,567.6,13847.99
+4233.78,2.13,Fragile Glassware,Poly Mailer,Minor Damage,358.1,1833.77
+15675.08,9.2,Home Appliances,Double-Wall Cardboard,Minor Damage,1855.7,6763.16
+5344.67,12.53,Auto Parts,Double-Wall Cardboard,Minor Damage,92.3,1652.58
+15668.09,4.65,Home Appliances,Poly Mailer,Minor Damage,1552.7,6462.78
+1932.72,1.22,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,1947.5,1502.19
+2907.99,0.94,Apparel,Single-Wall Cardboard,Severe Damage,1705.6,2408.47
+28053.22,2.89,Electronics,Bubble-Wrapped Cardboard,Minor Damage,2395.6,12125.5
+3083.36,2.03,Apparel,Single-Wall Cardboard,No Damage,1205.7,0.0
+572.9,4.04,Books & Media,Single-Wall Cardboard,Severe Damage,431.0,398.51
+2551.17,2.2,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,188.6,2171.3
+718.26,0.78,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,219.9,185.76
+2505.27,0.84,Apparel,Wooden Crate,No Damage,688.8,0.0
+15797.71,3.22,Electronics,Bubble-Wrapped Cardboard,Severe Damage,939.8,13456.3
+2252.53,0.72,Apparel,Single-Wall Cardboard,No Damage,1832.0,0.0
+2373.9,2.49,Apparel,Poly Mailer,No Damage,1422.4,0.0
+5208.98,1.51,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,1157.2,2207.08
+30728.97,4.13,Electronics,Single-Wall Cardboard,No Damage,911.1,0.0
+11099.7,12.91,Home Appliances,Double-Wall Cardboard,No Damage,502.4,133.33
+3275.45,0.25,Apparel,Double-Wall Cardboard,Severe Damage,2349.3,2107.52
+48377.71,2.23,Electronics,Single-Wall Cardboard,No Damage,1726.3,0.0
+12740.79,9.82,Home Appliances,Poly Mailer,Minor Damage,1846.5,5038.1
+11630.02,1.76,Electronics,Single-Wall Cardboard,Severe Damage,1392.8,9500.58
+12291.69,21.94,Home Appliances,Double-Wall Cardboard,Minor Damage,1318.6,5797.75
+14842.37,12.69,Home Appliances,Double-Wall Cardboard,No Damage,1823.0,0.0
+11848.5,3.42,Electronics,Single-Wall Cardboard,No Damage,1041.2,0.0
+2266.73,0.74,Cosmetics & Personal Care,Wooden Crate,No Damage,1786.5,0.0
+3320.29,0.42,Apparel,Poly Mailer,Minor Damage,1129.8,1097.69
+5651.65,7.16,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,300.9,1838.88
+10468.13,4.35,Electronics,Single-Wall Cardboard,No Damage,2213.8,192.27
+16018.73,2.66,Electronics,Single-Wall Cardboard,Severe Damage,1319.5,13199.42
+10123.21,9.68,Home Appliances,Single-Wall Cardboard,Severe Damage,407.4,8309.83
+12458.43,1.31,Electronics,Single-Wall Cardboard,Severe Damage,584.9,10261.66
+1330.35,1.48,Apparel,Single-Wall Cardboard,Minor Damage,1199.3,347.8
+1938.92,0.83,Books & Media,Double-Wall Cardboard,No Damage,2254.0,0.0
+2300.65,1.02,Apparel,Bubble-Wrapped Cardboard,No Damage,1560.0,0.0
+3597.9,0.85,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,2191.5,0.0
+19178.28,4.61,Electronics,Poly Mailer,No Damage,1299.2,139.12
+3956.96,0.25,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,515.9,44.98
+35635.73,1.58,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,34.6,27693.85
+3478.08,3.66,Fragile Glassware,Single-Wall Cardboard,Severe Damage,1598.9,3408.52
+1139.6,0.69,Books & Media,Wooden Crate,No Damage,376.8,0.0
+2586.22,2.74,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,916.2,773.98
+15909.13,5.73,Electronics,Wooden Crate,Severe Damage,774.0,12474.85
+26633.57,9.43,Home Appliances,Single-Wall Cardboard,Severe Damage,1197.0,23165.79
+10390.5,0.25,Electronics,Bubble-Wrapped Cardboard,Severe Damage,1621.4,8898.5
+5384.01,5.6,Auto Parts,Double-Wall Cardboard,Severe Damage,78.5,3453.91
+924.16,1.38,Books & Media,Wooden Crate,No Damage,1487.1,0.0
+2470.71,0.61,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,19.7,0.0
+6216.32,4.18,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,1459.1,0.0
+13233.22,1.27,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,2173.2,5066.2
+31486.74,2.89,Electronics,Double-Wall Cardboard,No Damage,2263.1,0.0
+2657.62,2.06,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,1102.9,0.0
+2373.45,1.6,Apparel,Poly Mailer,Severe Damage,2088.2,1596.84
+8364.86,16.62,Home Appliances,Double-Wall Cardboard,No Damage,1240.0,0.0
+1930.31,1.98,Apparel,Bubble-Wrapped Cardboard,No Damage,1216.2,0.0
+1502.02,1.91,Apparel,Double-Wall Cardboard,Minor Damage,1635.9,494.95
+1152.48,0.52,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,559.6,864.58
+15020.59,0.25,Electronics,Double-Wall Cardboard,No Damage,2294.5,0.0
+19787.68,11.08,Home Appliances,Single-Wall Cardboard,No Damage,1655.2,259.64
+4875.38,0.66,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,281.1,0.0
+1361.07,1.29,Apparel,Bubble-Wrapped Cardboard,No Damage,1707.5,0.0
+46000.3,0.25,Electronics,Double-Wall Cardboard,Minor Damage,1999.5,21731.91
+22892.37,1.51,Electronics,Single-Wall Cardboard,Severe Damage,1526.4,19104.36
+1327.64,1.1,Books & Media,Double-Wall Cardboard,No Damage,546.6,0.0
+4164.37,1.15,Apparel,Bubble-Wrapped Cardboard,No Damage,529.5,86.21
+2236.79,0.94,Apparel,Single-Wall Cardboard,Severe Damage,661.5,1403.27
+6838.25,0.49,Home Appliances,Wooden Crate,No Damage,1318.5,0.0
+21231.21,4.37,Electronics,Single-Wall Cardboard,Minor Damage,2003.7,9886.59
+702.18,0.51,Books & Media,Wooden Crate,Severe Damage,813.9,420.47
+11072.02,1.86,Electronics,Poly Mailer,No Damage,1029.8,0.0
+13614.9,3.19,Electronics,Bubble-Wrapped Cardboard,No Damage,1178.0,0.0
+1338.91,2.97,Books & Media,Bubble-Wrapped Cardboard,Severe Damage,1974.5,941.63
+2394.72,0.69,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,768.2,1840.96
+3843.82,4.66,Fragile Glassware,Single-Wall Cardboard,No Damage,1376.3,0.0
+2815.37,0.68,Apparel,Wooden Crate,No Damage,1145.8,0.0
+3612.1,3.57,Fragile Glassware,Single-Wall Cardboard,No Damage,990.1,0.0
+9638.31,1.12,Electronics,Single-Wall Cardboard,Severe Damage,136.6,8189.35
+13486.96,1.66,Electronics,Wooden Crate,No Damage,2192.4,0.0
+2568.06,0.86,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,911.2,0.0
+1519.9,0.35,Apparel,Poly Mailer,No Damage,1260.3,0.0
+14463.42,4.53,Electronics,Double-Wall Cardboard,Severe Damage,1380.4,13044.05
+1637.31,0.39,Apparel,Bubble-Wrapped Cardboard,No Damage,858.5,8.93
+1171.15,0.87,Apparel,Double-Wall Cardboard,No Damage,1775.6,0.0
+3983.79,6.55,Auto Parts,Single-Wall Cardboard,No Damage,713.2,0.0
+17984.25,2.23,Electronics,Single-Wall Cardboard,No Damage,646.4,0.0
+2719.13,1.32,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,605.2,1164.04
+3586.0,8.83,Auto Parts,Wooden Crate,No Damage,2409.7,0.0
+17326.45,6.66,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,474.7,12672.19
+15763.63,9.79,Home Appliances,Bubble-Wrapped Cardboard,No Damage,1516.7,0.0
+3688.99,3.18,Fragile Glassware,Double-Wall Cardboard,Severe Damage,2321.2,3460.95
+870.26,1.45,Books & Media,Single-Wall Cardboard,No Damage,1421.4,0.0
+2425.47,1.65,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,1781.5,760.53
+2061.2,2.14,Books & Media,Single-Wall Cardboard,No Damage,74.2,0.0
+1145.0,1.87,Books & Media,Bubble-Wrapped Cardboard,No Damage,636.5,0.0
+6499.3,2.83,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1578.5,2953.16
+7023.22,8.53,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,393.3,1824.22
+24643.87,0.63,Electronics,Wooden Crate,No Damage,1569.0,0.0
+6497.88,0.83,Apparel,Double-Wall Cardboard,No Damage,,0.0
+12590.3,11.39,Auto Parts,Single-Wall Cardboard,Severe Damage,2426.3,9769.45
+12609.41,4.97,Auto Parts,Single-Wall Cardboard,No Damage,1890.5,290.89
+3190.28,0.25,Apparel,Bubble-Wrapped Cardboard,Severe Damage,2145.3,2045.86
+25565.82,7.69,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,30.8,7910.53
+1179.93,0.36,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,1219.3,322.43
+27196.9,19.12,Home Appliances,Bubble-Wrapped Cardboard,No Damage,2258.8,55.15
+10213.92,15.82,Home Appliances,Poly Mailer,Minor Damage,2314.6,4758.25
+8072.55,2.26,Auto Parts,Wooden Crate,Minor Damage,2406.5,2131.02
+1687.47,1.3,Apparel,Bubble-Wrapped Cardboard,Severe Damage,1004.7,1117.53
+6639.3,0.84,Apparel,Wooden Crate,Severe Damage,1987.1,3703.67
+8513.18,4.15,Fragile Glassware,Wooden Crate,No Damage,1819.6,0.0
+20456.04,5.71,Auto Parts,Bubble-Wrapped Cardboard,Severe Damage,515.8,12134.74
+38823.67,3.65,Electronics,Single-Wall Cardboard,No Damage,747.2,0.0
+12232.36,9.11,Home Appliances,Single-Wall Cardboard,No Damage,34.8,0.0
+2254.41,1.47,Apparel,Double-Wall Cardboard,No Damage,1169.3,0.0
+6977.62,1.26,Electronics,Single-Wall Cardboard,Minor Damage,1963.8,3043.74
+3984.01,0.25,Apparel,Double-Wall Cardboard,No Damage,123.2,0.0
+9307.41,0.25,Apparel,Double-Wall Cardboard,Minor Damage,2160.6,2955.68
+11228.3,3.32,Electronics,Poly Mailer,No Damage,858.7,74.71
+1205.28,1.06,Books & Media,Double-Wall Cardboard,Minor Damage,58.0,250.98
+2602.3,1.35,Apparel,Single-Wall Cardboard,Minor Damage,808.8,795.01
+12372.49,,Home Appliances,Double-Wall Cardboard,Severe Damage,1477.8,11099.42
+7038.31,3.4,Auto Parts,Single-Wall Cardboard,Severe Damage,984.4,5290.97
+894.54,2.9,Books & Media,Double-Wall Cardboard,Severe Damage,1716.7,660.79
+10982.61,4.51,Home Appliances,Single-Wall Cardboard,Severe Damage,2160.8,9477.22
+3597.9,0.85,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,2191.5,0.0
+16929.25,3.38,Electronics,Wooden Crate,Minor Damage,1611.1,6736.98
+2965.23,1.84,Books & Media,Bubble-Wrapped Cardboard,No Damage,944.4,8.52
+3258.91,0.4,Apparel,Poly Mailer,Minor Damage,809.9,986.77
+7003.95,8.22,Home Appliances,Double-Wall Cardboard,Minor Damage,569.1,3349.47
+3508.08,1.39,Apparel,Poly Mailer,No Damage,1229.4,0.0
+3711.6,2.39,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1815.1,1517.16
+2148.87,1.34,Apparel,Double-Wall Cardboard,Minor Damage,1664.9,620.19
+6775.41,5.72,Fragile Glassware,Double-Wall Cardboard,Severe Damage,1077.6,6157.25
+3623.67,2.87,Fragile Glassware,Double-Wall Cardboard,No Damage,672.8,0.0
+2152.45,0.25,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,265.8,0.0
+10814.85,0.25,Auto Parts,Double-Wall Cardboard,Minor Damage,1538.0,3760.47
+5005.63,5.71,Fragile Glassware,Poly Mailer,Minor Damage,,2365.84
+1384.92,2.22,Books & Media,Single-Wall Cardboard,Severe Damage,1056.1,1050.26
+5050.12,5.54,Auto Parts,Double-Wall Cardboard,Severe Damage,1323.6,3773.32
+3066.74,0.87,Cosmetics & Personal Care,Poly Mailer,No Damage,1108.7,0.0
+15421.49,10.34,Auto Parts,Double-Wall Cardboard,No Damage,301.5,0.0
+32732.59,4.58,Electronics,Bubble-Wrapped Cardboard,Severe Damage,1130.1,28235.21
+17747.98,4.08,Electronics,Bubble-Wrapped Cardboard,Severe Damage,1737.4,14209.61
+34084.17,2.7,Electronics,Single-Wall Cardboard,Minor Damage,1785.8,16877.04
+10515.62,21.29,Home Appliances,Single-Wall Cardboard,No Damage,1920.6,261.37
+7655.38,6.34,Auto Parts,Bubble-Wrapped Cardboard,Severe Damage,1972.6,5437.57
+16641.3,3.34,Electronics,Bubble-Wrapped Cardboard,No Damage,1446.2,0.0
+28208.98,11.91,Home Appliances,Single-Wall Cardboard,Minor Damage,2222.9,10462.1
+3953.48,1.35,Fragile Glassware,Single-Wall Cardboard,Severe Damage,1031.0,3874.41
+2464.96,0.25,Books & Media,Double-Wall Cardboard,No Damage,1097.0,0.0
+5592.34,0.85,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,1279.8,2197.83
+2286.38,0.86,Apparel,Double-Wall Cardboard,Minor Damage,2211.4,763.08
+3282.03,2.48,Auto Parts,Single-Wall Cardboard,No Damage,418.9,0.0
+3757.95,3.44,Fragile Glassware,Wooden Crate,Severe Damage,125.4,2906.07
+4466.54,3.88,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,1756.3,4121.86
+4583.06,1.12,Apparel,Bubble-Wrapped Cardboard,No Damage,1604.4,0.0
+18203.26,2.98,Electronics,Single-Wall Cardboard,Severe Damage,1642.5,17291.23
+17232.37,1.82,Electronics,Wooden Crate,No Damage,715.3,0.0
+13672.66,3.3,Electronics,Bubble-Wrapped Cardboard,Severe Damage,222.5,10628.66
+1061.75,1.22,Cosmetics & Personal Care,Wooden Crate,No Damage,2314.5,0.0
+8790.43,8.12,Home Appliances,Wooden Crate,Minor Damage,1983.8,3630.61
+2101.05,2.79,Books & Media,Single-Wall Cardboard,No Damage,1785.7,0.0
+13040.95,2.94,Home Appliances,Single-Wall Cardboard,Severe Damage,1502.0,10955.5
+3204.92,8.42,Auto Parts,Single-Wall Cardboard,Minor Damage,256.1,904.16
+1765.2,1.58,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,1557.9,0.0
+5696.16,1.64,Electronics,Single-Wall Cardboard,Minor Damage,1361.7,2485.29
+1656.56,0.57,Apparel,Bubble-Wrapped Cardboard,No Damage,936.3,0.0
+4603.33,10.52,Auto Parts,Single-Wall Cardboard,Severe Damage,90.8,3743.37
+16192.75,10.57,Home Appliances,Poly Mailer,Minor Damage,1713.0,6908.21
+4013.67,0.75,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,2191.9,0.0
+3092.9,3.47,Auto Parts,Single-Wall Cardboard,Minor Damage,1138.5,1213.97
+3869.54,1.06,Fragile Glassware,Single-Wall Cardboard,Minor Damage,2287.3,1907.11
+7853.57,8.31,Auto Parts,Poly Mailer,Severe Damage,1506.0,5740.86
+13744.6,0.25,Electronics,Single-Wall Cardboard,No Damage,813.9,0.0
+16996.89,13.35,Home Appliances,Single-Wall Cardboard,No Damage,1301.6,0.0
+1474.6,0.89,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,2167.9,1218.99
+10255.98,14.53,Home Appliances,Double-Wall Cardboard,Severe Damage,,8372.91
+7096.98,4.99,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1235.7,3283.11
+18811.26,0.25,Electronics,Wooden Crate,Severe Damage,159.5,14887.86
+1806.8,2.04,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,910.8,712.82
+3158.88,0.5,Books & Media,Wooden Crate,No Damage,1391.2,0.0
+21852.96,4.24,Home Appliances,Double-Wall Cardboard,No Damage,756.6,327.05
+2068.31,1.74,Books & Media,Bubble-Wrapped Cardboard,Severe Damage,2088.5,1375.79
+6624.18,4.48,Auto Parts,Single-Wall Cardboard,Minor Damage,2396.9,2842.26
+23326.12,0.88,Electronics,Poly Mailer,Minor Damage,152.9,9368.58
+2402.48,1.51,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,2170.8,1761.96
+18339.84,2.49,Electronics,Double-Wall Cardboard,No Damage,1994.8,0.0
+1857.63,0.93,Books & Media,Wooden Crate,Severe Damage,790.4,1216.57
+1488.05,1.03,Cosmetics & Personal Care,Poly Mailer,Minor Damage,1803.5,697.69
+2538.97,2.05,Apparel,Single-Wall Cardboard,No Damage,1308.5,0.0
+2331.89,1.37,Apparel,Wooden Crate,Minor Damage,331.4,371.14
+9297.29,2.62,Electronics,Single-Wall Cardboard,Severe Damage,306.2,6644.69
+15527.78,0.25,Electronics,Double-Wall Cardboard,Severe Damage,143.6,13303.23
+19584.23,2.36,Electronics,Bubble-Wrapped Cardboard,Minor Damage,2102.1,8469.74
+2100.51,0.39,Apparel,Bubble-Wrapped Cardboard,No Damage,387.8,0.0
+1209.39,0.73,Books & Media,Double-Wall Cardboard,No Damage,1594.7,0.0
+3160.08,1.73,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,567.8,0.0
+26744.66,10.36,Home Appliances,Double-Wall Cardboard,Severe Damage,2460.9,22172.75
+6237.11,3.34,Auto Parts,Double-Wall Cardboard,Minor Damage,1597.9,1817.18
+3765.99,4.91,Fragile Glassware,Double-Wall Cardboard,No Damage,2311.5,0.0
+2060.17,1.34,Fragile Glassware,Poly Mailer,No Damage,2207.3,0.0
+2842.69,1.7,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,1922.9,853.51
+3706.29,0.76,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,429.7,1107.08
+1137.89,3.45,Books & Media,Single-Wall Cardboard,Minor Damage,368.8,385.43
+9096.39,0.28,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,1203.3,0.0
+18132.64,8.37,Home Appliances,Double-Wall Cardboard,Severe Damage,1719.7,14334.81
+1242.62,1.16,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,1984.7,0.0
+25642.33,1.93,Electronics,Poly Mailer,Minor Damage,116.3,12533.03
+6488.27,11.48,Home Appliances,Single-Wall Cardboard,Severe Damage,1763.0,5667.87
+2134.71,2.0,Apparel,Poly Mailer,Minor Damage,713.4,640.64
+2969.17,2.27,Books & Media,Bubble-Wrapped Cardboard,No Damage,2082.6,0.0
+11759.57,1.46,Electronics,Poly Mailer,Minor Damage,2238.3,5766.77
+8267.66,1.59,Electronics,Poly Mailer,Severe Damage,719.2,7148.25
+3643.41,3.27,Fragile Glassware,Poly Mailer,Minor Damage,1545.9,1745.36
+5476.07,3.49,Fragile Glassware,Poly Mailer,No Damage,1478.1,54.77
+10656.6,1.51,Electronics,Double-Wall Cardboard,Severe Damage,2101.8,9221.29
+1321.35,2.85,Books & Media,Poly Mailer,Minor Damage,1380.8,478.94
+3142.87,1.18,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,2406.3,0.0
+10965.76,4.41,Fragile Glassware,Double-Wall Cardboard,Minor Damage,1234.6,4797.92
+3017.41,0.25,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,1646.5,1103.89
+5990.13,6.51,Fragile Glassware,Double-Wall Cardboard,Severe Damage,1955.9,5313.89
+4358.65,3.72,Fragile Glassware,Double-Wall Cardboard,Minor Damage,2118.8,2140.92
+6571.19,0.25,Auto Parts,Bubble-Wrapped Cardboard,Severe Damage,2261.2,5116.56
+1419.7,0.57,Apparel,Poly Mailer,No Damage,1066.1,6.06
+7547.51,0.25,Auto Parts,Double-Wall Cardboard,Minor Damage,1629.6,2310.69
+7829.99,5.59,Fragile Glassware,Poly Mailer,No Damage,1641.3,0.0
+3231.26,1.64,Auto Parts,Bubble-Wrapped Cardboard,No Damage,1440.5,0.0
+1418.24,2.03,Books & Media,Bubble-Wrapped Cardboard,No Damage,570.9,5.81
+5229.49,0.76,Fragile Glassware,Double-Wall Cardboard,Severe Damage,961.3,4499.74
+16509.33,9.58,Home Appliances,Double-Wall Cardboard,Minor Damage,556.3,5580.71
+20326.78,3.94,Electronics,Single-Wall Cardboard,No Damage,2407.0,0.0
+953.34,0.7,Apparel,Double-Wall Cardboard,Minor Damage,1741.9,306.65
+1868.78,1.64,Cosmetics & Personal Care,Poly Mailer,Minor Damage,1261.0,695.98
+9048.38,7.8,Auto Parts,Double-Wall Cardboard,Severe Damage,2065.5,6948.84
+5120.94,0.25,Fragile Glassware,Poly Mailer,Severe Damage,871.1,4355.03
+10846.53,11.92,Home Appliances,Single-Wall Cardboard,Severe Damage,1677.7,9047.01
+5706.85,1.02,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,986.5,4588.58
+1616.16,0.25,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,43.4,0.0
+1244.11,0.5,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,1750.3,946.08
+1414.83,1.6,Books & Media,Single-Wall Cardboard,No Damage,1284.9,0.0
+14426.9,11.71,Home Appliances,Poly Mailer,Minor Damage,1687.8,6694.66
+20531.43,0.67,Home Appliances,Single-Wall Cardboard,No Damage,20.6,0.0
+5396.59,13.33,Auto Parts,Bubble-Wrapped Cardboard,Severe Damage,915.0,3820.13
+4529.16,2.98,Fragile Glassware,Single-Wall Cardboard,No Damage,452.1,0.0
+7499.56,3.95,Fragile Glassware,Single-Wall Cardboard,Minor Damage,637.9,2983.67
+1172.76,0.43,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,1933.2,350.24
+1019.41,0.25,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,419.6,896.66
+23777.98,3.28,Electronics,Double-Wall Cardboard,Minor Damage,450.6,7790.39
+16407.38,2.84,Electronics,Bubble-Wrapped Cardboard,Severe Damage,2358.7,13520.39
+2252.97,1.48,Apparel,Poly Mailer,No Damage,2226.0,12.7
+1850.78,0.25,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,833.6,1431.83
+6212.17,0.48,Auto Parts,Bubble-Wrapped Cardboard,No Damage,282.9,25.6
+2088.55,3.77,Fragile Glassware,Double-Wall Cardboard,No Damage,,0.0
+1584.87,1.79,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,667.5,520.17
+2956.0,0.68,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,517.2,0.0
+1592.8,1.58,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,1862.8,0.0
+895.9,0.25,Books & Media,Poly Mailer,Minor Damage,1185.1,328.26
+27896.1,1.12,Electronics,Double-Wall Cardboard,Severe Damage,713.8,22858.56
+4616.77,0.67,Apparel,Double-Wall Cardboard,Minor Damage,620.9,1162.18
+1470.18,1.56,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,1843.5,386.42
+5005.31,0.37,Apparel,Single-Wall Cardboard,Minor Damage,,1808.28
+19012.73,13.8,Home Appliances,Single-Wall Cardboard,Minor Damage,2451.2,10237.04
+21872.84,4.16,Home Appliances,Poly Mailer,Severe Damage,30.1,18176.24
+2888.24,1.2,Apparel,Bubble-Wrapped Cardboard,Minor Damage,2106.3,715.0
+2395.62,5.85,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,1793.5,1084.16
+4696.21,6.67,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,1487.7,3929.45
+14875.47,1.9,Electronics,Double-Wall Cardboard,Severe Damage,1559.5,13202.83
+10530.57,2.32,Electronics,Wooden Crate,No Damage,1740.4,0.0
+1493.67,0.25,Fragile Glassware,Single-Wall Cardboard,No Damage,1391.9,22.75
+4042.94,1.81,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,568.7,0.0
+8826.96,1.54,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,1109.3,6741.06
+881.76,0.32,Books & Media,Single-Wall Cardboard,Minor Damage,2464.3,303.36
+3287.56,10.4,Auto Parts,Single-Wall Cardboard,Severe Damage,2029.8,2683.71
+2763.71,1.27,Apparel,Poly Mailer,No Damage,1858.6,0.0
+14071.62,,Auto Parts,Double-Wall Cardboard,Severe Damage,1022.9,10177.07
+15427.77,10.94,Home Appliances,Poly Mailer,Minor Damage,1162.0,6895.57
+4309.07,2.39,Fragile Glassware,Double-Wall Cardboard,No Damage,1194.2,0.0
+1649.52,2.19,Apparel,Poly Mailer,Severe Damage,182.9,1201.83
+10223.49,4.72,Electronics,Single-Wall Cardboard,No Damage,1060.5,30.76
+2825.44,3.53,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,1702.9,1137.03
+1659.26,0.68,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,2025.2,1274.28
+2874.83,1.59,Apparel,Single-Wall Cardboard,No Damage,286.5,0.0
+3347.3,1.57,Apparel,Single-Wall Cardboard,Minor Damage,2360.5,847.67
+3716.67,2.27,Books & Media,Single-Wall Cardboard,No Damage,1067.5,0.0
+856.93,0.68,Books & Media,Wooden Crate,No Damage,921.5,0.0
+1775.17,1.24,Apparel,Bubble-Wrapped Cardboard,Severe Damage,2313.4,1073.65
+1444.01,1.47,Books & Media,Single-Wall Cardboard,Severe Damage,282.6,1117.07
+2460.27,2.39,Apparel,Bubble-Wrapped Cardboard,Severe Damage,2049.8,1427.28
+36292.94,7.62,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,1486.8,11196.67
+23843.23,3.9,Electronics,Double-Wall Cardboard,No Damage,542.2,0.0
+580.49,1.44,Books & Media,Double-Wall Cardboard,No Damage,33.5,0.0
+7960.76,3.84,Electronics,Single-Wall Cardboard,Minor Damage,1258.3,3129.69
+20948.5,2.1,Electronics,Single-Wall Cardboard,No Damage,91.1,0.0
+5427.61,3.54,Fragile Glassware,Poly Mailer,Severe Damage,176.8,4998.5
+4948.53,7.03,Auto Parts,Single-Wall Cardboard,No Damage,1732.4,0.0
+7167.92,0.53,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,1958.1,6193.83
+1662.67,2.71,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,709.2,733.19
+1854.18,0.41,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,606.5,1419.24
+14511.78,8.66,Home Appliances,Poly Mailer,Severe Damage,1680.9,12902.66
+22890.12,1.11,Electronics,Bubble-Wrapped Cardboard,Minor Damage,2273.6,7473.84
+1804.59,0.25,Apparel,Single-Wall Cardboard,Minor Damage,2494.3,524.22
+15918.25,7.79,Home Appliances,Single-Wall Cardboard,Minor Damage,1676.1,6922.08
+3566.87,0.78,Apparel,Single-Wall Cardboard,Minor Damage,1565.8,995.44
+6081.25,10.65,Auto Parts,Single-Wall Cardboard,Minor Damage,147.4,1944.79
+4502.6,0.25,Apparel,Bubble-Wrapped Cardboard,Minor Damage,1584.9,1370.24
+13895.41,13.93,Home Appliances,Poly Mailer,Minor Damage,440.4,5902.91
+3449.0,0.49,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,1814.4,1443.07
+1179.4,2.89,Books & Media,Poly Mailer,Minor Damage,1766.4,407.55
+6746.35,4.95,Auto Parts,Single-Wall Cardboard,Minor Damage,1240.9,2800.41
+1125.37,3.59,Books & Media,Poly Mailer,Minor Damage,499.9,365.71
+1156.24,1.31,Cosmetics & Personal Care,Poly Mailer,Minor Damage,1075.9,415.67
+17557.07,9.13,Auto Parts,Double-Wall Cardboard,Minor Damage,1152.6,5261.14
+6895.96,0.25,Electronics,Double-Wall Cardboard,No Damage,1821.9,0.0
+5927.72,1.42,Apparel,Single-Wall Cardboard,Minor Damage,2392.3,1884.77
+2217.64,1.3,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,152.9,1688.15
+5872.98,1.55,Fragile Glassware,Single-Wall Cardboard,Severe Damage,1168.3,5307.97
+907.37,0.81,Apparel,Single-Wall Cardboard,Severe Damage,102.4,598.01
+13797.9,1.26,Electronics,Bubble-Wrapped Cardboard,Severe Damage,212.6,10885.38
+4635.88,0.31,Apparel,Single-Wall Cardboard,Severe Damage,2382.3,3413.39
+1847.97,0.85,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,883.2,1560.44
+6557.79,4.63,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,2375.6,0.0
+8310.6,2.17,Apparel,Single-Wall Cardboard,No Damage,641.7,199.39
+9067.26,7.72,Auto Parts,Single-Wall Cardboard,Minor Damage,2422.2,3136.1
+1182.47,2.25,Books & Media,Double-Wall Cardboard,No Damage,1108.4,0.0
+10935.78,5.11,Electronics,Poly Mailer,Minor Damage,967.9,4518.43
+16929.47,16.98,Home Appliances,Single-Wall Cardboard,Minor Damage,1149.4,7442.45
+1568.83,0.46,Apparel,Single-Wall Cardboard,Minor Damage,1505.7,418.55
+4930.37,2.41,Apparel,Poly Mailer,Minor Damage,1871.9,1895.85
+19278.17,1.7,Electronics,Wooden Crate,Minor Damage,2407.6,7022.16
+2843.6,0.25,Books & Media,Wooden Crate,No Damage,1404.9,0.0
+14958.88,1.31,Electronics,Bubble-Wrapped Cardboard,Severe Damage,1957.5,11825.91
+3030.13,2.42,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,2372.7,2733.57
+3089.14,1.69,Apparel,Double-Wall Cardboard,Minor Damage,1435.6,916.7
+22948.62,2.71,Electronics,Double-Wall Cardboard,Severe Damage,2360.8,19432.19
+13785.42,3.99,Electronics,Poly Mailer,Severe Damage,637.7,11271.23
+1191.28,0.79,Apparel,Bubble-Wrapped Cardboard,No Damage,1617.3,0.0
+22081.77,4.83,Electronics,Single-Wall Cardboard,No Damage,477.6,547.92
+14269.7,2.86,Electronics,Poly Mailer,Severe Damage,234.1,12976.18
+15444.9,2.58,Electronics,Double-Wall Cardboard,No Damage,623.2,0.0
+18562.35,6.71,Home Appliances,,No Damage,1281.0,0.0
+2013.36,2.64,Fragile Glassware,Single-Wall Cardboard,Severe Damage,1525.5,1873.84
+24306.28,,Electronics,Wooden Crate,Minor Damage,1327.7,8972.77
+3994.42,0.55,Cosmetics & Personal Care,Wooden Crate,Severe Damage,2415.0,3444.44
+4807.73,1.11,Apparel,Single-Wall Cardboard,No Damage,772.0,14.2
+2554.69,4.94,Fragile Glassware,Double-Wall Cardboard,Severe Damage,1946.4,2415.15
+4969.52,7.99,Auto Parts,Double-Wall Cardboard,Minor Damage,988.9,1247.51
+15739.38,10.01,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,2167.2,13370.93
+6767.88,3.05,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,847.9,3242.85
+943.68,2.14,Books & Media,Poly Mailer,No Damage,1384.4,0.0
+1183.62,1.72,Apparel,Poly Mailer,Severe Damage,1375.4,916.02
+7651.87,1.28,Electronics,Double-Wall Cardboard,Severe Damage,291.8,7063.78
+18288.51,8.19,Home Appliances,Double-Wall Cardboard,Minor Damage,594.1,7011.22
+2538.8,3.62,Fragile Glassware,Single-Wall Cardboard,No Damage,2322.6,0.0
+1532.19,1.27,Apparel,Bubble-Wrapped Cardboard,Minor Damage,2075.2,312.81
+6425.77,1.84,Auto Parts,Poly Mailer,Minor Damage,857.8,2187.26
+3259.08,0.36,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,1569.6,1206.75
+10694.45,0.25,Home Appliances,Single-Wall Cardboard,No Damage,2363.5,0.0
+5279.66,0.9,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,1752.5,1525.04
+1739.08,1.17,Apparel,Double-Wall Cardboard,No Damage,2160.1,0.0
+2067.91,0.55,Cosmetics & Personal Care,Poly Mailer,Minor Damage,1223.9,888.95
+12179.01,1.95,Electronics,Single-Wall Cardboard,No Damage,2235.0,0.0
+6913.81,5.57,Fragile Glassware,Wooden Crate,Severe Damage,1449.9,6211.95
+3068.88,1.35,Apparel,Bubble-Wrapped Cardboard,No Damage,469.1,24.73
+678.73,0.54,Books & Media,Single-Wall Cardboard,Severe Damage,1165.6,485.0
+2978.93,1.26,Apparel,Wooden Crate,Minor Damage,2361.2,894.29
+38796.07,4.62,Home Appliances,Single-Wall Cardboard,Minor Damage,1913.9,19144.72
+6057.8,0.86,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,431.7,5063.33
+25781.78,14.99,Home Appliances,Poly Mailer,Severe Damage,911.7,22421.41
+2248.15,0.37,Apparel,Single-Wall Cardboard,Severe Damage,2441.6,1616.25
+5764.15,1.39,Home Appliances,Bubble-Wrapped Cardboard,No Damage,1155.9,0.0
+2681.57,1.36,Apparel,Single-Wall Cardboard,No Damage,1605.0,0.0
+7091.35,11.86,Home Appliances,Double-Wall Cardboard,No Damage,1640.4,0.0
+5964.89,1.74,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,387.6,4881.8
+4066.03,6.47,Auto Parts,Single-Wall Cardboard,No Damage,976.7,0.0
+11179.55,8.11,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,1095.9,2908.96
+13192.75,9.29,Home Appliances,Bubble-Wrapped Cardboard,No Damage,2044.2,229.31
+1454.07,0.33,Cosmetics & Personal Care,Poly Mailer,Minor Damage,314.3,565.86
+11612.62,6.43,Home Appliances,Bubble-Wrapped Cardboard,No Damage,1370.5,0.0
+14415.75,1.04,Electronics,Wooden Crate,No Damage,94.0,0.0
+2555.91,1.86,Books & Media,Single-Wall Cardboard,Severe Damage,420.2,1823.45
+7109.88,1.02,Fragile Glassware,,Minor Damage,1845.6,3360.63
+1395.56,,Books & Media,Single-Wall Cardboard,Minor Damage,1891.6,441.37
+8548.57,3.51,Auto Parts,Double-Wall Cardboard,No Damage,350.2,157.24
+26420.62,7.01,Auto Parts,,Minor Damage,1673.4,8729.48
+30215.76,0.42,Electronics,Single-Wall Cardboard,Minor Damage,1984.8,13926.98
+1143.2,2.44,Books & Media,Single-Wall Cardboard,Severe Damage,162.0,779.87
+11389.88,4.17,Auto Parts,Bubble-Wrapped Cardboard,No Damage,2424.8,221.71
+3526.16,1.68,Apparel,Single-Wall Cardboard,No Damage,1562.8,0.0
+1426.1,1.92,Apparel,Bubble-Wrapped Cardboard,No Damage,137.5,0.0
+15696.63,8.48,Auto Parts,Single-Wall Cardboard,Minor Damage,88.1,5531.25
+25553.91,2.23,Electronics,Bubble-Wrapped Cardboard,Severe Damage,312.6,19205.3
+7671.62,4.53,Home Appliances,Single-Wall Cardboard,No Damage,543.1,0.0
+19973.97,2.09,Electronics,Single-Wall Cardboard,Minor Damage,222.5,6764.23
+5289.15,0.41,Apparel,Single-Wall Cardboard,Severe Damage,837.0,3494.94
+1657.39,0.26,Apparel,Bubble-Wrapped Cardboard,Minor Damage,2293.0,445.74
+19490.3,2.19,Electronics,Single-Wall Cardboard,No Damage,1979.8,407.71
+13489.33,0.25,Electronics,Double-Wall Cardboard,Minor Damage,1231.9,5004.69
+6786.84,4.13,Electronics,Double-Wall Cardboard,Severe Damage,,6148.52
+1241.96,1.18,Books & Media,Single-Wall Cardboard,Severe Damage,1171.5,872.73
+2546.1,0.47,Apparel,Bubble-Wrapped Cardboard,Severe Damage,791.9,1532.21
+19866.06,2.49,Electronics,Double-Wall Cardboard,No Damage,1997.8,0.0
+9642.75,3.53,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1691.2,3535.18
+14909.49,2.63,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1319.8,4924.36
+2063.18,4.52,Fragile Glassware,Double-Wall Cardboard,No Damage,2433.8,0.0
+20337.95,4.13,Electronics,Single-Wall Cardboard,Severe Damage,,17983.95
+1207.05,2.28,Books & Media,Double-Wall Cardboard,No Damage,537.0,0.0
+8895.59,4.76,Fragile Glassware,Single-Wall Cardboard,Severe Damage,88.8,7739.44
+3007.51,1.83,Apparel,Bubble-Wrapped Cardboard,Severe Damage,2284.4,2062.36
+6797.14,0.8,Electronics,Double-Wall Cardboard,No Damage,727.6,0.0
+8843.74,2.83,Electronics,Double-Wall Cardboard,Minor Damage,2431.3,3325.98
+1308.8,1.18,Cosmetics & Personal Care,,Minor Damage,2363.7,551.64
+32668.08,1.46,Home Appliances,Double-Wall Cardboard,Severe Damage,2300.3,30120.21
+3234.68,0.25,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,1736.7,1367.67
+12799.5,1.46,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,499.7,4310.74
+40905.54,2.75,Electronics,Single-Wall Cardboard,No Damage,638.0,0.0
+2485.68,5.02,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1561.2,1072.51
+1735.92,1.6,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,275.4,0.0
+4333.47,1.76,Cosmetics & Personal Care,Poly Mailer,Severe Damage,596.5,3351.03
+5706.1,0.25,Apparel,Single-Wall Cardboard,No Damage,60.1,0.0
+944.72,0.56,Books & Media,Single-Wall Cardboard,No Damage,40.0,0.0
+3032.15,0.25,Cosmetics & Personal Care,Wooden Crate,No Damage,447.9,0.0
+5664.15,16.52,Home Appliances,Bubble-Wrapped Cardboard,No Damage,987.3,0.0
+2964.65,1.42,Apparel,Double-Wall Cardboard,Minor Damage,484.6,871.44
+2060.17,1.34,Fragile Glassware,Poly Mailer,No Damage,2207.3,0.0
+6322.59,13.27,Auto Parts,Single-Wall Cardboard,No Damage,1303.5,0.0
+25741.31,7.16,Home Appliances,,Minor Damage,1648.9,11760.73
+2117.29,1.13,Apparel,Single-Wall Cardboard,No Damage,694.3,0.0
+972.19,1.65,Books & Media,Single-Wall Cardboard,Minor Damage,1611.1,317.19
+27561.99,4.2,Electronics,Wooden Crate,No Damage,307.9,0.0
+5574.12,0.36,Cosmetics & Personal Care,Poly Mailer,Minor Damage,1557.3,2233.92
+9787.4,1.31,Fragile Glassware,Wooden Crate,No Damage,405.4,0.0
+16039.99,2.18,Electronics,Bubble-Wrapped Cardboard,No Damage,171.4,0.0
+16812.54,2.06,Electronics,Double-Wall Cardboard,No Damage,771.2,0.0
+4018.0,4.97,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,944.1,0.0
+2275.18,1.1,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,204.0,1859.04
+3533.3,1.73,Apparel,Wooden Crate,Minor Damage,1513.8,1044.28
+4393.7,1.47,Apparel,Single-Wall Cardboard,Minor Damage,1719.9,1382.72
+5227.21,1.2,Apparel,Bubble-Wrapped Cardboard,No Damage,1670.3,0.0
+3199.25,1.07,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,2144.4,0.0
+4469.37,0.75,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,2493.3,0.0
+7107.81,3.2,Electronics,Poly Mailer,Minor Damage,2412.2,3334.5
+766.85,1.6,Books & Media,Poly Mailer,Severe Damage,1826.5,632.87
+2857.83,1.65,Apparel,Wooden Crate,Severe Damage,542.2,1719.74
+6560.69,0.25,Electronics,Single-Wall Cardboard,Minor Damage,529.1,2669.64
+6698.88,1.88,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,1685.6,2447.11
+1862.01,1.46,Apparel,,Severe Damage,877.5,1260.26
+3353.09,1.22,Apparel,Poly Mailer,Severe Damage,730.8,2123.04
+4954.31,3.9,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,1947.4,0.0
+6005.75,0.25,Home Appliances,Double-Wall Cardboard,Minor Damage,1068.1,2097.56
+14618.6,1.37,Electronics,Double-Wall Cardboard,No Damage,1043.6,150.46
+11334.46,9.58,Auto Parts,Poly Mailer,Severe Damage,188.5,9350.62
+6250.1,3.51,Auto Parts,Double-Wall Cardboard,No Damage,362.9,0.0
+8601.99,0.25,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,2432.5,3284.64
+16749.79,15.88,Auto Parts,Double-Wall Cardboard,No Damage,2229.8,0.0
+11434.94,11.51,Auto Parts,Single-Wall Cardboard,Minor Damage,2071.9,4184.41
+2263.8,2.36,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,95.1,732.01
+5315.03,0.87,Apparel,Double-Wall Cardboard,Severe Damage,2186.0,3788.09
+4991.39,1.03,Home Appliances,Single-Wall Cardboard,No Damage,1982.6,81.49
+1415.94,0.55,Apparel,Wooden Crate,Minor Damage,2160.8,397.23
+5613.08,1.06,Fragile Glassware,Double-Wall Cardboard,Severe Damage,1596.8,5373.66
+2694.84,2.01,Cosmetics & Personal Care,Poly Mailer,No Damage,1341.0,0.0
+4843.95,1.88,Apparel,Single-Wall Cardboard,Severe Damage,365.4,3265.73
+2402.22,0.52,Apparel,Double-Wall Cardboard,Severe Damage,2392.5,1702.46
+31280.13,3.91,Electronics,Single-Wall Cardboard,Minor Damage,1027.7,12485.82
+3298.75,0.5,Cosmetics & Personal Care,Poly Mailer,Minor Damage,834.2,1446.56
+3821.46,0.58,Apparel,Double-Wall Cardboard,Severe Damage,2049.4,2745.65
+5249.66,4.92,Auto Parts,Poly Mailer,Severe Damage,1568.7,4102.72
+11756.08,16.68,Home Appliances,Single-Wall Cardboard,No Damage,1204.7,0.0
+19278.17,1.7,Electronics,Wooden Crate,Minor Damage,2407.6,7022.16
+12070.01,1.89,Electronics,Bubble-Wrapped Cardboard,Minor Damage,400.9,4748.55
+3242.63,0.77,Apparel,Bubble-Wrapped Cardboard,Minor Damage,202.6,708.41
+2401.7,1.2,Apparel,Poly Mailer,Severe Damage,1865.3,1862.84
+1908.07,0.45,Apparel,Double-Wall Cardboard,Severe Damage,1993.4,1382.43
+3312.65,0.57,Apparel,Wooden Crate,Minor Damage,1043.5,559.62
+5750.56,3.82,Fragile Glassware,Double-Wall Cardboard,Severe Damage,1551.9,4823.69
+2041.39,1.1,Apparel,Poly Mailer,Minor Damage,701.6,526.02
+1222.72,0.88,Books & Media,Double-Wall Cardboard,No Damage,156.1,0.0
+1129.73,0.25,Books & Media,Bubble-Wrapped Cardboard,No Damage,2024.6,0.0
+2893.2,0.36,Fragile Glassware,Poly Mailer,No Damage,623.0,0.0
+28445.33,3.55,Electronics,Wooden Crate,No Damage,1360.6,0.0
+4110.59,0.25,Fragile Glassware,Double-Wall Cardboard,No Damage,963.1,0.0
+1976.78,1.55,Books & Media,Double-Wall Cardboard,Minor Damage,2142.2,688.11
+2667.4,1.64,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,773.8,1908.29
+7941.07,0.25,Electronics,Bubble-Wrapped Cardboard,No Damage,937.5,0.0
+21256.99,2.55,Home Appliances,,Severe Damage,1528.9,19315.33
+2970.74,,Fragile Glassware,Wooden Crate,No Damage,1644.0,0.0
+2038.29,0.91,Cosmetics & Personal Care,Wooden Crate,Severe Damage,1592.6,1428.58
+834.23,1.67,Books & Media,Double-Wall Cardboard,Severe Damage,295.5,652.35
+3084.68,4.5,Fragile Glassware,Single-Wall Cardboard,Severe Damage,,2832.67
+29373.84,1.52,Electronics,Double-Wall Cardboard,Minor Damage,1164.8,11603.63
+1552.57,2.31,Books & Media,Single-Wall Cardboard,No Damage,1808.3,28.87
+18017.18,3.39,Electronics,Bubble-Wrapped Cardboard,Minor Damage,84.5,6054.43
+2965.77,4.29,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,1852.0,2283.29
+14169.56,0.25,Auto Parts,Wooden Crate,Severe Damage,2202.9,10216.1
+23698.77,4.21,Electronics,Single-Wall Cardboard,Severe Damage,1978.2,21220.07
+6917.91,1.39,Apparel,Wooden Crate,Minor Damage,2126.6,1668.22
+7761.36,1.42,Apparel,Single-Wall Cardboard,No Damage,2201.0,127.47
+17575.21,2.53,Electronics,Double-Wall Cardboard,Severe Damage,,15580.96
+2628.2,2.02,Fragile Glassware,Single-Wall Cardboard,Severe Damage,291.8,1986.79
+1606.4,0.25,Apparel,Single-Wall Cardboard,Minor Damage,1508.2,525.78
+2083.95,1.36,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,387.0,452.6
+15131.43,1.08,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,496.5,4227.88
+7594.54,1.29,Electronics,Poly Mailer,Severe Damage,17.7,6331.47
+13190.98,1.38,Electronics,Bubble-Wrapped Cardboard,Severe Damage,459.9,10946.86
+5144.64,1.07,Apparel,Double-Wall Cardboard,Minor Damage,597.5,1619.43
+6387.96,2.77,Auto Parts,Poly Mailer,Severe Damage,2259.3,5100.08
+4976.75,4.29,Fragile Glassware,Wooden Crate,No Damage,1407.1,0.0
+2021.71,1.88,Fragile Glassware,Double-Wall Cardboard,Minor Damage,1652.8,934.06
+4475.03,3.14,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,2060.2,0.0
+4379.31,6.7,Fragile Glassware,Single-Wall Cardboard,Severe Damage,177.8,4044.78
+22590.74,15.58,Home Appliances,Double-Wall Cardboard,Severe Damage,1667.0,20320.72
+1549.47,0.25,Apparel,Single-Wall Cardboard,Severe Damage,947.5,1099.22
+18989.63,4.44,Home Appliances,Bubble-Wrapped Cardboard,No Damage,1449.2,0.0
+19888.59,0.65,Electronics,Double-Wall Cardboard,Severe Damage,2071.2,17750.93
+10420.09,10.73,Auto Parts,Double-Wall Cardboard,No Damage,1009.5,0.0
+12950.69,2.71,Electronics,Double-Wall Cardboard,No Damage,740.5,0.0
+13316.06,4.99,Home Appliances,Single-Wall Cardboard,No Damage,1069.4,0.0
+5765.72,0.52,Apparel,Wooden Crate,Minor Damage,1459.4,1220.41
+2319.31,0.25,Books & Media,Poly Mailer,Severe Damage,2265.7,1732.44
+1263.51,1.58,Books & Media,Single-Wall Cardboard,Severe Damage,1532.0,914.0
+44422.81,5.46,Home Appliances,Single-Wall Cardboard,Severe Damage,1864.7,39560.27
+1813.3,1.9,Apparel,Bubble-Wrapped Cardboard,No Damage,211.5,21.93
+16612.95,3.13,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,228.2,0.0
+5781.32,5.22,Auto Parts,Single-Wall Cardboard,Severe Damage,1102.9,4063.87
+2051.49,0.34,Apparel,Bubble-Wrapped Cardboard,Minor Damage,549.3,411.07
+946.03,2.19,Books & Media,Bubble-Wrapped Cardboard,No Damage,2265.4,0.0
+20501.72,2.01,Electronics,Single-Wall Cardboard,Severe Damage,2152.6,18352.91
+2568.47,1.06,Apparel,Single-Wall Cardboard,Severe Damage,2215.1,1890.63
+14657.87,0.43,Electronics,Double-Wall Cardboard,No Damage,1779.8,0.0
+14329.21,7.37,Home Appliances,Bubble-Wrapped Cardboard,No Damage,1775.7,0.0
+11608.0,4.22,Home Appliances,Double-Wall Cardboard,Severe Damage,1099.1,10539.5
+5678.53,3.95,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,155.8,4478.23
+7621.29,2.35,Electronics,Poly Mailer,No Damage,160.5,0.0
+6111.82,4.44,Auto Parts,Single-Wall Cardboard,No Damage,746.5,0.0
+12259.69,7.68,Home Appliances,Poly Mailer,Severe Damage,1293.8,11163.68
+2932.51,0.65,Apparel,Double-Wall Cardboard,No Damage,2059.3,39.78
+6907.06,0.25,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,718.3,5645.88
+10302.08,2.16,Electronics,Single-Wall Cardboard,Minor Damage,900.5,3734.87
+6529.71,0.25,Electronics,Double-Wall Cardboard,Minor Damage,1086.8,3024.23
+837.36,0.85,Books & Media,Double-Wall Cardboard,Severe Damage,681.2,571.39
+6729.53,0.41,Cosmetics & Personal Care,Poly Mailer,No Damage,624.5,0.0
+14955.71,,Auto Parts,Double-Wall Cardboard,No Damage,1286.6,0.0
+1986.0,3.25,Fragile Glassware,Single-Wall Cardboard,No Damage,955.4,11.6
+3576.44,2.57,Fragile Glassware,Single-Wall Cardboard,Minor Damage,708.0,1633.46
+3446.23,1.79,Apparel,Bubble-Wrapped Cardboard,Minor Damage,2135.3,947.83
+10178.03,3.2,Electronics,Bubble-Wrapped Cardboard,No Damage,657.1,0.0
+3412.54,1.33,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,1808.9,2879.04
+4236.97,3.88,Fragile Glassware,Single-Wall Cardboard,Severe Damage,2472.8,3947.97
+1769.51,2.24,Apparel,Bubble-Wrapped Cardboard,Severe Damage,2052.6,1034.59
+12490.79,14.62,Home Appliances,Poly Mailer,Minor Damage,1127.6,4876.26
+7185.42,15.25,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,1189.2,5814.56
+1802.71,1.98,Books & Media,Single-Wall Cardboard,No Damage,1384.3,0.0
+4060.06,2.38,Apparel,Bubble-Wrapped Cardboard,No Damage,1210.1,0.0
+23604.63,1.21,Electronics,Single-Wall Cardboard,No Damage,1660.5,0.0
+6624.99,1.55,Apparel,Bubble-Wrapped Cardboard,No Damage,743.5,0.0
+5725.02,7.58,Auto Parts,Double-Wall Cardboard,Severe Damage,141.1,4128.27
+21199.91,15.84,Home Appliances,Wooden Crate,Minor Damage,1241.7,8309.41
+10284.12,2.66,Electronics,Bubble-Wrapped Cardboard,Minor Damage,2050.1,4200.66
+1388.89,1.33,Books & Media,Single-Wall Cardboard,Severe Damage,2435.8,1055.47
+2794.24,0.87,Cosmetics & Personal Care,Wooden Crate,Minor Damage,2258.0,877.46
+1686.11,0.43,Apparel,Poly Mailer,No Damage,1875.2,0.0
+9821.18,0.83,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,1575.3,6944.17
+1869.58,1.34,Books & Media,Poly Mailer,No Damage,564.6,0.0
+1277.18,1.95,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,1398.2,4.69
+841.75,0.25,Cosmetics & Personal Care,Wooden Crate,Minor Damage,1760.4,283.6
+22992.78,8.5,Home Appliances,Single-Wall Cardboard,Severe Damage,1830.4,19763.38
+4064.6,1.4,Books & Media,Single-Wall Cardboard,Severe Damage,473.7,2627.09
+2619.69,2.01,Fragile Glassware,Single-Wall Cardboard,Severe Damage,2089.3,2328.77
+24152.02,9.17,Home Appliances,Single-Wall Cardboard,Severe Damage,1601.4,19218.62
+2641.71,0.32,Fragile Glassware,Wooden Crate,Minor Damage,2066.1,1039.76
+8860.77,9.81,Home Appliances,Wooden Crate,Severe Damage,172.9,7270.4
+1784.21,0.25,Apparel,Bubble-Wrapped Cardboard,Severe Damage,405.1,1055.07
+5141.26,4.53,Fragile Glassware,Double-Wall Cardboard,Minor Damage,518.0,2105.58
+997.95,0.25,Books & Media,,Severe Damage,1738.2,725.08
+803.59,2.52,Books & Media,Wooden Crate,Severe Damage,914.4,493.73
+1169.59,1.73,Books & Media,Single-Wall Cardboard,No Damage,1034.5,0.0
+13035.77,0.34,Electronics,Bubble-Wrapped Cardboard,Minor Damage,917.6,5057.9
+5379.89,0.25,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,331.7,4430.82
+48087.93,14.53,Home Appliances,Double-Wall Cardboard,No Damage,103.1,0.0
+3994.67,0.77,Apparel,Single-Wall Cardboard,Minor Damage,1394.4,1300.62
+38045.05,3.08,Electronics,Bubble-Wrapped Cardboard,Severe Damage,2092.8,31545.32
+27373.24,3.26,Electronics,Single-Wall Cardboard,No Damage,2111.6,0.0
+17041.0,9.21,Home Appliances,Single-Wall Cardboard,Severe Damage,387.1,14966.75
+5582.01,2.96,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,2396.7,2332.88
+9878.89,8.18,Auto Parts,Bubble-Wrapped Cardboard,Severe Damage,327.9,7042.02
+2440.68,1.31,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,289.4,719.37
+13485.5,0.25,Home Appliances,Poly Mailer,Minor Damage,761.1,5266.05
+1704.34,2.35,Books & Media,Single-Wall Cardboard,Minor Damage,,530.95
+9588.25,8.07,Auto Parts,Bubble-Wrapped Cardboard,Severe Damage,454.5,6737.51
+21290.08,6.4,Home Appliances,Wooden Crate,Severe Damage,1409.2,17326.02
+6255.69,0.58,Fragile Glassware,Poly Mailer,Severe Damage,1246.0,5603.55
+4392.99,0.25,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,1779.1,1533.58
+3124.9,0.25,Cosmetics & Personal Care,,Severe Damage,482.7,2637.5
+7261.02,,Auto Parts,Double-Wall Cardboard,Severe Damage,36.9,5385.44
+7997.19,0.83,Auto Parts,Single-Wall Cardboard,Minor Damage,,2916.18
+5436.06,4.81,Auto Parts,Single-Wall Cardboard,No Damage,828.1,0.0
+4193.67,4.85,Fragile Glassware,Wooden Crate,Minor Damage,2074.1,1676.52
+17799.3,22.48,Home Appliances,Double-Wall Cardboard,No Damage,1385.4,377.81
+31606.0,2.98,Electronics,Poly Mailer,No Damage,24.6,0.0
+3946.65,6.27,Auto Parts,Single-Wall Cardboard,No Damage,1625.8,0.0
+10831.78,1.01,Electronics,Wooden Crate,Severe Damage,245.2,8452.89
+913.33,1.67,Books & Media,Bubble-Wrapped Cardboard,No Damage,1567.5,0.0
+14233.2,1.92,Electronics,Single-Wall Cardboard,Minor Damage,413.0,5652.87
+1748.62,0.25,Apparel,Double-Wall Cardboard,Minor Damage,1970.1,384.5
+4868.27,1.97,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,1174.8,3881.8
+10535.89,6.38,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,2099.6,0.0
+3792.77,2.15,Fragile Glassware,Poly Mailer,Minor Damage,130.3,1618.23
+1658.99,0.77,Apparel,Single-Wall Cardboard,Minor Damage,1889.2,621.74
+6891.79,5.4,Auto Parts,Poly Mailer,No Damage,71.3,0.0
+2894.98,1.88,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,930.8,63.82
+12834.32,8.15,Auto Parts,Poly Mailer,No Damage,1950.3,280.49
+2123.15,2.31,Apparel,Single-Wall Cardboard,Minor Damage,2144.3,526.15
+2174.81,1.75,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,2185.3,0.0
+4556.07,4.08,Electronics,Single-Wall Cardboard,Severe Damage,1355.1,4133.26
+19298.81,2.79,Electronics,Bubble-Wrapped Cardboard,No Damage,1523.8,0.0
+2007.13,1.81,Apparel,Single-Wall Cardboard,Minor Damage,345.4,582.46
+8863.15,2.1,Electronics,Single-Wall Cardboard,Severe Damage,1758.0,8685.89
+1716.43,1.59,Apparel,Poly Mailer,Minor Damage,1299.7,519.81
+8277.27,12.98,Home Appliances,Double-Wall Cardboard,No Damage,1124.2,0.0
+17631.22,12.81,Home Appliances,Wooden Crate,No Damage,1288.5,0.0
+3336.99,1.78,Fragile Glassware,Wooden Crate,No Damage,1962.3,0.0
+1304.04,0.25,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,1520.5,452.3
+2321.91,0.34,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,448.0,663.94
+24148.46,0.25,Home Appliances,Double-Wall Cardboard,No Damage,1434.5,0.0
+1593.05,1.11,Books & Media,Double-Wall Cardboard,Severe Damage,235.2,1130.42
+11788.6,4.57,Electronics,Single-Wall Cardboard,Severe Damage,1257.4,10724.99
+3285.4,0.94,Apparel,Bubble-Wrapped Cardboard,No Damage,1537.4,0.0
+4818.76,1.86,Apparel,Single-Wall Cardboard,No Damage,1137.4,68.54
+8730.07,8.72,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,2097.9,3521.24
+9674.98,5.11,Electronics,Poly Mailer,No Damage,2206.9,0.0
+1644.51,0.71,Books & Media,Bubble-Wrapped Cardboard,No Damage,948.3,0.0
+11375.32,3.55,Electronics,Single-Wall Cardboard,No Damage,1202.7,0.0
+13114.6,0.7,Electronics,Single-Wall Cardboard,Minor Damage,1508.6,5217.71
+7633.43,3.47,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1688.0,2818.68
+8128.65,2.98,Electronics,Single-Wall Cardboard,No Damage,1817.6,0.0
+8180.51,1.62,Apparel,Poly Mailer,Minor Damage,707.4,2197.12
+21889.19,8.8,Home Appliances,Double-Wall Cardboard,Minor Damage,330.3,6557.84
+9638.27,3.44,Electronics,Poly Mailer,Severe Damage,236.7,8112.35
+6931.1,8.63,Auto Parts,Single-Wall Cardboard,Minor Damage,1518.7,2586.25
+1292.31,2.49,Books & Media,Single-Wall Cardboard,No Damage,1911.2,0.0
+12619.33,14.38,Home Appliances,Double-Wall Cardboard,Severe Damage,122.7,9794.86
+12372.44,,Home Appliances,Wooden Crate,No Damage,1502.3,0.0
+3281.95,0.41,Apparel,Poly Mailer,No Damage,2475.7,0.0
+6108.22,0.25,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,1749.8,2397.69
+5536.74,2.9,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,1532.1,4990.73
+7789.3,7.66,Auto Parts,Poly Mailer,No Damage,1041.9,29.55
+13208.37,15.25,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,2453.8,11143.77
+3995.39,4.75,Auto Parts,Double-Wall Cardboard,No Damage,1249.9,0.0
+2802.85,0.51,Apparel,Bubble-Wrapped Cardboard,No Damage,1527.8,0.0
+12996.73,2.33,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1515.0,5286.92
+15381.67,9.26,Home Appliances,Double-Wall Cardboard,No Damage,851.1,0.0
+3107.25,2.21,Apparel,Single-Wall Cardboard,No Damage,709.1,0.0
+22942.15,1.77,Electronics,Single-Wall Cardboard,Minor Damage,418.5,8445.81
+4661.4,4.3,Fragile Glassware,Double-Wall Cardboard,No Damage,1242.1,0.0
+3728.95,1.8,Apparel,Poly Mailer,Minor Damage,2086.2,1393.19
+4430.02,9.68,Auto Parts,Double-Wall Cardboard,Severe Damage,1080.2,3161.81
+30090.85,3.13,Electronics,Double-Wall Cardboard,Minor Damage,653.8,10209.49
+12007.27,1.64,Home Appliances,Double-Wall Cardboard,Severe Damage,351.5,9634.91
+4817.05,2.85,Fragile Glassware,Single-Wall Cardboard,Severe Damage,1079.1,4361.14
+15873.18,1.39,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1781.3,6327.24
+6079.74,0.59,Apparel,Bubble-Wrapped Cardboard,No Damage,1612.4,0.0
+1183.22,1.51,Books & Media,Double-Wall Cardboard,Severe Damage,2038.1,882.58
+4806.33,4.55,Auto Parts,Wooden Crate,Severe Damage,1025.9,3328.05
+3083.36,2.03,Apparel,Single-Wall Cardboard,No Damage,1205.7,0.0
+706.18,1.13,Books & Media,Single-Wall Cardboard,Minor Damage,1846.0,268.82
+12746.55,0.61,Electronics,Poly Mailer,Minor Damage,1660.5,5687.91
+8433.55,0.25,Auto Parts,Single-Wall Cardboard,Severe Damage,1596.8,6139.97
+15725.67,1.37,Electronics,,Severe Damage,1857.3,13295.13
+3405.94,1.48,Apparel,Double-Wall Cardboard,Severe Damage,2350.6,2305.17
+12794.88,1.78,Electronics,Poly Mailer,Severe Damage,1861.8,11888.87
+10719.39,5.02,Electronics,Single-Wall Cardboard,Severe Damage,1984.3,9893.75
+4282.61,0.85,Books & Media,Poly Mailer,No Damage,1801.2,0.0
+47428.3,17.87,Home Appliances,Single-Wall Cardboard,Minor Damage,1975.7,20567.55
+4281.39,1.11,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,2298.1,0.0
+1712.37,0.35,Books & Media,Double-Wall Cardboard,No Damage,1146.3,10.91
+1134.46,1.5,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,1714.9,357.14
+1781.35,0.25,Books & Media,Bubble-Wrapped Cardboard,No Damage,159.2,24.29
+10161.56,7.27,Auto Parts,Double-Wall Cardboard,No Damage,2453.8,0.0
+3000.39,1.99,Books & Media,Bubble-Wrapped Cardboard,No Damage,2461.5,0.0
+2486.1,4.28,Fragile Glassware,Single-Wall Cardboard,Severe Damage,568.2,2199.47
+14581.0,15.34,Home Appliances,Single-Wall Cardboard,No Damage,177.0,220.24
+11179.55,8.11,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,1095.9,2908.96
+1268.41,3.01,Books & Media,Double-Wall Cardboard,No Damage,2220.5,0.0
+2185.72,0.25,Apparel,Bubble-Wrapped Cardboard,Severe Damage,1366.6,1276.18
+8360.09,0.25,Electronics,Bubble-Wrapped Cardboard,Minor Damage,459.8,2814.08
+4422.39,1.09,Apparel,Wooden Crate,No Damage,2400.7,0.0
+1725.79,1.82,Apparel,Double-Wall Cardboard,Severe Damage,2144.2,1193.67
+12756.36,11.6,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,1340.0,4885.05
+9160.44,14.57,Auto Parts,Single-Wall Cardboard,Minor Damage,641.6,2744.65
+1189.3,0.62,Cosmetics & Personal Care,Wooden Crate,Severe Damage,1674.5,924.59
+4055.69,1.72,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,203.0,1291.74
+6237.44,9.82,Auto Parts,Double-Wall Cardboard,Severe Damage,1125.7,4605.52
+3584.72,3.3,Books & Media,Single-Wall Cardboard,Severe Damage,1769.7,2733.83
+14781.53,0.25,Home Appliances,Single-Wall Cardboard,No Damage,2242.0,0.0
+17372.84,11.03,Home Appliances,Single-Wall Cardboard,Minor Damage,829.6,7258.79
+1103.19,0.78,Books & Media,Double-Wall Cardboard,Severe Damage,2283.6,828.14
+2175.05,3.19,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,883.8,712.97
+3395.55,0.91,Apparel,Bubble-Wrapped Cardboard,Severe Damage,1586.3,2245.28
+9448.28,19.09,Home Appliances,Single-Wall Cardboard,Severe Damage,2069.1,8860.03
+1992.47,1.06,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,481.2,1513.9
+5384.65,8.71,Auto Parts,Double-Wall Cardboard,Minor Damage,635.0,1850.27
+11295.11,17.57,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,,4524.47
+11085.58,10.28,Auto Parts,Bubble-Wrapped Cardboard,No Damage,2493.9,0.0
+20536.93,2.29,Electronics,Single-Wall Cardboard,Minor Damage,2441.7,8803.35
+1356.69,2.44,Apparel,Poly Mailer,Severe Damage,1508.9,942.24
+11700.16,3.55,Electronics,Single-Wall Cardboard,Severe Damage,920.9,10679.41
+1438.14,0.99,Books & Media,Single-Wall Cardboard,Severe Damage,1734.0,1061.33
+1631.89,2.7,Apparel,Double-Wall Cardboard,No Damage,1556.6,0.0
+8891.95,6.63,Fragile Glassware,Single-Wall Cardboard,Minor Damage,,3981.62
+3629.55,1.88,Fragile Glassware,Double-Wall Cardboard,No Damage,77.8,0.0
+1165.05,0.68,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,2049.0,400.55
+11938.21,3.21,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,803.1,9580.25
+5737.53,14.9,Auto Parts,Poly Mailer,Minor Damage,270.7,2195.12
+1145.03,2.77,Books & Media,Single-Wall Cardboard,Severe Damage,1278.7,871.31
+22272.59,17.98,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,298.2,6682.94
+7228.71,0.84,Apparel,Single-Wall Cardboard,Minor Damage,775.0,2209.28
+1635.04,0.89,Apparel,Wooden Crate,No Damage,852.2,0.0
+1168.57,0.25,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,463.6,347.17
+4610.27,0.37,Apparel,Wooden Crate,Minor Damage,2305.0,1398.23
+50454.34,11.25,Home Appliances,Poly Mailer,No Damage,2452.5,0.0
+11273.39,1.15,Electronics,Single-Wall Cardboard,Severe Damage,1985.0,10062.92
+3149.91,0.25,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,2109.4,0.0
+2268.52,1.02,Apparel,Wooden Crate,Severe Damage,2065.9,1406.56
+12099.3,0.84,Electronics,Double-Wall Cardboard,Severe Damage,2096.6,11164.27
+2744.31,1.19,Apparel,Double-Wall Cardboard,No Damage,732.8,0.0
+4228.55,0.41,Cosmetics & Personal Care,Poly Mailer,No Damage,1719.9,0.0
+2314.42,1.09,Apparel,Bubble-Wrapped Cardboard,No Damage,1419.2,0.0
+765.98,1.53,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,929.1,606.42
+12997.65,3.31,Home Appliances,Double-Wall Cardboard,No Damage,588.7,0.0
+1128.94,2.34,Books & Media,Double-Wall Cardboard,Severe Damage,2238.5,847.92
+1590.62,,Apparel,Poly Mailer,Minor Damage,1954.6,550.13
+29566.78,3.43,Electronics,Poly Mailer,No Damage,2064.5,0.0
+9687.21,5.94,Auto Parts,Bubble-Wrapped Cardboard,No Damage,1582.1,0.0
+10839.88,2.21,Electronics,Bubble-Wrapped Cardboard,Severe Damage,2287.1,8821.14
+2566.73,0.55,Apparel,Double-Wall Cardboard,Severe Damage,1946.9,1503.96
+11089.93,2.16,Electronics,Poly Mailer,Minor Damage,468.8,4201.34
+15267.2,0.48,Electronics,Single-Wall Cardboard,No Damage,968.6,0.0
+2573.31,0.25,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,625.1,731.67
+983.53,2.83,Books & Media,Bubble-Wrapped Cardboard,No Damage,2005.6,0.0
+3806.42,2.08,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,968.1,0.0
+10930.55,0.25,Auto Parts,Poly Mailer,Minor Damage,589.3,3930.59
+4341.72,0.25,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,263.1,3616.2
+28615.7,0.52,Electronics,Wooden Crate,Minor Damage,2127.7,12087.4
+1462.54,2.41,Fragile Glassware,Double-Wall Cardboard,Minor Damage,32.4,571.53
+1501.84,2.86,Books & Media,Double-Wall Cardboard,No Damage,352.1,0.0
+4175.12,3.03,Fragile Glassware,Poly Mailer,Severe Damage,1511.5,3728.47
+24965.45,2.51,Electronics,Bubble-Wrapped Cardboard,Severe Damage,28.0,21442.03
+20370.58,1.68,Electronics,Wooden Crate,Minor Damage,966.6,5907.35
+25239.81,2.15,Electronics,,Severe Damage,916.3,21161.89
+4693.81,3.04,Fragile Glassware,Single-Wall Cardboard,Severe Damage,450.0,4428.78
+1763.27,2.63,Apparel,Double-Wall Cardboard,Severe Damage,1058.3,1160.57
+6556.23,0.25,Home Appliances,Double-Wall Cardboard,No Damage,2161.9,0.0
+3264.63,1.96,Apparel,Poly Mailer,Minor Damage,990.4,1208.35
+13914.68,2.97,Auto Parts,Double-Wall Cardboard,Severe Damage,717.3,10198.46
+5450.07,0.81,Apparel,Single-Wall Cardboard,No Damage,1850.1,0.0
+33621.35,0.32,Electronics,Single-Wall Cardboard,No Damage,1882.1,0.0
+3662.77,0.77,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,500.3,1183.75
+5116.17,1.25,Electronics,Single-Wall Cardboard,Minor Damage,2375.1,2524.14
+19924.47,0.25,Electronics,Bubble-Wrapped Cardboard,Severe Damage,955.3,16889.67
+24791.72,3.07,Electronics,Wooden Crate,No Damage,1349.6,73.41
+1938.21,0.25,Apparel,Single-Wall Cardboard,Severe Damage,786.8,1434.81
+491.73,1.26,Books & Media,Bubble-Wrapped Cardboard,No Damage,63.1,0.0
+6248.3,3.16,Fragile Glassware,Wooden Crate,Severe Damage,1446.9,5317.66
+5394.04,1.62,Electronics,Double-Wall Cardboard,Minor Damage,2137.8,2474.91
+2061.91,1.07,Cosmetics & Personal Care,Poly Mailer,No Damage,2258.5,0.0
+16924.31,2.46,Electronics,Single-Wall Cardboard,Minor Damage,1526.4,6642.79
+3384.01,0.94,Apparel,Single-Wall Cardboard,Severe Damage,219.1,2071.44
+15625.27,13.67,Home Appliances,Poly Mailer,Minor Damage,672.4,6571.12
+13003.18,7.51,Auto Parts,Wooden Crate,Minor Damage,2035.9,4026.45
+24921.5,1.1,Electronics,Bubble-Wrapped Cardboard,Severe Damage,442.8,20525.41
+44062.38,0.96,Electronics,Poly Mailer,Severe Damage,1259.0,41183.25
+20357.04,7.53,Auto Parts,Single-Wall Cardboard,Minor Damage,1370.3,6879.24
+17818.68,2.13,Auto Parts,Poly Mailer,Minor Damage,2332.0,7415.36
+7092.65,1.17,Apparel,Poly Mailer,No Damage,604.8,0.0
+11608.0,4.22,Home Appliances,Double-Wall Cardboard,Severe Damage,1099.1,10539.5
+873.05,1.28,Books & Media,Bubble-Wrapped Cardboard,No Damage,2196.1,0.0
+1353.64,1.71,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,568.0,1012.31
+7384.29,17.68,Home Appliances,Poly Mailer,Severe Damage,1299.6,6852.66
+1861.36,1.0,Apparel,Double-Wall Cardboard,Severe Damage,152.0,1102.48
+4679.92,0.39,Apparel,Double-Wall Cardboard,Severe Damage,1374.9,3210.6
+2629.94,0.43,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,1003.4,2123.52
+14794.93,13.65,Auto Parts,Single-Wall Cardboard,No Damage,2419.6,0.0
+6108.96,0.96,Apparel,Bubble-Wrapped Cardboard,No Damage,431.8,0.0
+6718.01,9.35,Auto Parts,Single-Wall Cardboard,Minor Damage,1327.2,1989.54
+1335.14,2.05,Apparel,Single-Wall Cardboard,No Damage,209.3,0.0
+10833.34,9.95,Home Appliances,Bubble-Wrapped Cardboard,No Damage,913.1,0.0
+2790.23,3.54,Fragile Glassware,Wooden Crate,Minor Damage,2119.6,1205.87
+3676.44,3.68,Fragile Glassware,Single-Wall Cardboard,Minor Damage,346.1,1501.48
+14712.99,4.27,Electronics,Poly Mailer,No Damage,2275.0,0.0
+5116.85,9.02,Auto Parts,Single-Wall Cardboard,No Damage,235.7,0.0
+3651.44,,Apparel,Wooden Crate,Minor Damage,103.1,656.89
+1995.97,0.85,Apparel,Single-Wall Cardboard,No Damage,442.6,49.45
+2789.04,0.25,Cosmetics & Personal Care,Poly Mailer,Minor Damage,2052.2,988.44
+13372.78,2.32,Electronics,Bubble-Wrapped Cardboard,No Damage,678.3,304.71
+31435.67,9.31,Home Appliances,Bubble-Wrapped Cardboard,No Damage,476.5,0.0
+2257.83,2.18,Books & Media,Poly Mailer,Severe Damage,2411.7,1826.08
+3489.2,1.27,Fragile Glassware,Double-Wall Cardboard,Severe Damage,1040.7,3186.8
+1726.24,0.5,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,1137.0,0.0
+8149.91,0.25,Electronics,Single-Wall Cardboard,No Damage,2235.9,0.0
+10631.2,10.5,Home Appliances,Single-Wall Cardboard,No Damage,1707.3,0.0
+13598.24,4.0,Electronics,Bubble-Wrapped Cardboard,Minor Damage,231.9,4576.26
+2699.65,0.69,Cosmetics & Personal Care,Poly Mailer,Minor Damage,1679.5,1167.64
+3616.08,0.75,Apparel,Double-Wall Cardboard,Minor Damage,376.2,860.91
+2274.82,0.81,Cosmetics & Personal Care,Wooden Crate,Minor Damage,1540.7,753.65
+1211.14,2.82,Books & Media,Wooden Crate,No Damage,1409.5,0.0
+24663.92,2.23,Electronics,Single-Wall Cardboard,No Damage,1968.0,589.54
+2565.15,1.63,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,808.7,1020.49
+8399.91,9.65,Auto Parts,Single-Wall Cardboard,Severe Damage,2480.7,6751.02
+4081.33,1.59,Apparel,,No Damage,535.2,0.0
+2922.6,6.3,Fragile Glassware,Double-Wall Cardboard,Minor Damage,1827.2,1266.88
+19251.09,13.45,Home Appliances,Bubble-Wrapped Cardboard,No Damage,1417.2,427.2
+5117.31,0.25,Apparel,Wooden Crate,No Damage,2207.0,0.0
+2712.32,2.1,Books & Media,Wooden Crate,Minor Damage,1408.3,634.67
+1097.5,1.83,Books & Media,Double-Wall Cardboard,Minor Damage,1895.8,357.22
+9482.41,7.03,Home Appliances,Single-Wall Cardboard,No Damage,1866.7,0.0
+32614.8,5.69,Electronics,Single-Wall Cardboard,Minor Damage,906.2,15050.42
+2460.37,1.84,Apparel,Single-Wall Cardboard,Severe Damage,2405.4,1844.91
+1025.81,4.03,Books & Media,Single-Wall Cardboard,Minor Damage,1022.0,319.62
+26191.47,5.51,Home Appliances,Single-Wall Cardboard,Severe Damage,1018.9,23250.74
+3113.2,1.74,Apparel,Single-Wall Cardboard,Severe Damage,379.3,2189.19
+907.55,0.92,Books & Media,Wooden Crate,Severe Damage,1724.4,605.06
+4656.57,1.27,Apparel,Single-Wall Cardboard,No Damage,1799.5,0.0
+2253.93,1.28,Apparel,Single-Wall Cardboard,Severe Damage,1725.7,1772.24
+13539.27,2.43,Fragile Glassware,Single-Wall Cardboard,No Damage,214.5,0.0
+3807.87,2.16,Books & Media,Single-Wall Cardboard,No Damage,2439.6,52.44
+1667.99,0.87,Apparel,Single-Wall Cardboard,No Damage,523.4,0.0
+1328.53,1.87,Apparel,Double-Wall Cardboard,Minor Damage,575.3,387.22
+1826.21,2.15,Books & Media,Double-Wall Cardboard,Severe Damage,377.1,1405.83
+16295.84,2.89,Electronics,Double-Wall Cardboard,Minor Damage,1778.1,6638.16
+14329.51,1.01,Electronics,Double-Wall Cardboard,Minor Damage,1872.6,5937.27
+30223.37,8.35,Home Appliances,Single-Wall Cardboard,No Damage,673.0,0.0
+1516.65,1.78,Books & Media,Single-Wall Cardboard,Severe Damage,1712.4,1126.04
+10297.12,0.39,Electronics,Double-Wall Cardboard,No Damage,456.2,0.0
+26634.41,14.88,Home Appliances,Single-Wall Cardboard,Severe Damage,1653.3,22754.15
+6686.9,1.11,Auto Parts,Double-Wall Cardboard,No Damage,643.7,44.41
+17386.49,3.5,Electronics,Double-Wall Cardboard,Minor Damage,1531.4,7588.94
+14213.96,14.44,Home Appliances,Bubble-Wrapped Cardboard,No Damage,1012.7,319.78
+1705.43,0.6,Apparel,Wooden Crate,Severe Damage,1046.9,1089.08
+2233.3,1.47,Apparel,Bubble-Wrapped Cardboard,Severe Damage,2157.0,1571.65
+13888.08,5.22,Electronics,Bubble-Wrapped Cardboard,Minor Damage,172.6,5610.46
+17074.94,2.86,Electronics,Bubble-Wrapped Cardboard,Severe Damage,629.8,13750.3
+3003.23,3.2,Fragile Glassware,Poly Mailer,No Damage,2151.9,0.0
+1965.32,0.94,Apparel,Single-Wall Cardboard,Severe Damage,2152.5,1313.32
+9621.09,8.96,Home Appliances,Single-Wall Cardboard,Minor Damage,425.8,3496.09
+11208.31,4.12,Electronics,Poly Mailer,Minor Damage,268.6,5031.41
+8368.36,2.21,Electronics,Poly Mailer,Minor Damage,1832.1,4199.8
+7836.0,0.93,Electronics,Single-Wall Cardboard,Minor Damage,1686.0,3393.49
+3537.96,1.71,Apparel,Poly Mailer,Severe Damage,795.6,2260.0
+13973.19,0.25,Home Appliances,Double-Wall Cardboard,No Damage,313.1,0.0
+10635.28,4.73,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,2413.4,0.0
+12566.95,1.73,Electronics,Double-Wall Cardboard,Severe Damage,26.8,11154.7
+1348.23,1.76,Apparel,Single-Wall Cardboard,No Damage,2128.6,31.27
+18612.62,0.25,Home Appliances,Double-Wall Cardboard,Minor Damage,871.0,5817.88
+4562.0,3.22,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,991.3,3921.78
+9650.92,9.48,Auto Parts,Bubble-Wrapped Cardboard,Severe Damage,231.5,6695.07
+1568.66,1.17,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,356.4,1165.64
+22174.24,3.15,Electronics,,No Damage,830.0,0.0
+12102.1,21.79,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,241.0,4123.83
+21096.54,1.66,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1332.4,8816.53
+1001.19,0.49,Books & Media,Poly Mailer,Minor Damage,695.1,360.88
+5638.76,17.06,Home Appliances,Single-Wall Cardboard,Severe Damage,1945.1,4817.82
+15362.31,0.44,Electronics,Single-Wall Cardboard,Severe Damage,203.6,13044.53
+1430.79,1.23,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,1978.8,504.27
+40159.92,1.8,Electronics,Bubble-Wrapped Cardboard,Severe Damage,1621.1,33069.68
+9055.59,0.25,Auto Parts,Double-Wall Cardboard,Severe Damage,76.3,6432.46
+1554.17,0.99,Books & Media,Double-Wall Cardboard,Minor Damage,363.3,497.54
+6007.91,1.85,Electronics,Bubble-Wrapped Cardboard,No Damage,539.8,0.28
+7933.7,7.81,Auto Parts,Double-Wall Cardboard,No Damage,683.0,0.0
+1130.61,1.42,Apparel,Wooden Crate,Minor Damage,971.7,262.58
+1364.57,0.25,Fragile Glassware,Poly Mailer,No Damage,1219.6,31.64
+2841.66,2.89,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,1440.8,1122.65
+1971.6,4.06,Fragile Glassware,Single-Wall Cardboard,No Damage,1866.8,0.0
+13390.55,0.29,Electronics,,No Damage,72.6,0.0
+31559.95,3.94,Auto Parts,Bubble-Wrapped Cardboard,Severe Damage,983.5,20265.26
+2044.2,4.74,Fragile Glassware,Double-Wall Cardboard,No Damage,2009.2,0.0
+1274.37,1.55,Books & Media,Poly Mailer,No Damage,1908.0,0.0
+26425.02,3.32,Electronics,Single-Wall Cardboard,Minor Damage,2444.6,12350.69
+5790.93,2.24,Fragile Glassware,Double-Wall Cardboard,Severe Damage,586.9,5138.43
+10957.79,1.37,Electronics,Single-Wall Cardboard,Minor Damage,417.4,3950.63
+4149.84,0.7,Cosmetics & Personal Care,Poly Mailer,Severe Damage,1759.3,3804.87
+6581.44,3.93,Fragile Glassware,Single-Wall Cardboard,No Damage,1965.0,133.06
+7421.28,1.95,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,,1780.2
+36335.55,8.63,Home Appliances,Single-Wall Cardboard,Severe Damage,1613.8,30229.53
+1351.63,1.06,Books & Media,,No Damage,112.4,0.0
+3318.65,2.23,Books & Media,Bubble-Wrapped Cardboard,No Damage,869.0,77.94
+2208.92,1.04,Cosmetics & Personal Care,Poly Mailer,Minor Damage,1730.6,885.39
+30022.99,14.79,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,319.8,9556.43
+11721.38,2.83,Home Appliances,Double-Wall Cardboard,Minor Damage,911.8,3833.31
+4098.98,1.23,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,395.5,1447.07
+6563.96,4.34,Fragile Glassware,Double-Wall Cardboard,No Damage,1750.5,95.31
+5869.25,2.59,Fragile Glassware,Poly Mailer,Minor Damage,1691.1,2375.44
+1015.79,1.07,Apparel,Double-Wall Cardboard,Minor Damage,308.8,240.98
+2883.15,1.23,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,2344.8,1294.39
+1962.09,0.61,Apparel,Poly Mailer,Minor Damage,642.9,551.07
+9682.25,,Auto Parts,Single-Wall Cardboard,Severe Damage,1275.4,7930.09
+33760.59,6.63,Home Appliances,Single-Wall Cardboard,Minor Damage,40.3,14608.26
+4520.92,1.21,Apparel,Single-Wall Cardboard,Minor Damage,1360.5,1576.98
+11670.28,4.9,Home Appliances,Single-Wall Cardboard,Severe Damage,808.6,10268.36
+26239.76,5.82,Auto Parts,Single-Wall Cardboard,Severe Damage,908.9,20460.21
+15580.1,0.26,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1660.6,5364.08
+12731.47,8.19,Auto Parts,Bubble-Wrapped Cardboard,No Damage,742.0,0.0
+3990.47,0.72,Apparel,Bubble-Wrapped Cardboard,No Damage,2278.5,18.48
+14541.01,11.7,Home Appliances,Poly Mailer,Minor Damage,1227.5,6603.15
+6055.24,9.27,Auto Parts,Double-Wall Cardboard,No Damage,1059.8,0.0
+3438.46,3.15,Auto Parts,Poly Mailer,No Damage,1024.0,0.0
+8876.17,11.55,Home Appliances,Bubble-Wrapped Cardboard,No Damage,1758.0,0.0
+10597.24,3.68,Electronics,Double-Wall Cardboard,Minor Damage,290.1,4177.32
+6580.46,5.43,Home Appliances,Double-Wall Cardboard,Minor Damage,329.4,2072.6
+5770.05,0.25,Apparel,Double-Wall Cardboard,Minor Damage,239.1,1654.86
+2258.49,0.5,Apparel,Double-Wall Cardboard,Minor Damage,1313.4,550.79
+8064.19,12.41,Home Appliances,Poly Mailer,Minor Damage,987.9,3409.84
+33770.72,5.67,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,1963.3,12864.96
+1191.45,,Books & Media,Bubble-Wrapped Cardboard,No Damage,98.1,0.0
+2086.35,1.97,Books & Media,Double-Wall Cardboard,Minor Damage,331.8,588.67
+16668.44,7.16,Home Appliances,,Minor Damage,1284.8,6269.55
+2036.46,0.35,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,2169.3,803.61
+2811.72,0.46,Books & Media,Wooden Crate,Severe Damage,2070.0,1957.85
+5234.2,1.85,Electronics,Single-Wall Cardboard,Severe Damage,698.5,4892.35
+27061.47,1.9,Electronics,Bubble-Wrapped Cardboard,No Damage,,628.64
+4666.51,2.95,Auto Parts,Single-Wall Cardboard,Minor Damage,84.0,1370.37
+35240.56,4.53,Electronics,Bubble-Wrapped Cardboard,No Damage,389.7,0.0
+1716.41,0.94,Apparel,Bubble-Wrapped Cardboard,Severe Damage,781.1,1157.18
+5472.81,6.4,Auto Parts,Double-Wall Cardboard,Minor Damage,1532.1,1716.19
+1811.78,1.39,Books & Media,Double-Wall Cardboard,Severe Damage,2315.4,1156.34
+2986.99,1.37,Apparel,Bubble-Wrapped Cardboard,No Damage,969.7,0.0
+1010.12,2.27,Books & Media,Double-Wall Cardboard,No Damage,2360.3,0.0
+18658.23,11.78,Home Appliances,Double-Wall Cardboard,Severe Damage,2000.9,14689.1
+2860.52,1.13,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,555.0,930.65
+6251.14,11.14,Auto Parts,Poly Mailer,Minor Damage,2400.7,2555.11
+8617.57,2.48,Electronics,Wooden Crate,No Damage,2255.2,0.0
+11961.72,2.14,Electronics,Wooden Crate,Minor Damage,2134.4,4461.76
+11896.5,7.72,Auto Parts,Bubble-Wrapped Cardboard,No Damage,989.2,0.0
+1508.14,0.25,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,441.7,599.09
+21016.71,10.68,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,2370.0,8998.61
+12084.56,4.02,Electronics,Poly Mailer,No Damage,1463.1,0.0
+1420.93,0.8,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,1799.5,512.5
+1812.95,3.71,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,1484.8,1536.85
+9661.94,13.3,Home Appliances,Wooden Crate,Severe Damage,612.0,7117.78
+9669.48,1.05,Apparel,Poly Mailer,Severe Damage,1983.3,7048.17
+6986.31,,Electronics,Bubble-Wrapped Cardboard,No Damage,1502.9,0.0
+34948.59,3.62,Electronics,Double-Wall Cardboard,No Damage,1281.3,0.0
+9757.27,0.25,Home Appliances,Wooden Crate,No Damage,1426.5,0.0
+870.04,2.23,Books & Media,Wooden Crate,No Damage,612.0,17.98
+12836.08,2.19,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1937.5,4772.21
+3052.26,1.44,Books & Media,Bubble-Wrapped Cardboard,No Damage,1208.9,0.0
+3222.21,1.2,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,1688.5,1198.6
+4109.62,0.69,Apparel,Bubble-Wrapped Cardboard,Minor Damage,91.8,905.73
+27707.36,2.2,Electronics,Poly Mailer,No Damage,2079.7,0.0
+4073.32,5.11,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,1787.1,3604.38
+2445.63,0.25,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,2364.5,0.0
+2698.13,2.21,Fragile Glassware,Double-Wall Cardboard,Severe Damage,812.5,2185.67
+1634.35,0.6,Apparel,Bubble-Wrapped Cardboard,Severe Damage,1653.9,1009.36
+4659.75,5.21,Fragile Glassware,Poly Mailer,Minor Damage,1230.1,2203.36
+5195.32,5.2,Auto Parts,Double-Wall Cardboard,Severe Damage,1163.3,3851.26
+1032.35,1.06,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,2433.7,275.26
+5495.81,0.35,Electronics,Double-Wall Cardboard,No Damage,1235.1,17.83
+14762.1,3.92,Electronics,Single-Wall Cardboard,No Damage,1782.1,0.0
+5399.97,2.86,Electronics,Single-Wall Cardboard,No Damage,1378.7,0.0
+28831.52,1.11,Electronics,Single-Wall Cardboard,Severe Damage,1130.1,25977.92
+3977.51,0.79,Fragile Glassware,Double-Wall Cardboard,No Damage,1513.9,0.0
+4157.7,2.11,Apparel,Bubble-Wrapped Cardboard,Minor Damage,930.5,911.08
+2629.15,0.25,Fragile Glassware,Double-Wall Cardboard,No Damage,41.3,0.0
+2188.24,1.08,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,1766.7,1870.03
+3724.55,2.7,Books & Media,Double-Wall Cardboard,Minor Damage,793.4,992.46
+2494.59,1.54,Books & Media,Single-Wall Cardboard,No Damage,1724.2,0.0
+4262.77,1.99,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,1057.1,3593.16
+6482.95,18.51,Home Appliances,Poly Mailer,Minor Damage,2183.3,2587.61
+691.09,3.71,Books & Media,Single-Wall Cardboard,Severe Damage,758.6,508.84
+1173.87,1.68,Apparel,Single-Wall Cardboard,Severe Damage,2098.2,795.62
+4559.84,2.87,Fragile Glassware,Single-Wall Cardboard,Minor Damage,896.7,1926.12
+6357.7,0.69,Apparel,Poly Mailer,No Damage,643.9,0.0
+1843.82,0.26,Apparel,Double-Wall Cardboard,No Damage,615.6,0.0
+1612.03,2.79,Books & Media,Single-Wall Cardboard,Minor Damage,1224.4,630.78
+7702.8,6.1,Auto Parts,Double-Wall Cardboard,Severe Damage,1820.7,6255.97
+13469.34,1.65,Electronics,Single-Wall Cardboard,Severe Damage,348.8,11401.9
+1766.06,3.41,Fragile Glassware,Single-Wall Cardboard,No Damage,,0.0
+2368.52,1.25,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,1704.9,850.16
+813.9,0.58,Books & Media,Single-Wall Cardboard,Minor Damage,127.5,216.64
+7061.86,0.25,Apparel,Double-Wall Cardboard,No Damage,124.3,128.76
+14360.28,8.75,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,1583.4,4664.6
+16323.43,3.35,Electronics,Double-Wall Cardboard,Severe Damage,1945.5,14356.72
+15091.4,1.34,Electronics,,No Damage,1570.2,0.0
+1617.61,1.55,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,1092.7,1227.5
+30955.81,3.22,Electronics,Double-Wall Cardboard,Minor Damage,1390.8,10703.13
+8666.09,16.09,Home Appliances,Poly Mailer,No Damage,1913.3,0.0
+6697.06,1.66,Apparel,Double-Wall Cardboard,Minor Damage,1329.6,2008.69
+16779.17,0.37,Electronics,Single-Wall Cardboard,Severe Damage,1466.6,16166.84
+9001.86,0.25,Electronics,Single-Wall Cardboard,Minor Damage,1998.2,3880.14
+3063.83,0.66,Apparel,Poly Mailer,No Damage,1358.4,0.0
+2826.4,0.91,Apparel,Bubble-Wrapped Cardboard,No Damage,2355.6,0.0
+3775.4,5.97,Auto Parts,Single-Wall Cardboard,Minor Damage,1874.6,1124.22
+1451.98,1.83,Books & Media,Bubble-Wrapped Cardboard,No Damage,2114.5,0.0
+2627.49,1.24,Apparel,Bubble-Wrapped Cardboard,Severe Damage,1041.0,1577.11
+850.12,1.71,Books & Media,Bubble-Wrapped Cardboard,No Damage,2341.2,0.0
+12308.27,0.81,Electronics,Double-Wall Cardboard,Minor Damage,191.4,5121.14
+3742.22,4.62,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1735.1,1821.81
+4934.69,9.67,Home Appliances,Double-Wall Cardboard,No Damage,1986.6,0.0
+5495.93,6.18,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,1079.0,1641.22
+3213.31,2.21,Apparel,Bubble-Wrapped Cardboard,Severe Damage,1644.7,2034.78
+2981.18,0.48,Apparel,Double-Wall Cardboard,No Damage,1730.4,66.72
+1822.0,0.87,Apparel,Bubble-Wrapped Cardboard,Minor Damage,2396.5,584.42
+7230.49,0.25,Electronics,Double-Wall Cardboard,No Damage,823.5,0.0
+7142.55,1.38,Auto Parts,Double-Wall Cardboard,Minor Damage,603.4,2789.66
+2904.19,1.54,Books & Media,Poly Mailer,No Damage,1221.5,58.25
+13885.37,1.66,Electronics,Single-Wall Cardboard,Minor Damage,984.6,5667.41
+5420.28,15.53,Auto Parts,Wooden Crate,No Damage,1762.1,0.0
+5776.78,0.64,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,536.9,1729.13
+2660.61,1.13,Apparel,Single-Wall Cardboard,Minor Damage,1345.7,810.34
+5453.04,1.13,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,2446.5,4159.96
+15326.12,2.21,Electronics,Single-Wall Cardboard,No Damage,955.5,0.0
+3400.5,1.16,Fragile Glassware,Wooden Crate,Minor Damage,614.1,1375.09
+1716.43,1.59,Apparel,Poly Mailer,Minor Damage,1299.7,519.81
+9869.61,2.7,Electronics,Single-Wall Cardboard,Minor Damage,105.8,3797.36
+2469.03,1.95,Books & Media,Double-Wall Cardboard,No Damage,98.4,0.0
+9851.83,0.25,Auto Parts,Double-Wall Cardboard,Minor Damage,1429.7,3396.46
+3225.88,0.92,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,1950.2,1204.71
+3082.84,0.43,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,1168.2,1253.15
+5267.06,1.64,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,962.8,0.0
+4863.87,0.25,Fragile Glassware,Poly Mailer,Severe Damage,2097.5,4264.05
+5461.8,0.25,Auto Parts,Bubble-Wrapped Cardboard,No Damage,828.0,0.0
+9352.93,5.31,Electronics,Single-Wall Cardboard,No Damage,1977.5,0.0
+6756.9,2.0,Electronics,Single-Wall Cardboard,No Damage,2047.1,0.0
+7534.18,1.36,Electronics,Single-Wall Cardboard,Minor Damage,994.8,3163.32
+1379.14,3.4,Books & Media,Single-Wall Cardboard,Minor Damage,871.1,348.26
+1940.01,1.75,Books & Media,Bubble-Wrapped Cardboard,No Damage,2345.2,0.0
+933.2,1.33,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,1942.9,247.08
+5756.74,14.53,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,1842.3,2124.84
+4408.48,9.5,Auto Parts,Poly Mailer,No Damage,1564.7,0.0
+10678.52,0.74,Electronics,Double-Wall Cardboard,Severe Damage,1550.7,9216.78
+11342.48,12.02,Auto Parts,Wooden Crate,No Damage,375.0,268.53
+1707.87,1.5,Apparel,Single-Wall Cardboard,No Damage,783.7,0.0
+6088.9,6.52,Auto Parts,Double-Wall Cardboard,No Damage,1759.4,0.0
+1300.06,5.05,Fragile Glassware,Double-Wall Cardboard,Minor Damage,654.1,558.13
+17992.07,10.85,Home Appliances,Single-Wall Cardboard,No Damage,2116.4,0.0
+998.71,2.2,Apparel,Single-Wall Cardboard,Minor Damage,136.9,276.48
+6070.79,0.52,Auto Parts,Bubble-Wrapped Cardboard,No Damage,1963.0,0.0
+1954.85,2.36,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,2027.1,424.26
+3546.4,2.34,Books & Media,Single-Wall Cardboard,Minor Damage,58.9,1040.47
+10589.69,3.95,Electronics,Bubble-Wrapped Cardboard,Minor Damage,94.3,3894.48
+19565.22,3.84,Electronics,Single-Wall Cardboard,Severe Damage,680.9,17125.12
+14584.05,3.69,Electronics,Double-Wall Cardboard,Minor Damage,2372.9,6314.1
+14337.54,7.94,Auto Parts,Wooden Crate,Minor Damage,142.7,4022.13
+13008.61,2.29,Electronics,Poly Mailer,Minor Damage,1733.2,5065.08
+27153.64,7.78,Home Appliances,Double-Wall Cardboard,No Damage,2014.7,0.0
+28003.23,11.79,Home Appliances,Double-Wall Cardboard,No Damage,1359.2,0.0
+4826.41,3.9,Fragile Glassware,Single-Wall Cardboard,Severe Damage,55.4,4460.6
+12344.08,3.48,Electronics,Wooden Crate,Severe Damage,2144.2,10789.48
+5880.49,0.65,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,1002.2,4643.14
+2347.71,0.7,Cosmetics & Personal Care,Wooden Crate,Minor Damage,2242.3,719.91
+16875.31,,Home Appliances,Double-Wall Cardboard,Minor Damage,2417.1,7679.8
+3583.95,2.25,Apparel,Wooden Crate,Severe Damage,709.4,2177.71
+17971.96,5.93,Home Appliances,Double-Wall Cardboard,No Damage,444.9,0.0
+4439.97,1.12,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,286.3,1574.46
+2965.77,4.29,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,1852.0,2283.29
+41395.53,3.05,Electronics,Single-Wall Cardboard,Minor Damage,322.4,18215.49
+873.73,0.66,Cosmetics & Personal Care,Wooden Crate,No Damage,1737.5,0.0
+6351.39,0.25,Apparel,Double-Wall Cardboard,Minor Damage,528.7,1902.44
+14263.85,1.35,Electronics,Poly Mailer,No Damage,575.1,0.0
+32831.85,15.05,Home Appliances,Double-Wall Cardboard,Severe Damage,457.4,27445.99
+9939.56,0.25,Electronics,Single-Wall Cardboard,Severe Damage,186.3,8357.17
+3436.18,0.58,Books & Media,Bubble-Wrapped Cardboard,No Damage,1208.7,0.0
+1328.95,2.01,Books & Media,Bubble-Wrapped Cardboard,Severe Damage,1719.1,956.97
+2094.26,1.25,Apparel,Double-Wall Cardboard,Severe Damage,1064.9,1333.12
+1965.52,2.82,Books & Media,Single-Wall Cardboard,Severe Damage,48.2,1308.95
+3112.01,1.55,Apparel,Wooden Crate,Minor Damage,2013.8,858.62
+2265.83,1.38,Apparel,Bubble-Wrapped Cardboard,Severe Damage,381.2,1389.02
+6110.43,6.95,Auto Parts,Single-Wall Cardboard,No Damage,1625.8,113.37
+4805.56,6.1,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1638.3,2204.57
+2147.77,1.73,Apparel,Single-Wall Cardboard,No Damage,162.5,0.0
+22580.89,9.82,Home Appliances,Single-Wall Cardboard,Severe Damage,1895.5,21085.74
+3481.52,1.67,Apparel,Double-Wall Cardboard,Minor Damage,447.1,1014.13
+27153.89,1.13,Electronics,Bubble-Wrapped Cardboard,Minor Damage,888.3,10634.41
+654.22,0.25,Books & Media,Single-Wall Cardboard,Severe Damage,1109.9,460.44
+2348.94,1.82,Apparel,Single-Wall Cardboard,Severe Damage,2007.2,1657.58
+9142.01,1.58,Home Appliances,Wooden Crate,No Damage,436.1,0.0
+9538.29,3.58,Electronics,Bubble-Wrapped Cardboard,Minor Damage,879.4,3314.2
+31966.75,1.1,Electronics,Double-Wall Cardboard,Minor Damage,2082.5,11729.34
+7318.47,3.37,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1185.6,3344.58
+2254.08,2.52,Cosmetics & Personal Care,,No Damage,1438.0,0.0
+3052.81,2.23,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,1697.0,1192.21
+6477.45,6.03,Auto Parts,Poly Mailer,No Damage,1147.4,130.01
+22575.81,9.01,Home Appliances,Single-Wall Cardboard,Minor Damage,2215.8,10137.28
+4123.63,1.03,Apparel,Double-Wall Cardboard,Minor Damage,2194.9,1163.45
+15113.71,17.58,Home Appliances,Bubble-Wrapped Cardboard,No Damage,2496.9,0.0
+1526.18,0.25,Apparel,Single-Wall Cardboard,Minor Damage,1778.4,363.95
+19836.92,1.05,Electronics,Single-Wall Cardboard,Severe Damage,941.8,17817.9
+8284.63,8.67,Home Appliances,Double-Wall Cardboard,Severe Damage,1674.8,6724.35
+2298.88,2.05,Books & Media,Single-Wall Cardboard,Severe Damage,921.6,1519.68
+16112.69,8.22,Home Appliances,Single-Wall Cardboard,Minor Damage,2143.7,6802.22
+7951.46,7.77,Auto Parts,Bubble-Wrapped Cardboard,Severe Damage,2303.4,6028.58
+4616.6,0.46,Cosmetics & Personal Care,Poly Mailer,Minor Damage,251.2,1928.78
+5992.41,1.0,Electronics,Poly Mailer,Severe Damage,629.6,5100.67
+12746.91,1.19,Electronics,Single-Wall Cardboard,Severe Damage,2404.4,11984.27
+3466.5,1.18,Apparel,Bubble-Wrapped Cardboard,No Damage,529.0,0.0
+4715.4,2.51,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,1848.4,0.0
+12020.58,3.84,Electronics,Single-Wall Cardboard,Severe Damage,1454.7,10816.46
+6266.54,3.83,Auto Parts,Single-Wall Cardboard,Minor Damage,21.1,1667.38
+838.51,1.7,Books & Media,Bubble-Wrapped Cardboard,No Damage,2403.1,0.0
+20010.85,17.54,Home Appliances,Poly Mailer,No Damage,1657.2,0.0
+3636.58,2.03,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,604.2,0.0
+6535.89,3.49,Fragile Glassware,Wooden Crate,Severe Damage,1573.1,5648.96
+2621.54,1.52,Cosmetics & Personal Care,Poly Mailer,Minor Damage,573.6,1140.36
+11693.99,2.3,Electronics,Double-Wall Cardboard,No Damage,1000.7,0.0
+2663.23,1.08,Books & Media,Bubble-Wrapped Cardboard,Severe Damage,1131.1,1787.88
+1436.14,1.55,Books & Media,Bubble-Wrapped Cardboard,No Damage,1093.3,0.0
+1767.36,0.25,Apparel,Bubble-Wrapped Cardboard,Minor Damage,79.6,461.2
+1410.77,0.53,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,1930.6,588.69
+8613.1,5.44,Home Appliances,Double-Wall Cardboard,No Damage,1627.0,0.0
+6300.05,0.54,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,1465.2,9.52
+660.9,0.25,Books & Media,Wooden Crate,No Damage,1117.8,0.0
+3084.65,1.97,Fragile Glassware,Single-Wall Cardboard,Severe Damage,2087.2,2723.31
+1857.99,4.26,Auto Parts,Single-Wall Cardboard,No Damage,2123.4,0.0
+1537.46,1.02,Apparel,Double-Wall Cardboard,Minor Damage,1498.3,479.36
+7957.53,7.78,Auto Parts,Single-Wall Cardboard,Minor Damage,1842.9,2980.74
+1959.64,1.24,Apparel,Single-Wall Cardboard,Severe Damage,1739.8,1424.36
+1326.5,1.15,Apparel,Poly Mailer,No Damage,247.4,0.0
+18616.5,1.58,Electronics,Bubble-Wrapped Cardboard,Minor Damage,2445.3,8218.34
+10890.58,1.32,Apparel,Double-Wall Cardboard,No Damage,1506.1,0.0
+2771.43,1.71,Apparel,Single-Wall Cardboard,Minor Damage,628.8,734.74
+1087.99,0.4,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,2103.1,382.23
+15416.92,15.51,Home Appliances,Single-Wall Cardboard,No Damage,2043.4,0.0
+21331.15,2.11,Electronics,Bubble-Wrapped Cardboard,Minor Damage,2456.9,8113.61
+2360.59,0.83,Apparel,Bubble-Wrapped Cardboard,No Damage,2354.0,0.0
+11563.78,6.64,Electronics,Single-Wall Cardboard,Minor Damage,692.3,4502.47
+19504.35,0.66,Electronics,Bubble-Wrapped Cardboard,Minor Damage,75.3,6173.69
+64347.84,7.12,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,2375.1,52775.73
+5896.6,0.25,Apparel,Single-Wall Cardboard,No Damage,1490.6,0.0
+2195.25,1.98,Fragile Glassware,Single-Wall Cardboard,Minor Damage,224.2,905.63
+2860.45,1.48,Apparel,Single-Wall Cardboard,No Damage,1684.5,41.75
+1554.4,0.25,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,1938.4,1203.58
+6537.74,5.0,Auto Parts,Single-Wall Cardboard,Severe Damage,740.0,4756.18
+18511.21,17.06,Home Appliances,Bubble-Wrapped Cardboard,No Damage,1008.1,0.0
+12571.99,5.36,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,1905.9,0.0
+12809.89,5.27,Home Appliances,Single-Wall Cardboard,No Damage,1826.7,121.78
+13233.46,8.11,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,513.2,3739.46
+2830.24,1.66,Cosmetics & Personal Care,Poly Mailer,No Damage,1389.2,0.0
+1478.09,0.52,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,610.7,421.01
+1656.55,2.61,Books & Media,Double-Wall Cardboard,Severe Damage,512.5,1095.39
+59909.76,3.09,Electronics,Single-Wall Cardboard,Severe Damage,2245.7,58711.56
+4478.58,0.25,Apparel,Bubble-Wrapped Cardboard,Minor Damage,1428.0,1238.73
+2651.09,2.42,Fragile Glassware,Single-Wall Cardboard,No Damage,1391.9,0.0
+8091.22,5.15,Fragile Glassware,Double-Wall Cardboard,No Damage,1271.1,0.0
+3365.09,0.25,Apparel,Bubble-Wrapped Cardboard,Minor Damage,1503.7,932.12
+17724.42,10.7,Home Appliances,Poly Mailer,Severe Damage,1802.6,16914.94
+2264.73,1.89,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,2127.4,0.0
+37555.83,8.97,Home Appliances,Bubble-Wrapped Cardboard,No Damage,361.2,0.0
+2920.65,3.98,Auto Parts,Bubble-Wrapped Cardboard,No Damage,2367.2,0.0
+3247.34,0.35,Apparel,Single-Wall Cardboard,Severe Damage,2116.2,2325.55
+5223.37,1.28,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,1725.0,4132.38
+13307.58,2.51,Electronics,Double-Wall Cardboard,Minor Damage,125.8,5201.42
+3461.67,1.71,Apparel,Double-Wall Cardboard,No Damage,2417.2,0.0
+3636.52,1.02,Apparel,Double-Wall Cardboard,Severe Damage,2333.5,2444.01
+7024.45,2.46,Auto Parts,Double-Wall Cardboard,Minor Damage,1780.6,2164.28
+3803.79,7.84,Auto Parts,Double-Wall Cardboard,Minor Damage,1759.9,1524.64
+2764.75,0.77,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,923.1,0.0
+10591.14,1.31,Home Appliances,Single-Wall Cardboard,No Damage,378.1,0.0
+2023.48,1.83,Apparel,Single-Wall Cardboard,No Damage,675.9,0.0
+11589.34,6.52,Home Appliances,Single-Wall Cardboard,No Damage,2167.5,0.0
+22456.78,1.21,Electronics,Bubble-Wrapped Cardboard,Minor Damage,2224.8,8614.09
+11477.81,0.85,Electronics,Bubble-Wrapped Cardboard,Minor Damage,816.8,3730.78
+19713.8,17.19,Home Appliances,Poly Mailer,No Damage,2462.3,205.33
+5084.8,1.86,Apparel,Single-Wall Cardboard,Minor Damage,106.0,1355.77
+1022.18,0.25,Apparel,Double-Wall Cardboard,No Damage,560.3,0.0
+26259.76,3.87,Electronics,Single-Wall Cardboard,Minor Damage,552.6,12303.23
+641.73,2.14,Books & Media,Poly Mailer,Minor Damage,485.5,191.06
+4887.62,2.08,Electronics,Poly Mailer,No Damage,695.9,0.0
+1512.49,,Books & Media,Bubble-Wrapped Cardboard,No Damage,1330.3,0.0
+2420.64,0.99,Apparel,Single-Wall Cardboard,No Damage,1740.2,0.0
+2039.09,,Apparel,Bubble-Wrapped Cardboard,No Damage,1082.2,23.26
+16777.2,2.34,Electronics,Poly Mailer,No Damage,800.7,0.0
+3869.63,5.77,Auto Parts,Double-Wall Cardboard,Minor Damage,1747.5,1547.96
+3762.78,,Apparel,Double-Wall Cardboard,Minor Damage,1168.3,964.66
+10623.76,2.97,Electronics,Double-Wall Cardboard,Minor Damage,952.8,4279.68
+7279.6,1.32,Electronics,,Severe Damage,356.2,6389.19
+4157.9,1.95,Apparel,Single-Wall Cardboard,No Damage,874.6,0.0
+6051.1,4.14,Electronics,Single-Wall Cardboard,Severe Damage,1710.7,5452.37
+2182.17,2.47,Books & Media,Double-Wall Cardboard,Severe Damage,,1857.84
+27205.09,2.96,Electronics,Poly Mailer,Minor Damage,2067.0,13895.21
+13192.91,0.25,Electronics,,Severe Damage,1924.3,11915.76
+11342.87,8.83,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,1183.0,3306.6
+1636.22,0.65,Books & Media,Double-Wall Cardboard,Severe Damage,2208.1,1205.28
+1101.67,3.89,Books & Media,Single-Wall Cardboard,No Damage,1493.1,0.0
+2269.49,2.97,Fragile Glassware,Double-Wall Cardboard,Severe Damage,1676.0,2081.76
+4189.65,17.55,Auto Parts,Poly Mailer,Minor Damage,132.2,1453.6
+3530.34,4.27,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1212.8,1761.92
+6655.76,1.36,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,942.9,1863.81
+1428.48,1.64,Books & Media,Double-Wall Cardboard,Minor Damage,1431.4,441.96
+13801.12,3.46,Electronics,Double-Wall Cardboard,No Damage,331.2,269.48
+3580.56,1.49,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,145.0,2720.55
+3836.83,5.1,Fragile Glassware,Double-Wall Cardboard,Minor Damage,2126.1,1783.33
+18355.23,6.13,Home Appliances,Single-Wall Cardboard,No Damage,607.5,0.0
+21299.95,7.28,Auto Parts,Single-Wall Cardboard,No Damage,2054.9,0.0
+2088.07,1.63,Apparel,Single-Wall Cardboard,Minor Damage,1610.5,514.26
+901.27,0.25,Books & Media,Wooden Crate,Minor Damage,1470.7,261.87
+7545.26,0.84,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,217.8,3021.36
+1352.91,0.42,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,257.3,411.85
+59072.57,12.27,Home Appliances,Wooden Crate,Minor Damage,1646.9,20915.52
+645.91,1.29,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,1685.0,172.21
+1485.59,0.77,Apparel,Double-Wall Cardboard,Severe Damage,1869.7,1115.55
+13709.37,1.89,Electronics,Double-Wall Cardboard,No Damage,2483.4,0.0
+10699.61,1.56,Electronics,Double-Wall Cardboard,Minor Damage,,4714.57
+1176.94,2.43,Books & Media,Poly Mailer,No Damage,84.7,0.0
+13085.4,1.35,Electronics,Poly Mailer,No Damage,1931.7,0.0
+23587.73,3.35,Electronics,Poly Mailer,No Damage,50.1,0.0
+4209.63,0.54,Fragile Glassware,Single-Wall Cardboard,Severe Damage,1225.5,3809.16
+10076.07,1.98,Electronics,Wooden Crate,Severe Damage,356.8,8120.01
+4197.52,0.78,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,2300.0,0.0
+989.11,2.16,Books & Media,Wooden Crate,No Damage,1927.9,6.35
+1318.59,0.78,Apparel,Single-Wall Cardboard,Severe Damage,895.1,832.36
+2363.67,1.5,Apparel,Single-Wall Cardboard,No Damage,1044.8,45.23
+2091.28,0.77,Cosmetics & Personal Care,Poly Mailer,Severe Damage,1318.6,1728.43
+13778.84,3.55,Electronics,Bubble-Wrapped Cardboard,Severe Damage,1395.6,10967.73
+5855.19,7.21,Auto Parts,Single-Wall Cardboard,No Damage,2361.4,0.0
+4082.43,0.25,Cosmetics & Personal Care,Poly Mailer,Minor Damage,2123.0,1432.17
+4946.6,2.51,Fragile Glassware,Single-Wall Cardboard,Severe Damage,1496.0,4156.59
+2761.46,0.55,Apparel,Poly Mailer,Minor Damage,1168.1,820.51
+12983.73,13.31,Home Appliances,Poly Mailer,Minor Damage,1659.2,5475.9
+44296.23,,Electronics,Bubble-Wrapped Cardboard,Minor Damage,662.9,15198.73
+9734.11,3.27,Electronics,Bubble-Wrapped Cardboard,No Damage,1162.1,0.0
+17656.56,11.88,Home Appliances,Single-Wall Cardboard,Severe Damage,150.8,14055.08
+12203.4,2.27,Electronics,Double-Wall Cardboard,Minor Damage,28.6,4143.77
+4463.65,2.29,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,1949.8,0.0
+12337.35,0.25,Electronics,Double-Wall Cardboard,No Damage,1762.4,0.0
+6422.87,9.79,Home Appliances,Single-Wall Cardboard,Severe Damage,404.7,5096.88
+21416.75,1.45,Electronics,Bubble-Wrapped Cardboard,Minor Damage,243.3,7212.94
+940.21,1.98,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,600.9,776.28
+2267.38,1.97,Fragile Glassware,Single-Wall Cardboard,Minor Damage,813.7,1018.73
+7371.17,1.74,Auto Parts,Single-Wall Cardboard,No Damage,2391.7,0.0
+3155.35,0.6,Apparel,Bubble-Wrapped Cardboard,Minor Damage,352.1,690.73
+13300.4,4.45,Electronics,Double-Wall Cardboard,No Damage,36.4,0.0
+12518.87,9.66,Home Appliances,Poly Mailer,No Damage,1655.5,0.0
+8154.0,1.35,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,1948.2,7134.47
+1059.76,2.14,Apparel,Poly Mailer,Minor Damage,848.9,307.05
+2338.3,0.25,Apparel,Double-Wall Cardboard,Minor Damage,1973.3,726.0
+6326.15,3.83,Auto Parts,Double-Wall Cardboard,Minor Damage,1877.7,1818.54
+8303.79,0.89,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,702.5,0.0
+2019.7,0.25,Apparel,Bubble-Wrapped Cardboard,Minor Damage,1041.8,354.33
+3738.91,13.78,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,846.0,1070.86
+2220.6,1.04,Apparel,Wooden Crate,Minor Damage,1518.0,425.29
+4511.1,0.6,Fragile Glassware,Single-Wall Cardboard,Severe Damage,1019.5,4084.34
+25112.4,,Electronics,Double-Wall Cardboard,Severe Damage,710.3,22391.6
+2899.18,2.19,Books & Media,Single-Wall Cardboard,Minor Damage,959.3,1031.14
+4350.58,0.8,Apparel,Single-Wall Cardboard,No Damage,808.5,0.0
+22548.74,23.98,Home Appliances,Single-Wall Cardboard,Minor Damage,778.0,9615.03
+1339.88,0.47,Books & Media,Bubble-Wrapped Cardboard,Severe Damage,1818.4,871.82
+1213.15,1.01,Apparel,Poly Mailer,Severe Damage,975.6,881.14
+9942.96,16.86,Home Appliances,Single-Wall Cardboard,Severe Damage,100.2,8649.18
+9282.06,0.25,Electronics,Double-Wall Cardboard,No Damage,1875.6,0.0
+10454.83,0.25,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,2377.8,8115.78
+1749.55,0.77,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,226.4,529.63
+2022.88,2.62,Books & Media,Bubble-Wrapped Cardboard,No Damage,2286.4,0.0
+1488.5,0.6,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,1569.5,587.05
+5281.86,3.02,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,2055.7,65.89
+1433.72,1.37,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,1725.0,4.52
+1338.21,1.14,Fragile Glassware,Single-Wall Cardboard,Minor Damage,794.1,621.03
+4607.69,4.39,Fragile Glassware,Double-Wall Cardboard,Severe Damage,464.9,3821.59
+28364.33,3.6,Electronics,Single-Wall Cardboard,Severe Damage,1911.9,23847.58
+1675.35,0.51,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,418.0,568.52
+37316.05,2.54,Electronics,Single-Wall Cardboard,No Damage,455.9,0.0
+4890.9,2.54,Apparel,Double-Wall Cardboard,Severe Damage,1856.9,3101.36
+14760.55,5.03,Electronics,Bubble-Wrapped Cardboard,Severe Damage,1611.5,11586.17
+17732.56,0.25,Electronics,Poly Mailer,Minor Damage,1524.2,8283.58
+11505.21,6.34,Auto Parts,Double-Wall Cardboard,No Damage,767.4,0.0
+2526.76,0.25,Apparel,Bubble-Wrapped Cardboard,Minor Damage,1911.1,609.08
+1093.54,0.25,Books & Media,Bubble-Wrapped Cardboard,No Damage,365.1,0.0
+3136.1,1.5,Apparel,Double-Wall Cardboard,Minor Damage,334.6,958.99
+3951.53,1.35,Books & Media,Poly Mailer,Minor Damage,206.3,1320.0
+1106.47,0.35,Books & Media,Single-Wall Cardboard,No Damage,926.3,0.0
+1615.81,3.49,Fragile Glassware,Poly Mailer,No Damage,1924.4,0.0
+7620.97,0.25,Apparel,Single-Wall Cardboard,Minor Damage,126.8,1807.53
+1323.08,3.13,Books & Media,Double-Wall Cardboard,No Damage,1626.3,0.0
+3563.63,0.51,Apparel,Poly Mailer,No Damage,175.0,69.09
+1840.76,1.81,Apparel,Double-Wall Cardboard,No Damage,152.2,0.0
+13936.11,3.03,Electronics,Bubble-Wrapped Cardboard,No Damage,1077.2,0.0
+2964.98,0.25,Apparel,Single-Wall Cardboard,Minor Damage,155.5,990.1
+2750.68,0.98,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,756.3,720.39
+16474.27,19.02,Home Appliances,Bubble-Wrapped Cardboard,No Damage,2336.1,0.0
+5190.01,1.61,Fragile Glassware,Poly Mailer,No Damage,535.1,0.0
+14451.64,1.19,Electronics,Bubble-Wrapped Cardboard,No Damage,2266.9,0.0
+3612.73,0.4,Fragile Glassware,Double-Wall Cardboard,Severe Damage,825.4,2856.6
+31163.06,8.83,Home Appliances,Double-Wall Cardboard,Minor Damage,2213.1,13944.28
+889.65,1.26,Apparel,Poly Mailer,No Damage,951.2,0.0
+2587.24,0.25,Fragile Glassware,Single-Wall Cardboard,Severe Damage,219.8,2194.93
+8166.32,2.19,Fragile Glassware,Single-Wall Cardboard,No Damage,1109.1,0.0
+11680.81,5.35,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,2129.1,4342.13
+1470.36,1.04,Apparel,Single-Wall Cardboard,No Damage,2373.8,0.0
+2043.29,0.25,Apparel,Bubble-Wrapped Cardboard,No Damage,1992.5,0.0
+10034.86,3.41,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1689.0,4660.64
+2082.43,0.56,Apparel,Poly Mailer,No Damage,2219.0,0.0
+1648.71,2.35,Books & Media,Single-Wall Cardboard,No Damage,657.5,0.0
+4258.5,0.75,Fragile Glassware,Double-Wall Cardboard,No Damage,676.8,0.0
+29281.89,2.01,Electronics,Double-Wall Cardboard,Minor Damage,1128.0,11141.58
+56370.79,4.31,Electronics,Bubble-Wrapped Cardboard,No Damage,1902.3,1303.36
+1701.81,0.3,Apparel,Poly Mailer,Minor Damage,1035.4,587.68
+3897.05,0.5,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,277.6,3215.0
+5887.19,1.27,Apparel,Double-Wall Cardboard,Minor Damage,1007.9,1825.38
+2663.0,1.27,Apparel,Bubble-Wrapped Cardboard,No Damage,1383.4,0.0
+39082.01,2.97,Electronics,Single-Wall Cardboard,No Damage,1334.5,0.0
+3043.14,5.24,Fragile Glassware,Wooden Crate,Severe Damage,1135.4,2500.38
+5732.19,2.21,Fragile Glassware,Double-Wall Cardboard,No Damage,730.3,0.0
+5326.43,2.45,Apparel,Bubble-Wrapped Cardboard,Severe Damage,1395.7,3252.99
+9024.93,3.24,Auto Parts,Double-Wall Cardboard,Severe Damage,2332.8,6821.77
+2238.78,4.87,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1377.4,989.58
+4370.56,2.25,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,2240.4,1766.63
+2664.59,2.85,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,644.2,763.0
+25146.07,4.4,Electronics,Double-Wall Cardboard,No Damage,,0.0
+22668.09,1.07,Electronics,Double-Wall Cardboard,Minor Damage,1763.7,8465.72
+7392.23,9.06,Auto Parts,Bubble-Wrapped Cardboard,No Damage,786.8,0.0
+8903.74,2.33,Electronics,Single-Wall Cardboard,Severe Damage,311.8,8079.5
+16321.5,8.34,Home Appliances,Single-Wall Cardboard,Minor Damage,1307.3,5186.79
+7626.07,0.45,Electronics,Double-Wall Cardboard,Severe Damage,1574.4,5700.9
+5148.68,9.63,Auto Parts,Wooden Crate,Minor Damage,2356.3,1637.64
+12806.26,0.25,Auto Parts,Poly Mailer,No Damage,1692.4,0.0
+6730.13,8.29,Home Appliances,Double-Wall Cardboard,No Damage,1288.9,0.0
+12140.95,1.58,Electronics,Bubble-Wrapped Cardboard,Severe Damage,1562.8,9859.99
+11109.96,4.63,Electronics,Double-Wall Cardboard,Severe Damage,36.7,9126.22
+1766.07,1.86,Apparel,Bubble-Wrapped Cardboard,Minor Damage,617.7,485.14
+11443.72,0.78,Electronics,Double-Wall Cardboard,Severe Damage,865.5,10181.99
+2857.91,2.37,Books & Media,Double-Wall Cardboard,Severe Damage,414.6,2167.08
+10462.27,6.91,Home Appliances,Poly Mailer,Severe Damage,570.0,8814.65
+14495.3,2.93,Home Appliances,Single-Wall Cardboard,Severe Damage,844.8,12005.19
+3476.11,1.95,Fragile Glassware,Single-Wall Cardboard,Severe Damage,1807.5,3163.54
+3716.98,0.55,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,,0.0
+45319.46,0.25,Electronics,Single-Wall Cardboard,No Damage,2281.4,0.0
+3361.84,1.36,Apparel,Bubble-Wrapped Cardboard,Severe Damage,2039.1,2310.64
+8044.22,0.25,Electronics,Single-Wall Cardboard,Severe Damage,2071.4,7351.85
+5832.19,2.41,Auto Parts,Single-Wall Cardboard,Severe Damage,1259.1,4809.99
+2753.88,1.31,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,1776.3,1111.69
+24755.79,1.85,Electronics,Single-Wall Cardboard,Minor Damage,1769.7,11747.36
+7120.32,0.97,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,1000.7,2740.99
+1398.78,0.75,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,2445.1,0.0
+11526.27,4.5,Electronics,Bubble-Wrapped Cardboard,Severe Damage,953.0,10107.61
+28860.04,0.82,Electronics,Bubble-Wrapped Cardboard,No Damage,2376.6,0.0
+4021.35,2.08,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,47.1,1397.78
+1021.35,2.28,Books & Media,Poly Mailer,Severe Damage,1716.8,842.73
+7033.24,2.16,Apparel,Single-Wall Cardboard,No Damage,583.7,0.0
+858.45,3.13,Books & Media,Poly Mailer,Minor Damage,1356.0,260.95
+4217.09,1.4,Fragile Glassware,Single-Wall Cardboard,Severe Damage,2032.4,4132.75
+19012.95,10.93,Home Appliances,Poly Mailer,Minor Damage,1902.4,8040.69
+11461.12,5.01,Electronics,Single-Wall Cardboard,Minor Damage,1857.2,4926.22
+3142.87,1.18,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,2406.3,0.0
+9291.95,2.64,Home Appliances,Single-Wall Cardboard,Severe Damage,1546.3,7657.91
+1969.85,0.9,Apparel,Double-Wall Cardboard,Minor Damage,695.2,559.59
+2200.24,1.78,Fragile Glassware,Single-Wall Cardboard,Minor Damage,128.2,932.94
+5937.14,1.55,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,2150.9,2052.59
+3949.17,3.63,Fragile Glassware,Double-Wall Cardboard,No Damage,2489.5,0.0
+12147.57,9.31,Auto Parts,Bubble-Wrapped Cardboard,No Damage,2212.4,0.0
+7068.43,1.57,Electronics,Poly Mailer,Minor Damage,728.1,2684.88
+9672.31,1.71,Electronics,Single-Wall Cardboard,Severe Damage,1342.9,8626.16
+15293.39,1.51,Home Appliances,Double-Wall Cardboard,Minor Damage,989.9,5177.36
+2603.32,0.65,Apparel,Double-Wall Cardboard,Severe Damage,2132.1,1859.93
+5454.42,1.16,Fragile Glassware,Single-Wall Cardboard,Minor Damage,2011.7,2469.58
+17668.81,0.25,Electronics,Double-Wall Cardboard,Minor Damage,1537.4,6707.0
+605.34,2.73,Books & Media,Single-Wall Cardboard,No Damage,1261.3,0.0
+7833.65,1.75,Auto Parts,Single-Wall Cardboard,No Damage,909.6,141.35
+9190.17,2.46,Home Appliances,Single-Wall Cardboard,No Damage,140.7,0.0
+9557.94,1.49,Auto Parts,Single-Wall Cardboard,Minor Damage,661.8,3746.19
+3644.83,,Auto Parts,Single-Wall Cardboard,Severe Damage,879.5,2878.2
+1542.31,0.78,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,413.8,534.61
+4912.37,6.5,Electronics,Double-Wall Cardboard,Minor Damage,1430.3,2098.41
+3315.02,0.87,Apparel,Poly Mailer,No Damage,1113.9,0.0
+3935.37,12.06,Auto Parts,Poly Mailer,No Damage,1569.4,0.0
+17113.63,4.69,Home Appliances,Single-Wall Cardboard,Severe Damage,1323.7,14683.76
+13394.61,2.03,Electronics,Single-Wall Cardboard,No Damage,998.8,0.0
+20095.81,1.53,Electronics,Double-Wall Cardboard,Minor Damage,1868.7,7970.66
+1201.95,1.42,Books & Media,Double-Wall Cardboard,No Damage,620.8,0.0
+17729.51,6.84,Home Appliances,Poly Mailer,Severe Damage,1226.5,15899.78
+13481.3,2.3,Electronics,Double-Wall Cardboard,No Damage,418.9,0.0
+10697.24,3.99,Electronics,Double-Wall Cardboard,Minor Damage,2218.4,4011.37
+3225.58,0.79,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,983.7,1123.26
+2592.77,0.25,Apparel,Bubble-Wrapped Cardboard,Severe Damage,666.9,1569.54
+1549.98,0.72,Books & Media,Single-Wall Cardboard,No Damage,1779.0,0.0
+12465.11,16.87,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,172.5,8774.77
+6450.32,9.63,Auto Parts,Double-Wall Cardboard,Minor Damage,2387.6,2339.26
+5201.17,6.77,Fragile Glassware,Double-Wall Cardboard,No Damage,163.6,0.0
+2149.68,1.47,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,271.2,677.29
+1273.59,1.33,Books & Media,Poly Mailer,Minor Damage,1274.4,497.19
+2768.07,1.53,Books & Media,Single-Wall Cardboard,Severe Damage,2244.8,1881.9
+1209.65,0.25,Books & Media,Double-Wall Cardboard,Minor Damage,1474.5,377.66
+35106.06,2.46,Electronics,Double-Wall Cardboard,No Damage,523.6,0.0
+1460.79,2.49,Books & Media,Single-Wall Cardboard,Severe Damage,1565.5,1123.46
+18255.67,0.67,Electronics,Double-Wall Cardboard,Severe Damage,1725.1,16170.1
+6613.73,0.25,Apparel,Double-Wall Cardboard,Minor Damage,1752.9,1975.32
+21051.63,8.54,Home Appliances,Single-Wall Cardboard,No Damage,449.1,122.21
+2967.82,1.1,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,36.1,858.79
+1775.84,0.25,Apparel,Bubble-Wrapped Cardboard,No Damage,314.0,0.0
+8085.0,6.29,Auto Parts,Single-Wall Cardboard,No Damage,1381.3,0.0
+3887.37,0.99,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,2021.9,0.0
+1053.72,1.41,Apparel,Poly Mailer,Minor Damage,1295.2,362.72
+6138.36,2.25,Fragile Glassware,Double-Wall Cardboard,No Damage,674.4,0.0
+15518.18,8.91,Home Appliances,Single-Wall Cardboard,No Damage,685.7,0.0
+12337.89,6.72,Auto Parts,Double-Wall Cardboard,No Damage,1007.1,0.0
+6499.68,8.58,Home Appliances,Poly Mailer,Severe Damage,645.9,5768.93
+5495.99,1.22,Apparel,Wooden Crate,No Damage,,0.0
+25153.71,9.9,Home Appliances,Single-Wall Cardboard,Minor Damage,222.5,9593.64
+727.55,0.25,Books & Media,Single-Wall Cardboard,Minor Damage,1182.5,221.69
+4590.6,1.89,Cosmetics & Personal Care,Poly Mailer,Severe Damage,2052.1,4070.33
+5118.43,1.04,Cosmetics & Personal Care,Wooden Crate,No Damage,157.6,0.0
+3959.4,0.25,Apparel,Bubble-Wrapped Cardboard,Minor Damage,1988.6,1142.87
+13798.79,1.64,Electronics,Double-Wall Cardboard,No Damage,1170.4,0.0
+14068.0,3.87,Electronics,Wooden Crate,No Damage,1694.3,319.64
+2168.94,1.62,Cosmetics & Personal Care,Wooden Crate,Severe Damage,1062.3,1508.74
+7630.96,1.53,Fragile Glassware,Single-Wall Cardboard,Severe Damage,1968.6,7478.34
+2706.99,3.21,Fragile Glassware,Single-Wall Cardboard,Severe Damage,2021.4,2571.67
+4042.29,4.25,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,1465.3,1456.73
+2185.72,2.27,Apparel,Poly Mailer,Minor Damage,2262.3,644.08
+1264.97,2.77,Books & Media,Double-Wall Cardboard,Severe Damage,1452.7,850.37
+4594.46,2.9,Fragile Glassware,Single-Wall Cardboard,No Damage,1598.9,0.0
+2290.96,2.33,Books & Media,Wooden Crate,Severe Damage,2273.9,1435.23
+4416.94,2.04,Auto Parts,Poly Mailer,Severe Damage,284.2,3496.61
+5540.81,0.25,Apparel,Poly Mailer,Severe Damage,1425.6,3956.39
+5086.06,0.52,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,1652.9,4562.71
+25875.93,0.72,Electronics,Bubble-Wrapped Cardboard,No Damage,1129.2,0.0
+1098.38,0.25,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,1706.7,287.44
+10400.51,8.61,Home Appliances,Single-Wall Cardboard,Minor Damage,911.1,4024.25
+14688.43,15.43,Home Appliances,Double-Wall Cardboard,No Damage,2202.2,0.0
+29385.36,4.0,Electronics,Single-Wall Cardboard,Minor Damage,866.6,13620.46
+34217.5,0.25,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,358.9,11265.45
+11414.9,12.16,Auto Parts,Double-Wall Cardboard,Severe Damage,1338.6,8799.63
+2229.16,1.86,Apparel,Wooden Crate,Minor Damage,367.7,430.12
+1974.61,1.73,Apparel,Single-Wall Cardboard,Minor Damage,920.7,603.21
+9396.0,0.5,Electronics,Poly Mailer,No Damage,637.0,0.0
+20916.14,2.48,Electronics,Wooden Crate,Minor Damage,1274.3,7210.66
+4818.69,0.83,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,1498.4,0.0
+1250.12,1.62,Apparel,Single-Wall Cardboard,Minor Damage,1644.5,377.66
+1284.25,0.25,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,2245.9,421.97
+9998.89,20.46,Home Appliances,Double-Wall Cardboard,Severe Damage,1363.6,8646.13
+3620.24,0.77,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,1941.0,0.0
+1695.97,3.1,Fragile Glassware,Double-Wall Cardboard,Minor Damage,941.6,634.77
+4648.09,2.07,Fragile Glassware,Double-Wall Cardboard,No Damage,2367.2,0.0
+10677.12,0.66,Electronics,Single-Wall Cardboard,No Damage,845.8,0.0
+12397.36,1.57,Electronics,Single-Wall Cardboard,Severe Damage,533.9,10870.11
+1619.48,1.53,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,2095.2,0.0
+5039.0,1.71,Apparel,Single-Wall Cardboard,Minor Damage,1380.5,1668.26
+2406.3,4.88,Fragile Glassware,,Severe Damage,1740.7,2345.48
+2181.16,0.78,Apparel,Single-Wall Cardboard,Severe Damage,543.8,1582.68
+3756.93,1.09,Apparel,Bubble-Wrapped Cardboard,No Damage,1697.6,0.0
+11118.75,11.86,Home Appliances,Double-Wall Cardboard,Minor Damage,1815.3,3992.43
+3334.05,1.68,Fragile Glassware,Single-Wall Cardboard,No Damage,2453.7,66.44
+15753.27,12.9,Auto Parts,Single-Wall Cardboard,No Damage,2188.8,0.0
+16834.07,3.72,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,957.8,6281.78
+3078.87,1.74,Books & Media,,Minor Damage,109.5,972.19
+4000.19,4.48,Fragile Glassware,Single-Wall Cardboard,No Damage,664.4,0.0
+6210.89,8.63,Auto Parts,Single-Wall Cardboard,Severe Damage,2440.7,5041.48
+3195.17,0.25,Apparel,Bubble-Wrapped Cardboard,Minor Damage,713.9,819.73
+8419.08,4.58,Auto Parts,Bubble-Wrapped Cardboard,Severe Damage,229.3,5339.48
+3897.45,0.25,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,616.9,1354.41
+10645.69,1.87,Electronics,Double-Wall Cardboard,No Damage,1265.3,0.0
+2044.35,0.25,Apparel,Single-Wall Cardboard,Severe Damage,1267.9,1537.85
+948.12,0.25,Books & Media,Single-Wall Cardboard,Severe Damage,288.9,706.38
+25142.19,,Home Appliances,Double-Wall Cardboard,Minor Damage,1499.7,6933.02
+2145.63,1.92,Apparel,Wooden Crate,Severe Damage,588.2,1252.22
+5894.0,3.29,Home Appliances,Double-Wall Cardboard,Minor Damage,1128.6,2561.5
+3248.83,3.37,Fragile Glassware,Double-Wall Cardboard,Minor Damage,1597.9,1348.17
+6764.32,1.76,Fragile Glassware,Double-Wall Cardboard,No Damage,2434.5,0.0
+46809.44,2.46,Electronics,Poly Mailer,No Damage,2289.1,0.0
+2328.64,0.48,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,1620.3,861.75
+9431.3,10.81,Home Appliances,Single-Wall Cardboard,No Damage,16.4,0.0
+3116.71,1.27,Apparel,Double-Wall Cardboard,Severe Damage,608.6,2149.91
+1748.67,1.56,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,2253.1,0.0
+13463.35,11.93,Home Appliances,Single-Wall Cardboard,Severe Damage,2275.2,12393.06
+15042.95,0.99,Electronics,Single-Wall Cardboard,No Damage,1227.2,0.0
+28908.8,6.24,Home Appliances,Bubble-Wrapped Cardboard,No Damage,991.6,0.0
+12089.8,12.64,Home Appliances,Poly Mailer,Minor Damage,458.9,4936.02
+1374.75,0.81,Books & Media,Single-Wall Cardboard,Minor Damage,685.9,517.28
+3673.35,1.66,Apparel,Double-Wall Cardboard,Severe Damage,1381.0,2457.18
+2305.03,3.9,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,1182.4,4.64
+4122.54,0.25,Apparel,Double-Wall Cardboard,Minor Damage,931.1,1296.65
+4935.99,0.68,Books & Media,Wooden Crate,Minor Damage,2321.7,1162.84
+14340.21,15.54,Home Appliances,Poly Mailer,No Damage,251.8,174.05
+5953.36,0.25,Electronics,Single-Wall Cardboard,Severe Damage,1810.9,5216.27
+2200.07,0.71,Books & Media,Single-Wall Cardboard,Minor Damage,1255.1,503.09
+9587.86,3.12,Electronics,Double-Wall Cardboard,Minor Damage,1975.7,4452.0
+1625.57,2.95,Books & Media,Single-Wall Cardboard,Minor Damage,1134.4,498.05
+5010.03,7.89,Fragile Glassware,Single-Wall Cardboard,Minor Damage,277.8,2159.5
+18541.75,6.67,Home Appliances,Single-Wall Cardboard,Minor Damage,1350.6,7798.62
+5370.91,3.03,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,973.8,0.0
+4158.67,1.42,Cosmetics & Personal Care,Poly Mailer,Severe Damage,926.9,3418.83
+5516.2,2.94,Home Appliances,Single-Wall Cardboard,Minor Damage,2464.0,2021.98
+12347.91,3.62,Electronics,Single-Wall Cardboard,Minor Damage,523.7,4747.45
+1773.3,0.3,Apparel,Bubble-Wrapped Cardboard,Severe Damage,877.3,1115.25
+6368.32,14.21,Auto Parts,Bubble-Wrapped Cardboard,No Damage,2145.7,0.0
+10576.52,0.83,Apparel,Bubble-Wrapped Cardboard,Severe Damage,1729.7,6976.77
+3219.95,5.57,Fragile Glassware,Double-Wall Cardboard,No Damage,1829.5,0.0
+19317.39,3.29,Electronics,Single-Wall Cardboard,No Damage,2103.5,0.0
+1591.38,1.3,Apparel,Single-Wall Cardboard,Minor Damage,814.1,453.93
+1490.17,2.83,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,1448.8,573.55
+2008.66,2.58,Fragile Glassware,Single-Wall Cardboard,No Damage,722.2,0.0
+1417.6,0.89,Books & Media,Single-Wall Cardboard,No Damage,1618.5,0.0
+2394.64,0.25,Apparel,Poly Mailer,Severe Damage,2410.8,1779.16
+2610.8,0.72,Books & Media,Wooden Crate,No Damage,2347.4,0.0
+18369.13,1.9,Electronics,Double-Wall Cardboard,No Damage,366.3,0.0
+28107.78,5.54,Electronics,Double-Wall Cardboard,No Damage,1883.7,0.0
+5400.15,0.25,Electronics,Double-Wall Cardboard,Severe Damage,2295.3,4565.01
+33079.24,10.8,Home Appliances,Poly Mailer,No Damage,24.8,0.0
+3952.46,2.05,Apparel,Single-Wall Cardboard,Severe Damage,1942.5,2906.43
+23917.13,11.54,Home Appliances,Double-Wall Cardboard,No Damage,530.3,0.0
+9207.24,16.87,Home Appliances,Single-Wall Cardboard,Severe Damage,726.6,7730.85
+46036.34,2.42,Home Appliances,Double-Wall Cardboard,Severe Damage,206.0,33736.03
+720.67,2.6,Books & Media,Single-Wall Cardboard,No Damage,755.6,0.0
+2669.48,1.42,Apparel,Double-Wall Cardboard,Severe Damage,353.4,1604.12
+2398.56,0.96,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,1473.2,960.25
+14789.37,6.29,Auto Parts,Poly Mailer,No Damage,1256.8,0.0
+984.74,2.1,Books & Media,Bubble-Wrapped Cardboard,No Damage,166.2,0.0
+7623.94,0.51,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,2006.4,3024.01
+4299.2,0.87,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,1811.1,0.0
+12014.1,3.75,Home Appliances,Wooden Crate,No Damage,2250.3,0.0
+16993.06,23.53,Home Appliances,Double-Wall Cardboard,Severe Damage,2459.8,15321.91
+18918.55,3.19,Electronics,Single-Wall Cardboard,Minor Damage,1342.9,6991.18
+3013.75,1.48,Apparel,Single-Wall Cardboard,Severe Damage,1125.2,1812.46
+2110.05,1.85,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,2329.0,0.0
+35514.71,1.75,Electronics,Poly Mailer,No Damage,1835.3,0.0
+1445.27,1.78,Books & Media,Double-Wall Cardboard,Minor Damage,1441.7,391.39
+12257.24,10.46,Home Appliances,Double-Wall Cardboard,Severe Damage,2339.3,10942.07
+5685.39,0.54,Apparel,Single-Wall Cardboard,No Damage,755.8,126.2
+1389.68,1.23,Cosmetics & Personal Care,Poly Mailer,Severe Damage,1617.5,1198.78
+6697.91,6.35,Home Appliances,Single-Wall Cardboard,Severe Damage,336.2,6019.3
+23503.9,7.14,Home Appliances,Wooden Crate,No Damage,2093.0,359.51
+28280.98,0.25,Electronics,Single-Wall Cardboard,No Damage,1342.2,0.0
+8115.46,13.35,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,1523.7,2817.79
+52093.38,1.67,Electronics,Bubble-Wrapped Cardboard,Minor Damage,937.3,16046.27
+5818.12,1.97,Cosmetics & Personal Care,Poly Mailer,Minor Damage,1932.4,2243.9
+6427.01,2.6,Electronics,Single-Wall Cardboard,Minor Damage,1058.8,2731.11
+4357.78,0.25,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,1447.5,1635.87
+15885.96,4.55,Home Appliances,Single-Wall Cardboard,Severe Damage,1499.2,14021.0
+2024.14,0.9,Apparel,Poly Mailer,No Damage,365.1,0.0
+4533.93,0.26,Apparel,Bubble-Wrapped Cardboard,Severe Damage,162.7,2724.2
+14769.3,3.24,Electronics,Single-Wall Cardboard,No Damage,531.8,0.0
+6178.89,0.25,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,2201.1,2292.17
+16491.9,3.13,Electronics,Double-Wall Cardboard,Minor Damage,1356.7,7311.06
+13038.28,5.76,Electronics,Single-Wall Cardboard,No Damage,2415.3,0.0
+1314.83,1.22,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,1076.1,391.13
+1525.26,1.82,Apparel,Single-Wall Cardboard,No Damage,2380.9,0.0
+20823.95,8.03,Home Appliances,Single-Wall Cardboard,Severe Damage,1598.7,18740.69
+8309.83,7.75,Home Appliances,Poly Mailer,No Damage,2457.9,153.01
+5755.57,9.47,Auto Parts,Poly Mailer,Severe Damage,1945.7,5079.25
+7579.28,1.99,Electronics,Bubble-Wrapped Cardboard,No Damage,2043.2,0.0
+7560.45,2.02,Electronics,Single-Wall Cardboard,Severe Damage,81.3,6617.32
+2952.15,0.5,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,290.7,2218.85
+2088.56,0.93,Apparel,Wooden Crate,Minor Damage,154.5,457.25
+2203.51,0.44,Apparel,Double-Wall Cardboard,Minor Damage,1345.3,499.15
+8160.64,23.24,Home Appliances,Wooden Crate,No Damage,573.5,0.0
+1015.77,2.27,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,1226.7,210.52
+4325.57,0.92,Apparel,Single-Wall Cardboard,No Damage,905.9,0.0
+2041.78,3.43,Fragile Glassware,Single-Wall Cardboard,Severe Damage,921.6,1793.55
+10122.93,6.1,Electronics,Single-Wall Cardboard,No Damage,2435.6,0.0
+7580.08,10.09,Home Appliances,Poly Mailer,No Damage,995.7,0.0
+6857.72,3.49,Auto Parts,Single-Wall Cardboard,Severe Damage,2061.0,5130.29
+14457.99,3.46,Electronics,Double-Wall Cardboard,Minor Damage,2310.8,5672.24
+14450.84,0.25,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1475.9,4637.82
+26505.92,2.75,Electronics,Single-Wall Cardboard,Minor Damage,479.2,11474.64
+3814.27,1.05,Apparel,Single-Wall Cardboard,Severe Damage,2320.8,2689.11
+5037.07,3.66,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,885.2,4276.16
+7844.9,9.8,Auto Parts,Wooden Crate,Severe Damage,929.3,5055.18
+12625.35,12.5,Home Appliances,Poly Mailer,No Damage,2169.7,0.0
+2224.58,2.45,Apparel,Single-Wall Cardboard,Minor Damage,1726.7,712.01
+6054.03,1.72,Apparel,Single-Wall Cardboard,Severe Damage,366.2,4514.86
+5043.46,1.83,Apparel,Poly Mailer,No Damage,,0.0
+10207.21,2.64,Electronics,Single-Wall Cardboard,Minor Damage,442.2,5070.84
+1759.61,0.93,Apparel,Poly Mailer,Severe Damage,1766.4,1422.05
+1722.8,0.25,Apparel,Single-Wall Cardboard,No Damage,847.1,0.0
+19157.08,2.95,Electronics,Single-Wall Cardboard,Severe Damage,2261.2,17236.35
+10078.86,3.0,Electronics,Single-Wall Cardboard,Severe Damage,1441.3,9181.63
+15404.88,6.99,Home Appliances,Single-Wall Cardboard,Minor Damage,1972.4,6534.82
+7876.5,0.58,Auto Parts,Single-Wall Cardboard,Minor Damage,1592.5,2632.48
+14629.76,15.69,Home Appliances,Bubble-Wrapped Cardboard,No Damage,2453.2,0.0
+1351.64,5.05,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1644.9,689.44
+9093.0,0.62,Electronics,Double-Wall Cardboard,Minor Damage,1152.3,3654.82
+28530.65,14.75,Home Appliances,Single-Wall Cardboard,Severe Damage,2054.7,25806.65
+6844.78,1.52,Cosmetics & Personal Care,Poly Mailer,No Damage,1466.4,0.0
+1987.19,0.5,Apparel,Double-Wall Cardboard,Minor Damage,1190.4,637.57
+16129.28,2.39,Electronics,Poly Mailer,No Damage,925.5,0.0
+7367.92,2.31,Electronics,Single-Wall Cardboard,No Damage,1167.8,0.0
+11378.62,9.54,Home Appliances,Single-Wall Cardboard,Minor Damage,2149.5,4923.54
+11911.28,2.83,Electronics,Bubble-Wrapped Cardboard,Severe Damage,1201.4,10114.87
+2470.51,0.62,Apparel,Bubble-Wrapped Cardboard,Severe Damage,716.9,1681.08
+5161.66,7.56,Auto Parts,Poly Mailer,No Damage,526.8,0.0
+11856.64,8.63,Home Appliances,Double-Wall Cardboard,Severe Damage,2480.8,10883.41
+9671.19,4.46,Electronics,Wooden Crate,Severe Damage,1276.1,8658.15
+6538.87,7.9,Auto Parts,Single-Wall Cardboard,Minor Damage,814.4,2518.05
+18860.31,7.0,Electronics,Poly Mailer,Severe Damage,1072.7,17414.7
+8061.2,5.72,Fragile Glassware,Poly Mailer,No Damage,1131.5,0.0
+2889.53,,Apparel,Bubble-Wrapped Cardboard,Minor Damage,814.4,892.11
+2079.04,0.47,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,502.4,788.54
+3336.47,1.37,Apparel,Double-Wall Cardboard,No Damage,1388.8,0.0
+1989.45,5.62,Fragile Glassware,Single-Wall Cardboard,Severe Damage,2235.0,1872.71
+3253.95,2.73,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,2374.2,2934.04
+9794.53,5.09,Electronics,Double-Wall Cardboard,No Damage,1036.2,0.0
+6115.91,1.89,Electronics,Single-Wall Cardboard,Severe Damage,1631.8,5164.69
+1867.76,1.86,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,295.4,0.0
+44139.77,1.87,Electronics,Wooden Crate,No Damage,547.3,694.17
+3764.76,0.78,Books & Media,Single-Wall Cardboard,Minor Damage,1462.2,846.03
+11946.05,5.57,Electronics,Single-Wall Cardboard,No Damage,1017.1,0.0
+1273.59,1.6,Books & Media,Poly Mailer,Severe Damage,141.6,861.6
+2721.84,1.62,Books & Media,Single-Wall Cardboard,Severe Damage,2396.8,1943.07
+3796.9,0.49,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,2038.4,0.0
+5064.82,2.18,Apparel,Double-Wall Cardboard,No Damage,1106.9,0.0
+1732.75,1.48,Books & Media,Wooden Crate,Severe Damage,573.0,1257.13
+2274.38,1.49,Apparel,Double-Wall Cardboard,Severe Damage,2085.9,1448.11
+5735.29,1.36,Apparel,Bubble-Wrapped Cardboard,Minor Damage,247.7,1379.02
+2906.09,8.26,Auto Parts,Double-Wall Cardboard,Minor Damage,1369.8,818.58
+2621.89,0.58,Apparel,Single-Wall Cardboard,No Damage,956.6,0.0
+4442.36,3.74,Fragile Glassware,Poly Mailer,Minor Damage,,1960.73
+3312.87,2.6,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,826.7,0.0
+15211.99,0.25,Home Appliances,Single-Wall Cardboard,Minor Damage,358.7,4197.34
+34328.28,8.14,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,635.6,25663.48
+24115.14,8.87,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,1646.7,9320.45
+1392.34,2.83,Books & Media,Single-Wall Cardboard,No Damage,315.3,33.75
+7363.17,0.42,Apparel,Poly Mailer,Minor Damage,,2546.56
+6164.58,2.61,Fragile Glassware,Single-Wall Cardboard,No Damage,1482.7,0.0
+1502.81,1.88,Apparel,Single-Wall Cardboard,Severe Damage,1526.2,1054.03
+17133.86,2.55,Electronics,Single-Wall Cardboard,Severe Damage,2208.4,13769.37
+2034.99,1.0,Cosmetics & Personal Care,Poly Mailer,Severe Damage,1357.1,1672.45
+8822.67,6.25,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,351.3,7711.52
+7479.21,9.28,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,1198.9,2708.52
+1185.51,1.15,Apparel,Bubble-Wrapped Cardboard,Severe Damage,853.8,739.87
+15834.15,1.88,Electronics,Bubble-Wrapped Cardboard,Severe Damage,613.7,11543.24
+3174.83,3.51,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1996.3,1392.8
+23082.97,1.54,Electronics,Bubble-Wrapped Cardboard,No Damage,1412.1,0.0
+496.55,2.88,Books & Media,Double-Wall Cardboard,Minor Damage,893.3,152.15
+6705.38,1.72,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,2479.9,2507.82
+1903.87,0.27,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,269.2,759.38
+1838.59,0.96,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,314.2,678.56
+754.18,2.3,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,504.2,196.79
+1729.91,1.27,Apparel,Double-Wall Cardboard,Minor Damage,827.2,448.81
+5805.22,1.65,Apparel,Bubble-Wrapped Cardboard,Severe Damage,1472.2,3854.29
+10792.16,4.19,Fragile Glassware,Single-Wall Cardboard,No Damage,1743.2,0.0
+3320.06,0.25,Apparel,Poly Mailer,No Damage,992.2,0.0
+4464.34,1.24,Apparel,Single-Wall Cardboard,No Damage,907.6,0.0
+13910.54,3.99,Electronics,Double-Wall Cardboard,No Damage,370.6,0.0
+3223.98,1.12,Apparel,Poly Mailer,No Damage,2233.2,0.0
+2783.59,0.6,Cosmetics & Personal Care,Poly Mailer,Severe Damage,1559.1,2290.06
+4525.32,3.08,Fragile Glassware,Single-Wall Cardboard,Severe Damage,377.9,3846.3
+1315.55,1.06,Books & Media,Bubble-Wrapped Cardboard,Severe Damage,2366.6,917.63
+18459.96,,Home Appliances,Wooden Crate,Minor Damage,2180.7,7787.46
+16471.3,2.83,Electronics,Single-Wall Cardboard,Severe Damage,205.1,14627.84
+13923.76,,Apparel,Bubble-Wrapped Cardboard,Minor Damage,411.4,3887.35
+2044.72,1.61,Apparel,Poly Mailer,Minor Damage,104.9,526.4
+1749.54,1.24,Apparel,,No Damage,115.9,2.26
+5295.55,1.51,Apparel,Single-Wall Cardboard,Minor Damage,538.1,1329.73
+5220.91,4.74,Auto Parts,Poly Mailer,Minor Damage,2166.9,2309.28
+2427.48,0.75,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,1488.9,1664.12
+1984.69,1.5,Apparel,Poly Mailer,Minor Damage,1970.6,670.61
+11681.57,0.36,Home Appliances,Single-Wall Cardboard,No Damage,1375.1,0.0
+9388.65,7.36,Home Appliances,Double-Wall Cardboard,No Damage,2368.6,0.0
+1537.41,0.46,Apparel,Single-Wall Cardboard,No Damage,2206.7,0.0
+1898.63,0.91,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,2474.2,0.0
+1868.28,0.41,Cosmetics & Personal Care,Poly Mailer,No Damage,1820.6,0.0
+17305.54,3.25,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1697.0,6474.21
+7374.34,6.54,Fragile Glassware,Single-Wall Cardboard,No Damage,2063.3,0.0
+13629.81,2.2,Electronics,Bubble-Wrapped Cardboard,Minor Damage,735.4,5256.25
+29568.55,1.87,Auto Parts,Bubble-Wrapped Cardboard,No Damage,1235.7,0.0
+3880.56,1.33,Apparel,Poly Mailer,No Damage,1259.1,0.0
+4019.8,0.93,Apparel,Poly Mailer,Severe Damage,527.3,2614.99
+16415.19,2.61,Electronics,Single-Wall Cardboard,Severe Damage,816.0,13890.81
+3201.61,1.87,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,2073.6,0.0
+2027.76,0.25,Books & Media,Single-Wall Cardboard,Minor Damage,745.0,527.92
+17616.27,2.17,Electronics,Poly Mailer,Severe Damage,162.0,16071.91
+39091.16,3.25,Electronics,Single-Wall Cardboard,Severe Damage,2413.3,37685.51
+14114.82,1.25,Electronics,Double-Wall Cardboard,Minor Damage,921.7,5669.61
+8242.09,7.73,Auto Parts,Wooden Crate,No Damage,913.6,0.0
+19725.21,15.87,Home Appliances,Double-Wall Cardboard,No Damage,578.7,0.0
+1185.59,0.6,Apparel,Poly Mailer,Minor Damage,491.6,390.66
+3943.92,0.3,Apparel,Poly Mailer,Minor Damage,2113.7,1071.35
+1676.12,0.51,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,2180.3,1302.53
+1352.9,3.02,Fragile Glassware,Double-Wall Cardboard,Minor Damage,1579.6,602.32
+6579.57,1.03,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,1368.3,159.25
+6004.35,7.17,Home Appliances,Single-Wall Cardboard,Severe Damage,44.7,4984.85
+17478.91,1.83,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1057.2,6072.73
+2762.81,1.56,Cosmetics & Personal Care,,No Damage,,0.0
+22518.69,0.94,Electronics,Wooden Crate,Severe Damage,2444.7,17619.11
+3521.99,2.5,Fragile Glassware,Poly Mailer,No Damage,1336.9,0.75
+669.37,0.25,Books & Media,Single-Wall Cardboard,Minor Damage,2330.3,265.68
+2830.2,3.64,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1812.1,1244.05
+3082.67,1.14,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Minor Damage,1819.5,1109.84
+10346.37,0.95,Electronics,Double-Wall Cardboard,Minor Damage,113.5,3594.68
+2537.53,0.61,Apparel,Poly Mailer,No Damage,766.3,21.58
+13833.4,2.61,Electronics,Single-Wall Cardboard,No Damage,1338.3,35.68
+1225.95,0.98,Books & Media,Double-Wall Cardboard,No Damage,1505.9,0.0
+1738.19,0.55,Apparel,Single-Wall Cardboard,Minor Damage,661.1,584.02
+6614.1,2.77,Auto Parts,Poly Mailer,Minor Damage,287.2,2528.42
+15179.54,15.41,Home Appliances,Single-Wall Cardboard,Minor Damage,1892.0,6183.8
+2756.37,3.44,Books & Media,Single-Wall Cardboard,Severe Damage,1863.7,1986.95
+1965.21,1.19,Apparel,Double-Wall Cardboard,Severe Damage,1070.5,1195.55
+2821.49,0.96,Apparel,Single-Wall Cardboard,Severe Damage,1158.8,1810.89
+2611.46,0.94,Cosmetics & Personal Care,Poly Mailer,No Damage,2462.0,0.0
+9464.47,3.05,Electronics,Double-Wall Cardboard,No Damage,2212.3,0.0
+3803.25,5.47,Auto Parts,Double-Wall Cardboard,No Damage,511.0,21.08
+3207.58,1.82,Cosmetics & Personal Care,Wooden Crate,No Damage,2497.7,0.0
+2782.76,1.05,Apparel,Single-Wall Cardboard,No Damage,1700.3,1.17
+1441.74,3.29,Books & Media,Single-Wall Cardboard,Minor Damage,1467.7,413.22
+10669.7,3.06,Electronics,Bubble-Wrapped Cardboard,Severe Damage,1590.1,8778.82
+2614.58,0.25,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,1150.3,942.17
+3182.27,2.47,Fragile Glassware,Poly Mailer,Severe Damage,1232.6,3118.62
+22664.86,2.3,Electronics,Double-Wall Cardboard,No Damage,2007.7,0.0
+2462.64,1.4,Fragile Glassware,Double-Wall Cardboard,No Damage,773.1,0.0
+2440.91,0.25,Apparel,Single-Wall Cardboard,Minor Damage,63.9,623.31
+1813.53,1.94,Apparel,Single-Wall Cardboard,Minor Damage,1006.7,490.53
+6275.02,0.64,Electronics,Bubble-Wrapped Cardboard,No Damage,2404.4,0.0
+9750.55,1.56,Electronics,Poly Mailer,Severe Damage,1736.9,9555.54
+11179.3,2.99,Electronics,Double-Wall Cardboard,No Damage,623.8,0.0
+13401.1,2.56,Electronics,Poly Mailer,Minor Damage,711.1,5919.99
+3846.2,0.98,Apparel,Single-Wall Cardboard,Severe Damage,25.5,2463.3
+13965.02,15.08,Home Appliances,Single-Wall Cardboard,Minor Damage,1579.3,6696.33
+28238.67,2.03,Electronics,Single-Wall Cardboard,Minor Damage,1237.8,11564.88
+6725.32,11.21,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,2110.5,1958.78
+2134.71,2.0,Apparel,Poly Mailer,Minor Damage,713.4,640.64
+2852.73,1.08,Cosmetics & Personal Care,Wooden Crate,Minor Damage,1463.2,780.17
+6413.57,3.73,Auto Parts,Single-Wall Cardboard,No Damage,277.7,0.0
+840.3,1.61,Books & Media,Wooden Crate,No Damage,598.0,0.0
+23433.27,1.51,Electronics,Double-Wall Cardboard,No Damage,547.4,0.0
+1595.62,1.11,Apparel,Single-Wall Cardboard,Severe Damage,1868.9,1205.47
+7166.83,2.64,Fragile Glassware,Single-Wall Cardboard,Minor Damage,900.1,3064.66
+1313.9,0.25,Apparel,Wooden Crate,Severe Damage,1255.9,803.98
+4139.74,1.13,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,2026.2,3775.04
+2573.21,1.15,Apparel,Double-Wall Cardboard,Severe Damage,2451.4,1852.01
+8970.58,11.0,Auto Parts,Poly Mailer,Minor Damage,989.0,3457.22
+1497.17,1.08,Books & Media,Poly Mailer,Minor Damage,2219.0,568.46
+6419.8,7.95,Auto Parts,Bubble-Wrapped Cardboard,Severe Damage,1398.4,4010.77
+31526.14,2.62,Electronics,Double-Wall Cardboard,No Damage,2256.2,634.42
+6529.71,0.25,Electronics,Double-Wall Cardboard,Minor Damage,1086.8,3024.23
+2339.31,0.66,Apparel,Double-Wall Cardboard,Severe Damage,1432.5,1497.54
+5387.22,9.75,Auto Parts,Double-Wall Cardboard,Minor Damage,62.8,1598.9
+19605.38,7.4,Auto Parts,Poly Mailer,Minor Damage,93.8,6183.17
+1562.4,0.25,Books & Media,Double-Wall Cardboard,Minor Damage,50.9,501.99
+2642.12,1.0,Cosmetics & Personal Care,Poly Mailer,Severe Damage,1019.4,2135.18
+10879.66,9.88,Home Appliances,Poly Mailer,No Damage,518.7,0.0
+1454.38,0.72,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,661.0,3.91
+2861.63,1.3,Cosmetics & Personal Care,Wooden Crate,Minor Damage,2492.3,1012.89
+23059.02,1.39,Electronics,Double-Wall Cardboard,Minor Damage,2013.4,10115.82
+7890.7,11.61,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,772.2,2539.74
+2064.92,0.55,Apparel,Single-Wall Cardboard,No Damage,1443.2,0.0
+14229.79,7.03,Home Appliances,Single-Wall Cardboard,No Damage,1053.0,0.0
+2639.68,4.22,Fragile Glassware,Double-Wall Cardboard,No Damage,1988.2,0.0
+2249.7,1.22,Apparel,Single-Wall Cardboard,Minor Damage,330.9,550.88
+12096.62,,Electronics,Double-Wall Cardboard,Severe Damage,1815.3,11090.21
+2267.17,0.35,Apparel,Single-Wall Cardboard,Minor Damage,2177.9,690.19
+4230.25,0.99,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,2469.9,3619.91
+3071.34,4.45,Fragile Glassware,Double-Wall Cardboard,Severe Damage,1792.4,2531.72
+2483.59,0.95,Apparel,Poly Mailer,No Damage,614.3,0.0
+9579.98,2.61,Electronics,Poly Mailer,Severe Damage,1601.5,9313.97
+27216.27,8.32,Home Appliances,Single-Wall Cardboard,No Damage,448.6,0.0
+2556.59,1.15,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,37.1,1864.14
+4232.0,0.53,Apparel,Wooden Crate,No Damage,1385.3,0.0
+13786.33,3.03,Electronics,Double-Wall Cardboard,Severe Damage,705.1,11309.9
+5579.62,,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,992.0,1744.42
+8666.96,,Fragile Glassware,Wooden Crate,Severe Damage,144.7,6728.16
+2929.25,0.93,Apparel,Bubble-Wrapped Cardboard,No Damage,250.6,0.0
+8268.89,5.91,Home Appliances,Single-Wall Cardboard,Minor Damage,518.0,3121.61
+17208.71,8.62,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,2137.5,13811.71
+2689.96,3.3,Books & Media,Wooden Crate,Severe Damage,657.4,1666.13
+26094.99,11.31,Home Appliances,Double-Wall Cardboard,Minor Damage,1268.2,8835.31
+1971.5,1.07,Apparel,Single-Wall Cardboard,No Damage,121.4,0.0
+9387.88,4.86,Auto Parts,Poly Mailer,Minor Damage,506.7,3085.97
+16407.38,2.84,Electronics,Bubble-Wrapped Cardboard,Severe Damage,2358.7,13520.39
+1350.88,2.3,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,818.8,467.17
+14058.73,11.29,Home Appliances,Wooden Crate,Severe Damage,910.6,11075.86
+2610.4,0.75,Books & Media,Poly Mailer,No Damage,1335.4,0.0
+7189.27,6.58,Fragile Glassware,Poly Mailer,No Damage,1416.1,0.0
+3238.03,0.55,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,670.9,45.85
+1841.79,1.42,Apparel,Double-Wall Cardboard,Severe Damage,1652.9,1223.36
+2780.19,0.4,Apparel,Bubble-Wrapped Cardboard,No Damage,2070.1,0.0
+1795.76,1.99,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,248.7,1566.69
+15163.72,15.43,Home Appliances,Single-Wall Cardboard,No Damage,456.5,0.0
+4466.62,3.81,Electronics,Single-Wall Cardboard,Severe Damage,1666.3,3922.94
+2407.37,0.64,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,1795.9,0.0
+47964.27,3.4,Electronics,Wooden Crate,Severe Damage,1065.4,36496.08
+2175.18,0.72,Apparel,Bubble-Wrapped Cardboard,Minor Damage,87.6,545.02
+1198.31,2.95,Books & Media,Poly Mailer,Minor Damage,,426.31
+2066.3,0.8,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,943.0,0.0
+10539.45,17.88,Home Appliances,Poly Mailer,No Damage,2093.5,205.69
+5075.69,4.98,Auto Parts,Double-Wall Cardboard,Minor Damage,2440.0,2169.96
+26921.9,9.01,Home Appliances,Wooden Crate,Severe Damage,1203.6,19779.39
+13933.76,0.72,Electronics,Poly Mailer,Minor Damage,176.0,6011.91
+16847.62,5.74,Electronics,Poly Mailer,Severe Damage,1020.1,15899.93
+10729.93,14.67,Home Appliances,Single-Wall Cardboard,Minor Damage,1643.9,4414.06
+15897.1,2.38,Home Appliances,Single-Wall Cardboard,Severe Damage,2124.1,13850.21
+7833.27,4.43,Auto Parts,Bubble-Wrapped Cardboard,Minor Damage,1441.1,1904.6
+3320.02,1.3,Apparel,Poly Mailer,No Damage,1743.0,0.0
+46822.2,1.87,Electronics,Bubble-Wrapped Cardboard,Severe Damage,1916.1,39075.62
+12509.66,10.88,Auto Parts,Double-Wall Cardboard,Severe Damage,928.9,10536.93
+35089.97,1.89,Electronics,Single-Wall Cardboard,Minor Damage,2349.8,15315.21
+14397.91,2.13,Electronics,Single-Wall Cardboard,Severe Damage,1750.8,12978.06
+22252.66,1.46,Electronics,Single-Wall Cardboard,No Damage,1420.0,0.0
+20547.98,1.92,Electronics,Poly Mailer,No Damage,500.2,348.56
+1235.51,0.43,Books & Media,Wooden Crate,Minor Damage,562.4,260.54
+20713.66,4.66,Electronics,Poly Mailer,No Damage,1661.8,0.0
+1331.87,0.29,Apparel,Double-Wall Cardboard,Minor Damage,869.4,372.77
+2023.12,1.06,Apparel,Double-Wall Cardboard,No Damage,1104.5,0.0
+1012.51,1.84,Books & Media,Bubble-Wrapped Cardboard,Minor Damage,1011.3,238.3
+11314.0,13.57,Auto Parts,Bubble-Wrapped Cardboard,Severe Damage,918.0,7825.08
+6952.68,2.91,Auto Parts,Single-Wall Cardboard,No Damage,2149.6,0.0
+3292.79,1.07,Books & Media,Single-Wall Cardboard,Severe Damage,2218.5,2381.23
+2685.78,1.68,Books & Media,Single-Wall Cardboard,Minor Damage,1524.7,894.74
+2351.03,1.69,Apparel,Double-Wall Cardboard,Minor Damage,2392.9,672.62
+17321.86,7.19,Home Appliances,Single-Wall Cardboard,No Damage,382.1,0.0
+2131.9,1.63,Fragile Glassware,Single-Wall Cardboard,No Damage,1249.3,0.0
+1344.62,2.28,Apparel,Single-Wall Cardboard,Severe Damage,461.4,989.55
+2136.12,2.55,Apparel,Double-Wall Cardboard,Minor Damage,500.5,452.61
+2047.17,1.75,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,2089.5,0.0
+1024.6,2.57,Books & Media,Single-Wall Cardboard,Severe Damage,1407.9,755.72
+36138.67,3.07,Home Appliances,Single-Wall Cardboard,No Damage,,0.0
+4193.26,8.51,Auto Parts,Double-Wall Cardboard,Severe Damage,79.3,2775.81
+11133.29,8.43,Auto Parts,Double-Wall Cardboard,Severe Damage,1101.6,7014.53
+9833.7,18.01,Home Appliances,Double-Wall Cardboard,Severe Damage,395.6,7424.2
+8806.14,1.62,Apparel,Single-Wall Cardboard,Minor Damage,576.2,2218.28
+17534.72,2.57,Electronics,Poly Mailer,Minor Damage,623.5,7505.99
+1733.95,1.06,Books & Media,Double-Wall Cardboard,Minor Damage,717.3,452.68
+4688.45,1.81,Apparel,Wooden Crate,Severe Damage,2303.6,2830.56
+2862.88,0.92,Apparel,Wooden Crate,Severe Damage,2433.9,1717.18
+3426.56,1.89,Apparel,Single-Wall Cardboard,Minor Damage,1670.3,1102.24
+5192.73,11.1,Auto Parts,Single-Wall Cardboard,No Damage,512.6,0.0
+2791.68,1.14,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,303.2,0.0
+16414.32,6.85,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,173.5,12597.49
+14406.55,2.12,Electronics,Single-Wall Cardboard,Minor Damage,1164.1,6591.82
+10971.39,4.57,Home Appliances,Wooden Crate,Minor Damage,,3309.49
+6026.27,4.98,Fragile Glassware,Double-Wall Cardboard,Severe Damage,1626.2,5625.45
+2001.7,0.73,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,1524.9,0.0
+2924.94,2.16,Fragile Glassware,Double-Wall Cardboard,Severe Damage,871.8,2453.03
+4669.66,7.89,Auto Parts,,Minor Damage,412.4,1531.84
+2788.6,3.94,Fragile Glassware,Single-Wall Cardboard,No Damage,1250.8,0.0
+1566.91,,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,630.6,0.0
+1563.36,1.17,Books & Media,Single-Wall Cardboard,Minor Damage,1508.1,514.98
+1957.6,0.91,Apparel,Single-Wall Cardboard,No Damage,476.5,0.0
+4118.06,1.04,Apparel,Double-Wall Cardboard,No Damage,1248.4,24.01
+2727.0,1.14,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,2078.2,0.0
+13898.94,4.34,Electronics,Double-Wall Cardboard,Minor Damage,1248.0,6248.89
+7973.78,3.63,Electronics,Poly Mailer,Minor Damage,1039.9,2800.19
+15369.3,2.14,Electronics,Single-Wall Cardboard,Minor Damage,2336.3,6172.31
+38948.11,9.49,Home Appliances,Double-Wall Cardboard,Minor Damage,907.0,15143.23
+24564.68,2.49,Electronics,Single-Wall Cardboard,Minor Damage,279.6,9413.77
+2078.19,0.63,Apparel,Double-Wall Cardboard,No Damage,1388.1,32.96
+4980.84,1.37,Apparel,Double-Wall Cardboard,No Damage,1717.1,19.56
+19830.09,16.25,Home Appliances,Double-Wall Cardboard,Minor Damage,491.1,9159.39
+6712.92,7.33,Auto Parts,Single-Wall Cardboard,Minor Damage,2335.0,2462.85
+22084.88,1.97,Home Appliances,Wooden Crate,Severe Damage,2274.7,15919.4
+5999.33,0.25,Apparel,Double-Wall Cardboard,No Damage,378.1,18.43
+3861.06,6.32,Fragile Glassware,Single-Wall Cardboard,Minor Damage,1049.8,1604.1
+9956.47,18.98,Home Appliances,Single-Wall Cardboard,Severe Damage,53.5,8818.05
+28083.05,3.38,Electronics,Single-Wall Cardboard,No Damage,312.4,0.0
+5690.16,0.59,Apparel,Single-Wall Cardboard,Severe Damage,2166.6,3949.03
+3486.15,6.2,Auto Parts,,No Damage,1083.3,0.0
+7164.65,4.39,Home Appliances,Double-Wall Cardboard,No Damage,1320.8,0.0
+22378.05,3.73,Electronics,Single-Wall Cardboard,Minor Damage,1069.9,9343.32
+3175.35,0.28,Apparel,Bubble-Wrapped Cardboard,Minor Damage,1635.1,781.5
+7911.58,0.25,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,659.3,6404.42
+3133.05,4.14,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,1835.0,1269.09
+2776.57,0.56,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,912.0,933.41
+4848.95,0.51,Apparel,Single-Wall Cardboard,Severe Damage,1128.1,3296.51
+2394.49,5.99,Fragile Glassware,Double-Wall Cardboard,No Damage,1247.5,54.64
+1634.69,0.25,Apparel,Double-Wall Cardboard,Severe Damage,2139.8,1022.3
+11907.54,2.23,Electronics,Poly Mailer,Minor Damage,283.3,4136.09
+10396.12,2.96,Home Appliances,Single-Wall Cardboard,Severe Damage,768.7,8969.84
+972.43,1.03,Books & Media,Single-Wall Cardboard,Minor Damage,1821.3,330.99
+1130.21,1.81,Apparel,Wooden Crate,Severe Damage,661.9,605.36
+731.87,0.25,Books & Media,Bubble-Wrapped Cardboard,No Damage,2485.9,0.0
+10510.77,1.89,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,1839.5,0.0
+2895.01,0.25,Cosmetics & Personal Care,Poly Mailer,Severe Damage,2442.7,2509.65
+12113.24,2.69,Electronics,Bubble-Wrapped Cardboard,No Damage,567.5,26.07
+2299.51,0.6,Fragile Glassware,Single-Wall Cardboard,Minor Damage,99.3,972.36
+2396.74,0.97,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,427.7,0.0
+3482.89,0.62,Books & Media,Bubble-Wrapped Cardboard,Severe Damage,1653.4,2379.79
+1527.15,3.17,Books & Media,Poly Mailer,Minor Damage,2068.5,594.75
+19066.46,6.71,Home Appliances,Double-Wall Cardboard,Minor Damage,2026.7,7257.08
+1316.89,1.51,Apparel,Bubble-Wrapped Cardboard,No Damage,1568.4,0.0
+2421.9,0.9,Apparel,Single-Wall Cardboard,Minor Damage,2402.9,754.0
+5330.01,1.44,Fragile Glassware,Poly Mailer,Minor Damage,2396.3,2658.26
+11062.88,3.3,Electronics,Wooden Crate,Severe Damage,2270.0,9342.47
+46833.81,2.15,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1050.0,17236.01
+2076.21,1.97,Apparel,Bubble-Wrapped Cardboard,Minor Damage,73.8,492.63
+2835.4,7.66,Fragile Glassware,Single-Wall Cardboard,No Damage,483.9,0.0
+3341.95,0.95,Cosmetics & Personal Care,Double-Wall Cardboard,Minor Damage,1115.6,1103.46
+35003.4,5.3,Home Appliances,Single-Wall Cardboard,Minor Damage,463.4,14282.55
+1275.54,2.51,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,2092.8,491.31
+2997.5,0.95,Apparel,Single-Wall Cardboard,Severe Damage,1773.1,2129.06
+8720.73,15.32,Home Appliances,Poly Mailer,No Damage,211.6,0.0
+7567.11,15.46,Home Appliances,Double-Wall Cardboard,Severe Damage,1452.1,6394.68
+4395.1,1.46,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,1374.6,0.0
+23775.86,5.24,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,1611.4,9561.04
+7929.63,4.79,Fragile Glassware,Poly Mailer,Severe Damage,876.5,7093.82
+18071.95,9.53,Home Appliances,Double-Wall Cardboard,No Damage,1694.5,0.0
+17486.05,1.07,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1629.4,7182.55
+2127.92,5.55,Fragile Glassware,Poly Mailer,Minor Damage,1046.4,1014.53
+26760.69,1.29,Electronics,Bubble-Wrapped Cardboard,No Damage,978.1,230.21
+3328.24,1.48,Apparel,Double-Wall Cardboard,Severe Damage,252.3,2119.01
+1713.06,0.25,Books & Media,Double-Wall Cardboard,Minor Damage,844.0,441.96
+33628.23,0.25,Electronics,Double-Wall Cardboard,Minor Damage,2165.8,13010.8
+1071.96,1.93,Books & Media,Double-Wall Cardboard,Severe Damage,2188.3,851.46
+3169.93,8.28,Auto Parts,Double-Wall Cardboard,Severe Damage,438.3,2214.72
+3279.42,0.53,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,No Damage,1936.9,0.0
+17269.43,18.83,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,1969.1,15245.3
+3373.83,9.84,Auto Parts,Double-Wall Cardboard,Severe Damage,2251.5,2649.63
+2454.04,0.79,Fragile Glassware,,Minor Damage,520.1,1060.4
+3183.91,1.34,Apparel,Poly Mailer,Minor Damage,2221.6,994.8
+7819.13,1.83,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,1549.5,6297.42
+1549.61,1.36,Apparel,Poly Mailer,No Damage,1893.5,0.0
+2095.33,0.82,Apparel,Bubble-Wrapped Cardboard,Severe Damage,941.6,1313.88
+1791.38,0.25,Apparel,Double-Wall Cardboard,Severe Damage,1498.3,1157.67
+3164.74,0.87,Apparel,Double-Wall Cardboard,Minor Damage,1055.9,930.48
+3148.61,0.25,Fragile Glassware,Single-Wall Cardboard,No Damage,293.8,0.0
+19069.39,2.3,Electronics,Poly Mailer,No Damage,464.7,0.0
+1370.53,2.24,Apparel,Bubble-Wrapped Cardboard,Severe Damage,271.3,929.84
+2873.43,1.56,Books & Media,Poly Mailer,Minor Damage,1063.5,980.62
+14387.24,0.25,Home Appliances,Single-Wall Cardboard,No Damage,199.0,0.0
+1965.55,1.36,Apparel,Double-Wall Cardboard,No Damage,722.1,0.0
+1287.79,2.01,Books & Media,Wooden Crate,Severe Damage,1875.8,828.44
+13086.02,5.27,Electronics,Single-Wall Cardboard,Severe Damage,1875.2,11784.92
+2468.77,0.4,Apparel,Double-Wall Cardboard,No Damage,2299.3,0.0
+5166.66,0.66,Fragile Glassware,Double-Wall Cardboard,Minor Damage,552.4,2211.73
+10389.78,0.25,Electronics,Double-Wall Cardboard,No Damage,1678.8,0.0
+7163.45,1.74,Electronics,Poly Mailer,No Damage,1080.2,0.0
+12173.18,2.13,Electronics,Bubble-Wrapped Cardboard,Minor Damage,1884.6,4505.78
+10606.06,9.11,Home Appliances,Single-Wall Cardboard,No Damage,867.0,0.0
+15045.41,7.75,Auto Parts,Single-Wall Cardboard,No Damage,706.0,0.0
+3770.17,0.97,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,813.8,10.67
+1353.06,0.39,Apparel,Poly Mailer,No Damage,1289.2,0.0
+2150.39,0.25,Books & Media,Bubble-Wrapped Cardboard,No Damage,412.7,0.0
+9448.27,1.35,Cosmetics & Personal Care,,Minor Damage,2395.3,3728.15
+1028.4,2.48,Books & Media,Bubble-Wrapped Cardboard,No Damage,1936.8,0.0
+1648.22,0.73,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,1737.9,622.55
+2253.76,0.85,Apparel,,Severe Damage,266.9,1449.2
+4627.19,2.61,Fragile Glassware,Double-Wall Cardboard,No Damage,2426.7,0.0
+2352.48,1.05,Cosmetics & Personal Care,Single-Wall Cardboard,Minor Damage,,823.68
+18383.92,3.64,Electronics,Single-Wall Cardboard,No Damage,2325.5,0.0
+4945.69,5.98,Auto Parts,Single-Wall Cardboard,Severe Damage,744.6,3707.61
+16094.53,0.25,Electronics,Poly Mailer,Minor Damage,2278.3,7316.36
+2954.82,0.32,Cosmetics & Personal Care,Double-Wall Cardboard,No Damage,2272.9,0.0
+3108.69,1.36,Cosmetics & Personal Care,Poly Mailer,No Damage,2480.4,0.0
+6208.3,1.01,Apparel,Single-Wall Cardboard,No Damage,2334.5,0.0
+3200.16,3.97,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,220.9,0.0
+13275.4,1.41,Electronics,Double-Wall Cardboard,Minor Damage,2449.5,4313.56
+20529.27,2.65,Electronics,Single-Wall Cardboard,No Damage,1024.4,0.0
+2487.74,0.93,Apparel,Bubble-Wrapped Cardboard,Severe Damage,750.0,1595.59
+1995.61,0.83,Apparel,Single-Wall Cardboard,No Damage,157.5,0.0
+1198.8,3.82,Books & Media,Bubble-Wrapped Cardboard,No Damage,352.4,0.0
+2430.36,1.68,Apparel,Double-Wall Cardboard,No Damage,248.4,0.0
+3441.65,2.23,Books & Media,Single-Wall Cardboard,Severe Damage,2371.8,2681.73
+1956.48,1.46,Cosmetics & Personal Care,Bubble-Wrapped Cardboard,Severe Damage,1480.5,1548.32
+16123.54,1.37,Electronics,Double-Wall Cardboard,Severe Damage,2350.0,13890.5
+2955.87,0.44,Apparel,Double-Wall Cardboard,Minor Damage,1139.8,670.51
+2186.54,,Fragile Glassware,Bubble-Wrapped Cardboard,Minor Damage,2373.6,1006.02
+5166.78,0.54,Apparel,Wooden Crate,Minor Damage,71.1,929.28
+6616.78,1.58,Apparel,Double-Wall Cardboard,Severe Damage,1031.7,3964.43
+880.21,0.57,Books & Media,Single-Wall Cardboard,Minor Damage,1801.1,327.96
+6271.62,0.25,Home Appliances,Double-Wall Cardboard,No Damage,1604.0,0.0
+1317.65,0.84,Books & Media,Bubble-Wrapped Cardboard,No Damage,2322.8,0.0
+29466.37,8.49,Home Appliances,Double-Wall Cardboard,Severe Damage,461.3,23163.42
+11819.34,2.8,Electronics,Double-Wall Cardboard,Minor Damage,1699.5,4173.7
+1865.99,1.3,Cosmetics & Personal Care,Single-Wall Cardboard,Severe Damage,1374.9,1455.04
+1293.96,0.42,Books & Media,Double-Wall Cardboard,Severe Damage,28.2,718.44
+3210.78,0.57,Fragile Glassware,Wooden Crate,Minor Damage,1324.0,1035.75
+2667.47,2.11,Fragile Glassware,Bubble-Wrapped Cardboard,Severe Damage,904.0,2032.55
+5448.15,15.01,Auto Parts,Double-Wall Cardboard,No Damage,1327.7,0.0
+3605.95,9.18,Auto Parts,Double-Wall Cardboard,Severe Damage,2478.8,2813.55
+3391.08,1.15,Cosmetics & Personal Care,Double-Wall Cardboard,Severe Damage,,2425.17
+2340.74,1.23,Apparel,Bubble-Wrapped Cardboard,Minor Damage,1378.9,687.94
+21264.48,1.69,Electronics,Poly Mailer,No Damage,659.0,0.0
+2787.52,2.3,Books & Media,Bubble-Wrapped Cardboard,Severe Damage,2186.0,1927.96
+6083.04,6.26,Auto Parts,Single-Wall Cardboard,No Damage,2163.7,0.0
+802.17,0.64,Books & Media,Poly Mailer,Severe Damage,923.7,566.15
+19879.8,15.01,Auto Parts,Poly Mailer,No Damage,246.3,0.0
+12130.42,8.73,Auto Parts,Double-Wall Cardboard,Minor Damage,356.7,3976.43
+2544.72,0.36,Apparel,Double-Wall Cardboard,Minor Damage,65.2,594.51
+3707.95,0.76,Apparel,Poly Mailer,Minor Damage,844.1,1243.53
+2812.08,0.96,Cosmetics & Personal Care,Wooden Crate,No Damage,938.1,0.0
+4637.84,0.71,Apparel,Double-Wall Cardboard,No Damage,1796.4,0.0
+9616.11,7.81,Auto Parts,Single-Wall Cardboard,No Damage,1962.2,0.0
+1650.39,0.25,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,749.1,0.0
+67767.17,0.79,Electronics,Double-Wall Cardboard,No Damage,1496.0,0.0
+3100.19,1.29,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,2385.5,0.0
+2381.44,1.3,Cosmetics & Personal Care,Wooden Crate,No Damage,1152.7,0.0
+10155.48,13.52,Home Appliances,Single-Wall Cardboard,No Damage,363.3,0.0
+2370.12,1.09,Cosmetics & Personal Care,Wooden Crate,Severe Damage,2315.8,1643.8
+3414.52,0.51,Apparel,Poly Mailer,Minor Damage,509.6,1136.62
+7059.52,0.41,Auto Parts,Single-Wall Cardboard,Minor Damage,739.1,2498.65
+22556.51,0.93,Electronics,Wooden Crate,Minor Damage,1506.6,7692.33
+20685.2,9.23,Auto Parts,Bubble-Wrapped Cardboard,Severe Damage,19.3,13838.41
+15053.62,5.68,Home Appliances,Bubble-Wrapped Cardboard,Minor Damage,203.1,5039.07
+14831.34,4.16,Electronics,Bubble-Wrapped Cardboard,Minor Damage,650.4,6656.62
+16766.09,1.33,Electronics,Double-Wall Cardboard,Minor Damage,72.7,6025.11
+11625.79,6.66,Auto Parts,Double-Wall Cardboard,Severe Damage,2461.5,8148.62
+11894.56,3.16,Electronics,Wooden Crate,Severe Damage,1674.9,10231.88
+3190.1,0.97,Cosmetics & Personal Care,Single-Wall Cardboard,No Damage,1367.1,9.13
+9884.67,4.14,Home Appliances,Double-Wall Cardboard,Minor Damage,931.0,3498.48
+6809.19,2.24,Electronics,Bubble-Wrapped Cardboard,Minor Damage,2111.9,2798.89
+1262.1,2.46,Apparel,Double-Wall Cardboard,No Damage,590.9,0.0
+1394.98,2.07,Apparel,Single-Wall Cardboard,No Damage,1750.9,0.0
+8919.05,3.15,Auto Parts,Double-Wall Cardboard,Minor Damage,1342.9,3104.95
+16365.65,13.0,Home Appliances,Double-Wall Cardboard,Minor Damage,1953.1,7956.17
+5433.43,3.77,Fragile Glassware,Wooden Crate,Severe Damage,196.7,4463.67
+5722.17,10.96,Auto Parts,Double-Wall Cardboard,Minor Damage,135.7,1832.04
+3620.43,2.43,Fragile Glassware,,Severe Damage,889.2,2833.75
+2300.47,0.25,Apparel,Poly Mailer,No Damage,,7.6
+35422.92,3.57,Electronics,Single-Wall Cardboard,No Damage,626.9,0.0
+8903.0,0.37,Home Appliances,Double-Wall Cardboard,Severe Damage,973.9,7792.77
+4790.66,0.25,Cosmetics & Personal Care,Wooden Crate,Minor Damage,211.2,1166.38
+3755.48,0.7,Apparel,Wooden Crate,No Damage,81.5,0.0
+18532.63,9.33,Home Appliances,Single-Wall Cardboard,No Damage,524.2,0.0
+19412.43,0.25,Home Appliances,Double-Wall Cardboard,Minor Damage,2113.7,9433.65
+5191.48,1.31,Books & Media,Single-Wall Cardboard,No Damage,1266.9,0.0
+8051.93,2.0,Apparel,Single-Wall Cardboard,Severe Damage,883.0,5111.01
+30625.12,11.22,Home Appliances,Wooden Crate,Minor Damage,2462.8,10423.19
+12050.39,1.88,Electronics,Single-Wall Cardboard,No Damage,1279.6,0.0
+3032.78,0.31,Apparel,Single-Wall Cardboard,Minor Damage,75.5,829.2
+2788.18,1.3,Apparel,Bubble-Wrapped Cardboard,Severe Damage,1602.1,1611.7
+2174.28,1.11,Books & Media,Single-Wall Cardboard,Severe Damage,2418.4,1528.19
+11763.63,3.7,Electronics,Wooden Crate,Severe Damage,1965.6,10054.66
+1968.66,0.56,Apparel,Double-Wall Cardboard,Severe Damage,1283.1,1345.53
+3920.09,1.22,Apparel,Single-Wall Cardboard,No Damage,2178.8,0.0
+8931.5,2.57,Home Appliances,Bubble-Wrapped Cardboard,Severe Damage,799.4,6748.77
+3916.85,3.52,Fragile Glassware,Poly Mailer,Minor Damage,1935.5,1587.7
+14554.35,15.22,Auto Parts,Single-Wall Cardboard,No Damage,1279.0,0.0
+7126.32,,Fragile Glassware,Bubble-Wrapped Cardboard,No Damage,1405.3,145.18
+3478.12,0.89,Books & Media,Double-Wall Cardboard,Minor Damage,441.9,739.8

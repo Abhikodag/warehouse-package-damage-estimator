@@ -1,0 +1,36 @@
+{
+  "dataset_info": {
+    "source": "Synthetic warehouse package financial loss dataset (for demonstration only)",
+    "cleaning_report": {
+      "initial_rows": 2537,
+      "duplicates_removed": 37,
+      "missing_target_removed": 0,
+      "final_clean_rows": 2500
+    },
+    "train_val_split_rows": 1600,
+    "validation_rows": 400,
+    "train_full_80pct_rows": 2000,
+    "test_20pct_rows": 500
+  },
+  "validation_comparison": {
+    "Random Forest Regressor": {
+      "mae": 300.54092243285106,
+      "mse": 839339.5739789893,
+      "rmse": 916.1547762135988,
+      "r2": 0.9680271373161791
+    },
+    "XGBoost Regressor": {
+      "mae": 347.83411385666136,
+      "mse": 1246748.3425186416,
+      "rmse": 1116.5788563816895,
+      "r2": 0.9525077634935539
+    }
+  },
+  "selected_model": "Random Forest Regressor",
+  "test_performance": {
+    "mae": 271.31370096801817,
+    "mse": 747958.3590302652,
+    "rmse": 864.8458585379624,
+    "r2": 0.9731909577547915
+  }
+}

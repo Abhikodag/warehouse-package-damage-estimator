@@ -1,0 +1,6 @@
+.venv/
+venv/
+data/raw_download/
+*.zip
+__pycache__/
+.DS_Store
