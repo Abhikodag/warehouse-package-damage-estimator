@@ -245,7 +245,7 @@ def main() -> None:
             t4.metric("Test R² Score", f"{test_perf['r2']:.4f}")
 
             st.markdown("#### Validation Comparison (Random Forest vs XGBoost)")
-            st.dataframe(
+            st.table(
                 [
                     {
                         "Model": model_name,
